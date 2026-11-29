@@ -1,201 +1,9 @@
 {
-  "actualizado": "2026-11-28T19:59:58.784777+00:00",
+  "actualizado": "2026-11-29T07:24:31.354353+00:00",
   "total": 200,
-  "nuevas": 31,
+  "nuevas": 24,
   "descartadas": 17,
   "noticias": [
-    {
-      "titulo_original": "Senegal regaining Afcon title is the right end to fiasco but issues do not stop there | Osasu Obayiuwana",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/nov/25/senegal-regaining-afcon-title-right-end-african-football",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-25T21:40:20.441516+00:00"
-    },
-    {
-      "titulo_original": "‘It threw me off my bowling a bit’: Isobel Goodwin living dream after England callup",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/nov/25/isobel-goodwin-england-callup-london-city-lionesses-bowling",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-25T21:40:20.441516+00:00"
-    },
-    {
-      "titulo_original": "Pep Guardiola says next coaching role will be with a national team amid USA links",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/nov/25/pep-guardiola-coaching-job-usmnt-italy",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-25T21:40:20.441516+00:00"
-    },
-    {
-      "titulo_original": "MLS settles on new playoff format after considering double elimination",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/nov/25/mls-playoff-format-changes",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-25T21:40:20.441516+00:00"
-    },
-    {
-      "titulo_original": "Botty? AI helps resurrect voice of John Motson for football video game",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/media/2026/nov/25/ai-helps-resurrect-voice-john-motson-football-video-game-fc27",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-25T21:40:20.441516+00:00"
-    },
-    {
-      "titulo_original": "Peter Storey obituary",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/nov/25/peter-storey-obituary",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-25T21:40:20.441516+00:00"
-    },
-    {
-      "titulo_original": "Will Hajime Moriyasu get a high-profile job in Europe after his eight years in charge of Japan?",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/nov/25/hajime-moriyasu-leave-japan-world-cup-samurai-blue",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-25T21:40:20.441516+00:00"
-    },
-    {
-      "titulo_original": "Raheem Sterling’s rise and fall: a sign football is broken? - The Latest",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/news/video/2026/nov/25/raheem-sterlings-rise-and-fall-a-sign-football-is-broken-the-latest",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-25T21:40:20.441516+00:00"
-    },
-    {
-      "titulo_original": "Summer signings join Lionel Messi among MLS’s top earners: Takeaways from the league’s salary release",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/nov/19/mls-salary-release-lionel-messi-spent-per-point",
-      "categoria": "fichajes",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-25T21:40:20.441516+00:00"
-    },
-    {
-      "titulo_original": "Premier League sides stumble in Europe and Bellingham brilliance | Football Weekly video",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/video/2026/nov/25/premier-league-sides-stumble-in-europe-and-bellingham-brilliance-football-weekly-video",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-25T21:40:20.441516+00:00"
-    },
-    {
-      "titulo_original": "Azeez to Andrés: seven smart-looking Premier League deadline day deals",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/sep/03/deadline-day-deals-premier-league-transfers",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-25T21:40:20.441516+00:00"
-    },
-    {
-      "titulo_original": "Timothy Weah: ‘I don’t want to beg to be back in the national team’",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/nov/24/timothy-weah-i-dont-want-to-beg-to-be-back-in-the-national-team",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-25T21:40:20.441516+00:00"
-    },
-    {
-      "titulo_original": "Joaquín Papa, DT de Independiente del Valle, previo al duelo ante Barcelona SC: “Va a ser un partido duro”",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/joaquin-papa-dt-de-independiente-del-valle-previo-al-duelo-ante-barcelona-sc-va-a-ser-un-partido-duro-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-25T21:40:20.441516+00:00"
-    },
-    {
-      "titulo_original": "Jordan Sierra regresa al fútbol mexicano y firma con el Puebla hasta 2028",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/jordan-sierra-regresa-al-futbol-mexicano-y-firma-con-el-puebla-hasta-2028-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-25T21:40:20.441516+00:00"
-    },
-    {
-      "titulo_original": "Marcelo Gallardo y su cuerpo técnico acompañaron a la mini-Tri durante el Mundial Sub-17 en Qatar",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/marcelo-gallardo-y-su-cuerpo-tecnico-acompanaron-a-la-mini-tri-durante-el-mundial-sub-17-en-qatar-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-25T21:40:20.441516+00:00"
-    },
-    {
-      "titulo_original": "Pep Guardiola pide una despedida digna para Cristiano Ronaldo en la selección de Portugal: ‘Merece irse por la puerta grande’",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/pep-guardiola-pide-una-despedida-digna-para-cristiano-ronaldo-en-la-seleccion-de-portugal-merece-irse-por-la-puerta-grande-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-25T21:40:20.441516+00:00"
-    },
-    {
-      "titulo_original": "Barcelona golea al Sabah y se acerca a los octavos de final de la Champions League",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/barcelona-golea-al-sabah-y-se-acerca-a-los-octavos-de-final-de-la-champions-league-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-25T21:40:20.441516+00:00"
-    },
-    {
-      "titulo_original": "Ecuador perdió 3-2 ante Corea del Sur, pero aún pelea por un cupo entre los ocho mejores terceros del Mundial Sub-17",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/ecuador-cayo-3-2-ante-corea-del-sur-y-complico-su-pase-a-los-dieciseisavos-del-mundial-sub-17-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-25T21:40:20.441516+00:00"
-    },
-    {
-      "titulo_original": "Así marcha la tabla de posiciones del Mundial Sub-17: Ecuador espera resultados de otros grupos para avanzar a los dieciseisavos de final",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/asi-marcha-la-tabla-de-posiciones-del-mundial-sub-17-ecuador-espera-resultados-de-otros-grupos-para-avanzar-a-dieciseisavos-de-final-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-25T21:40:20.441516+00:00"
-    },
-    {
-      "titulo_original": "Barcelona SC se juega la temporada 2026 hoy ante Independiente del Valle: a qué hora y dónde ver EN VIVO el partido pendiente del hexagonal",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/barcelona-sc-se-juega-la-temporada-2026-hoy-ante-independiente-del-valle-a-que-hora-y-donde-ver-en-vivo-el-partido-pendiente-del-hexagonal-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-25T21:40:20.441516+00:00"
-    },
-    {
-      "titulo_original": "¿A qué hora y dónde ver EN VIVO Ecuador vs. Corea del Sur por el Mundial Sub-17?",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/a-que-hora-y-donde-ver-en-vivo-ecuador-vs-corea-del-sur-por-el-mundial-sub-17-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-25T21:40:20.441516+00:00"
-    },
-    {
-      "titulo_original": "Frustration reigns for Pochettino in chaotic start to Man Utd job",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6vg24l724l4o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-26T08:14:49.573268+00:00"
-    },
-    {
-      "titulo_original": "Divots, howlers and bad decisions - dissecting Man Utd's draw in Lisbon",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cvrlg074ld74o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-26T08:14:49.573268+00:00"
-    },
-    {
-      "titulo_original": "Lammens howler denies Man Utd victory against Sporting in incident-packed game",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/c6ly5145gg1do?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-26T08:14:49.573268+00:00"
-    },
     {
       "titulo_original": "'All coming together' - Isak repaying Liverpool faith",
       "fuente": "BBC Sport - Futbol",
@@ -1603,6 +1411,198 @@
       "categoria": "ecuador",
       "estado": "pendiente",
       "fecha_detectada": "2026-11-28T19:59:58.784777+00:00"
+    },
+    {
+      "titulo_original": "Pochettino's Man Utd in crisis after Brentford battering",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-29T07:24:31.354353+00:00"
+    },
+    {
+      "titulo_original": "Arsenal v Man City: The title showdown that probably doesn't matter",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-29T07:24:31.354353+00:00"
+    },
+    {
+      "titulo_original": "How 'clever' Damsgaard picked apart Man Utd",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/crlyeqw8ve0lo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-29T07:24:31.354353+00:00"
+    },
+    {
+      "titulo_original": "Why counter-attacks will be crucial for Man City against Arsenal - Pulis",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c60md827w38mo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-29T07:24:31.354353+00:00"
+    },
+    {
+      "titulo_original": "What Farke is doing right at Leeds United",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cq7420v0ene3o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-29T07:24:31.354353+00:00"
+    },
+    {
+      "titulo_original": "La Liga condemns racist abuse of Williams brothers",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmwy5ngvg090o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-29T07:24:31.354353+00:00"
+    },
+    {
+      "titulo_original": "Chelsea eye Estevao swap with Barca - Sunday's gossip",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6jre5ypznleo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-29T07:24:31.354353+00:00"
+    },
+    {
+      "titulo_original": "Longstaff scores twice as Leeds stay in hunt for Europe",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cq5y1pn7j72ro?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-29T07:24:31.354353+00:00"
+    },
+    {
+      "titulo_original": "Ipswich and Villa extend winless runs with draw",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/c65y1ee1qzx7o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-29T07:24:31.354353+00:00"
+    },
+    {
+      "titulo_original": "City and co all huffing and puffing to keep pace with the Arsenal title juggernaut | Jonathan Wilson",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/nov/28/city-and-co-all-huffing-and-puffing-to-keep-pace-with-the-arsenal-title-juggernaut",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-29T07:24:31.354353+00:00"
+    },
+    {
+      "titulo_original": "Jude Bellingham sent off for diving as Real Madrid slip to shock loss against Alavés",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/nov/28/jude-bellingham-sent-off-for-diving-real-madrid-alaves-la-liga",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-29T07:24:31.354353+00:00"
+    },
+    {
+      "titulo_original": "Davis earns Ipswich vital point as they recover twice to draw with Aston Villa",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/nov/28/ipswich-aston-villa-premier-league-match-report",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-29T07:24:31.354353+00:00"
+    },
+    {
+      "titulo_original": "Manchester United need it to be their darkest hour on the pitch to avoid unthinkable | Jonathan Wilson",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/nov/28/manchester-united-mauricio-pochettino-brentford-relegation-threat",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-29T07:24:31.354353+00:00"
+    },
+    {
+      "titulo_original": "Alejandro Garnacho and the curious case of Aston Villa’s outcast loanees | Ben Fisher",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/nov/25/alejandro-garnacho-aston-villa-loanees-unai-emery",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-29T07:24:31.354353+00:00"
+    },
+    {
+      "titulo_original": "Norberto Araujo, DT de Aucas, y la victoria ante Barcelona SC: “Salió todo como lo planeamos, supimos manejar la ansiedad del rival”",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/norberto-araujo-dt-de-aucas-y-la-victoria-ante-barcelona-sc-salio-todo-como-lo-planeamos-supimos-manejar-la-ansiedad-del-rival-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-29T07:24:31.354353+00:00"
+    },
+    {
+      "titulo_original": "Así está la clasificación de la Conmebol para el próximo Mundial de Clubes, después de la final de la Copa Libertadores 2026 ganada por Palmeiras",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/asi-esta-la-clasificacion-de-la-conmebol-para-el-proximo-mundial-de-clubes-despues-de-la-final-de-la-copa-libertadores-2026-ganada-por-palmeiras-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-29T07:24:31.354353+00:00"
+    },
+    {
+      "titulo_original": "“Dejamos que se meta gente de afuera en el armado del equipo. No hay una competencia sana”, las polémicas declaraciones de Darío Benedetto, delantero de Barcelona SC, tras la derrota frente a Aucas",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/dejamos-que-se-meta-gente-de-afuera-en-el-armado-del-equipo-no-hay-una-competencia-sana-las-polemicas-declaraciones-de-dario-benedetto-delantero-de-barcelona-sc-tras-la-derrota-frente-a-aucas-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-29T07:24:31.354353+00:00"
+    },
+    {
+      "titulo_original": "“El único que elige el equipo soy yo”, la respuesta de Pablo Trobbiani, DT de Barcelona SC, a Darío Benedetto",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/el-unico-que-elige-el-equipo-soy-yo-la-respuesta-de-pablo-trobbiani-dt-de-barcelona-sc-a-dario-benedetto-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-29T07:24:31.354353+00:00"
+    },
+    {
+      "titulo_original": "Pablo Trobbiani, técnico de Barcelona SC, tras perder ante Aucas: “Estamos dolidos, pedimos disculpas”",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/pablo-trobbiani-tecnico-de-barcelona-sc-tras-perder-ante-aucas-estamos-dolidos-pedimos-disculpas-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-29T07:24:31.354353+00:00"
+    },
+    {
+      "titulo_original": "Así queda la tabla de posiciones luego de la caída de Barcelona SC ante Aucas en la fecha 8 del hexagonal final de la Liga Ecuabet",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/asi-queda-la-tabla-de-posiciones-luego-de-la-caida-de-barcelona-sc-ante-aucas-por-la-fecha-8-del-hexagonal-final-de-liga-ecuabet-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-29T07:24:31.354353+00:00"
+    },
+    {
+      "titulo_original": "¡Derrumbe canario! Barcelona SC cae ante Aucas y se queda sin opciones de llegar a la Copa Libertadores 2027",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/en-vivo-barcelona-sc-vs-aucas-por-la-fecha-8-del-hexagonal-final-de-liga-ecuabet-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-29T07:24:31.354353+00:00"
+    },
+    {
+      "titulo_original": "Arquero uruguayo Fernando Muslera anuncia su retiro del fútbol luego de la derrota de Estudiantes de La Plata ante Palmeiras en la final de la Copa Libertadores",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/arquero-uruguayo-fernando-muslera-anuncia-su-retiro-del-futbol-luego-de-la-derrota-de-estudiantes-de-la-plata-ante-palmeiras-en-la-final-de-copa-libertadores-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-29T07:24:31.354353+00:00"
+    },
+    {
+      "titulo_original": "Liga de Quito derrota a domicilio a Macará y sigue de cerca el cupo a la Copa Libertadores",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/liga-de-quito-derrota-a-domicilio-a-macara-y-sigue-de-cerca-el-cupo-a-la-copa-libertadores-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-29T07:24:31.354353+00:00"
+    },
+    {
+      "titulo_original": "Ecuador cae ante Ghana en el repechaje femenino para el Mundial",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/ecuador-cae-ante-ghana-en-el-repechaje-femenino-para-el-mundial-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-29T07:24:31.354353+00:00"
     }
   ]
 }
