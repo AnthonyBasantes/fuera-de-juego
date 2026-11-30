@@ -1,137 +1,9 @@
 {
-  "actualizado": "2026-11-29T20:29:27.663739+00:00",
+  "actualizado": "2026-11-30T08:18:51.801269+00:00",
   "total": 200,
-  "nuevas": 41,
-  "descartadas": 19,
+  "nuevas": 16,
+  "descartadas": 20,
   "noticias": [
-    {
-      "titulo_original": "Éric Cantona: ‘If I regret something about the kung fu kick, it’s that I would love to kick him in another place’",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/nov/26/eric-cantona-interview-new-documentary",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-26T21:29:41.896043+00:00"
-    },
-    {
-      "titulo_original": "Sunderland v Jagiellonia Bialystok, Crystal Palace v Real Sociedad, and more: Europa League – live",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/live/2026/nov/26/sunderland-v-jagiellonia-bialystok-crystal-palace-v-real-sociedad-and-more-europa-league-live",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-26T21:29:41.896043+00:00"
-    },
-    {
-      "titulo_original": "Fifa staff asked to attend interviews as Infantino sell-off scheme investigated",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/nov/26/fifa-gianni-infantino-sell-off-scheme-investigated",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-26T21:29:41.896043+00:00"
-    },
-    {
-      "titulo_original": "Crowd trouble at Besiktas v Hapoel Be’er-Sheva leads to diplomatic incident",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/nov/26/crowd-trouble-besiktas-hapoel-beer-sheva-diplomatic-incident-israel-palestine",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-26T21:29:41.896043+00:00"
-    },
-    {
-      "titulo_original": "Football Daily | Bayern Munich go from bad to worse with own goals on and off the pitch",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/nov/26/football-daily-newsletter-bayern-munich",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-26T21:29:41.896043+00:00"
-    },
-    {
-      "titulo_original": "Champions League review: Lille monster Bayern, De Bruyne’s sad return and more United chaos",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/nov/26/champions-league-review-lille-bayern-munich-kevin-de-bruyne-napoli",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-26T21:29:41.896043+00:00"
-    },
-    {
-      "titulo_original": "Manchester United, Liverpool and Spurs using same law firm to set up legal claim against City",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/nov/26/manchester-united-liverpool-tottenham-arsenal-city-legal-claim-financial-breaches-damages",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-26T21:29:41.896043+00:00"
-    },
-    {
-      "titulo_original": "‘We are on the edge’: how Swedish league declined from summit of women’s game",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/nov/26/damallsvenskan-swedish-league-decline-fans-attendances-media-coverage-finances",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-26T21:29:41.896043+00:00"
-    },
-    {
-      "titulo_original": "David Squires on … youth development and nightmare parents on the touchline",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/sport/picture/2026/nov/27/david-squires-cartoon-youth-development-and-nightmare-football-parents",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-26T21:29:41.896043+00:00"
-    },
-    {
-      "titulo_original": "Manchester United held in Lisbon: is Mauricio Pochettino just unlucky? | Football Weekly",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/video/2026/nov/26/manchester-united-held-in-lisbon-is-mauricio-pochettino-just-unlucky-football-weekly",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-26T21:29:41.896043+00:00"
-    },
-    {
-      "titulo_original": "Así queda la tabla de los mejores terceros del Mundial Sub-17: Ecuador asegura su clasificación a los dieciseisavos",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/asi-queda-la-tabla-de-los-mejores-terceros-del-mundial-sub-17-ecuador-asegura-su-clasificacion-a-los-16avos-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-26T21:29:41.896043+00:00"
-    },
-    {
-      "titulo_original": "La Tri femenina afina detalles en Marruecos para su debut en el repechaje rumbo al Mundial 2027",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/la-tri-femenina-afina-detalles-en-marruecos-para-su-debut-en-el-repechaje-rumbo-al-mundial-2027-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-26T21:29:41.896043+00:00"
-    },
-    {
-      "titulo_original": "Jhegson Méndez llamó “ladrones” a los hinchas de Barcelona SC tras ser expulsado de Independiente del Valle",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/jhegson-mendez-llamo-ladrones-a-los-hinchas-de-barcelona-sc-tras-ser-expulsado-en-independiente-del-valle-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-26T21:29:41.896043+00:00"
-    },
-    {
-      "titulo_original": "Gustavo Álvarez, DT de Liga de Quito, sobre el proyecto albo para la siguiente temporada: “Estoy las 24 horas trabajando muchísimo en Liga, en el presente y en 2027”",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/gustavo-alvarez-dt-de-liga-de-quito-sobre-el-proyecto-albo-para-la-siguiente-temporada-estoy-24-horas-trabajando-muchisimo-en-liga-en-el-presente-y-en-el-2027-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-26T21:29:41.896043+00:00"
-    },
-    {
-      "titulo_original": "Estas son las selecciones clasificadas a los dieciseisavos de final del Mundial Sub-17: Ecuador está entre los mejores terceros",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/estas-son-las-selecciones-clasificadas-a-dieciseisavos-de-final-del-mundial-sub-17-ecuador-esta-entre-los-mejores-terceros-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-26T21:29:41.896043+00:00"
-    },
-    {
-      "titulo_original": "“No es fácil el hexagonal y Barcelona SC está peleando en silencio”, la lectura de Pablo Trobbiani tras partido con Independiente del Valle",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/no-es-facil-el-hexagonal-y-barcelona-sc-esta-peleando-en-silencio-la-lectura-de-pablo-trobbiani-tras-partido-con-independiente-del-valle-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-11-26T21:29:41.896043+00:00"
-    },
     {
       "titulo_original": "¡Ecuador está en los dieciseisavos! La mini-Tri asegura su clasificación en el Mundial Sub-17",
       "fuente": "El Universo - Ecuador",
@@ -1603,6 +1475,134 @@
       "categoria": "ecuador",
       "estado": "pendiente",
       "fecha_detectada": "2026-11-29T20:29:27.663739+00:00"
+    },
+    {
+      "titulo_original": "Arsenal not at their best - but do they have realistic title rivals?",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmq8l3xvp0vdo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-30T08:18:51.801269+00:00"
+    },
+    {
+      "titulo_original": "Has Scotland got another three-team title race on its hands?",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6y490y2j0vjo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-30T08:18:51.801269+00:00"
+    },
+    {
+      "titulo_original": "Richarlison on Man Utd's radar for January - Monday's gossip",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/ck5y1vne89pro?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-30T08:18:51.801269+00:00"
+    },
+    {
+      "titulo_original": "Brazil legend Neymar passes 500 career goals",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-30T08:18:51.801269+00:00"
+    },
+    {
+      "titulo_original": "In-form McBurnie leading 'surprise package' Hull's rise",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/ckreg5er8l0po?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-30T08:18:51.801269+00:00"
+    },
+    {
+      "titulo_original": "Who has made Troy's Premier League team of the week?",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cm3egp9x124lo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-30T08:18:51.801269+00:00"
+    },
+    {
+      "titulo_original": "Underdogs Wales aim to take down 'top dogs' Norway",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c3y0xq4050z5o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-30T08:18:51.801269+00:00"
+    },
+    {
+      "titulo_original": "109-year-old Sirius win Swedish title for first time on dramatic final day",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c9p835mr6vrgo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-30T08:18:51.801269+00:00"
+    },
+    {
+      "titulo_original": "'Clear as day!' - pundits baffled by Gyokeres handball call",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/ck4gnjw29lw8o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-30T08:18:51.801269+00:00"
+    },
+    {
+      "titulo_original": "Did Gabriel foul Donnarumma on Arsenal equaliser?",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cqvg2mx322z5o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-30T08:18:51.801269+00:00"
+    },
+    {
+      "titulo_original": "Did 'brilliant' Maddison mean to score direct from corner?",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/c9zr51lmpj88o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-30T08:18:51.801269+00:00"
+    },
+    {
+      "titulo_original": "Watch highlights as Hearts beat Celtic in Scottish Premiership",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/videos/cmrlg2n5egpxo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-30T08:18:51.801269+00:00"
+    },
+    {
+      "titulo_original": "Football Daily",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sounds/play/p0pqk4wf?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-30T08:18:51.801269+00:00"
+    },
+    {
+      "titulo_original": "Premier League: 10 talking points from the weekend’s action",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/nov/30/premier-league-10-talking-points-from-the-weekend-action",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-30T08:18:51.801269+00:00"
+    },
+    {
+      "titulo_original": "Gyökeres hands us the perfect finale to a Premier League age of rage classic | Barney Ronay",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-viktor-gyokeres-handball-penalty-premier-league",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-30T08:18:51.801269+00:00"
+    },
+    {
+      "titulo_original": "‘It threw me off my bowling a bit’: Isobel Goodwin living dream after England callup",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/nov/25/isobel-goodwin-england-callup-london-city-lionesses-bowling",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-11-30T08:18:51.801269+00:00"
     }
   ]
 }
