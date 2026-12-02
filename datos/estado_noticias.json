@@ -7,356 +7,6 @@
   },
   "noticias": [
     {
-      "titulo": "Can Borussia Dortmund finally end their title wait? Three big questions for Bundesliga leaders",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/nov/27/borussia-dortmund-bundesliga",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Nations Championship finale, Merseyside derby and Qatar GP – follow with us",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/sport/2026/nov/27/nations-championship-finale-merseyside-derby-and-qatar-gp-follow-with-us",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Search for next USMNT head coach needs to prioritize competence over fame",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/nov/25/usmnt-head-coach-search",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Women’s transfer window summer 2026: all deals from world’s top six leagues",
-      "categoria": "fichajes",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/ng-interactive/2026/sep/01/womens-transfer-window-summer-2026-all-deals-from-worlds-top-six-leagues",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Men’s transfer window summer 2026: all deals from Europe’s top five leagues",
-      "categoria": "fichajes",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/ng-interactive/2026/sep/01/mens-transfer-window-summer-2026-all-deals-from-europes-top-five-leagues",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Orense sueña con salvarse del descenso tras goleada a domicilio sobre Delfín",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/orense-suena-con-salvarse-del-descenso-tras-goleada-a-domicilio-sobre-delfin-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Grecia será el rival de Ecuador en los dieciseisavos de final del Mundial Sub-17: estos son los 3 impactos deportivos",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/grecia-sera-el-rival-de-ecuador-en-los-dieciseisavos-de-final-del-mundial-sub-17-estos-son-los-3-impactos-deportivos-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Independiente del Valle recibe una multa de $ 20.000 por infracción publicitaria en su premiación",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/independiente-del-valle-recibe-una-multa-de-20000-por-infraccion-publicitaria-en-su-premiacion-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Tres clubes de la Premier League piden venta del Manchester City",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/tres-clubes-de-la-premier-league-piden-venta-del-manchester-city-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Eryc Castillo sería convocado a la selección de Ecuador para la fecha FIFA de marzo",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/eryc-castillo-seria-convocado-a-la-seleccion-de-ecuador-para-la-fecha-fifa-de-marzo-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Ecuador enfrentará a Grecia en los dieciseisavos de final del Mundial Sub-17 de Qatar 2026",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/ecuador-enfrentara-a-grecia-en-los-dieciseisavos-de-final-del-mundial-sub-17-de-catar-2026-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Juan Alfredo Cuentas será candidato a presidente de Barcelona SC en las elecciones de diciembre de 2026",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/alfredo-cuentas-sera-candidato-a-presidente-de-barcelona-sc-en-las-elecciones-de-diciembre-de-2026-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Así está el ‘ranking’ de la Conmebol para el Mundial de Clubes 2029, antes de la final de Copa Libertadores 2026",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/asi-esta-el-ranking-de-la-conmebol-para-el-mundial-de-clubes-2029-previo-a-la-final-de-copa-libertadores-2026-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Mundial Sub-17: Ecuador tiene dos posibles rivales para los dieciseisavos de final",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/mundial-sub-17-ecuador-tiene-dos-posibles-rivales-para-los-dieciseisavos-de-final-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "“¡Te metieron cuatro!“: hincha se burla de Javier Gandolfi, ex director técnico de Independiente del Valle, tras goleada sufrida en el fútbol mexicano",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/te-metieron-cuatro-hincha-se-burla-de-javier-gandolfi-ex-director-tecnico-de-independiente-del-valle-tras-goleada-sufrida-en-el-futbol-mexicano-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Barcelona SC, a elecciones: el número de socios y la concurrencia histórica a la asamblea del club más popular del Ecuador",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/barcelona-sc-a-elecciones-el-numero-de-socios-y-la-concurrencia-historica-a-la-asamblea-del-club-mas-popular-del-ecuador-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Luto en Liga de Quito: falleció Hugo Mantilla, una leyenda que deja huella en el fútbol ecuatoriano",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/fallecio-hugo-mantilla-exjugador-y-dirigente-de-liga-de-quito-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Universidad Católica vs. Independiente del Valle en la fecha 8: un duelo de la Liga Pro con tinte a una final anticipada de la Copa Ecuador 2026",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/universidad-catolica-vs-independiente-del-valle-por-la-fecha-8-un-duelo-de-liga-pro-con-sabor-a-final-anticipada-de-la-copa-ecuador-2026-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Mundial Sub-17: ¿cuándo se jugarán los dieciseisavos de final y qué día jugaría Ecuador?",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/mundial-sub-17-cuando-se-jugaran-los-dieciseisavos-de-final-y-que-dia-jugara-ecuador-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "¿A qué hora y dónde ver EN VIVO Chelsea de Moisés Caicedo vs. Nottingham Forest por la Premier League?",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/a-que-hora-y-donde-ver-en-vivo-chelsea-de-moises-caicedo-vs-nottingham-forest-por-la-premier-league-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "La Tri femenina se enfrenta a Ghana en busca de avanzar en el repechaje al Mundial 2027",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/la-tri-femenina-se-enfrenta-a-ghana-en-busca-de-avanzar-en-el-repechaje-al-mundial-2027-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Barcelona SC y Aucas se juegan una final anticipada por el último cupo a la Copa Libertadores 2027",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/barcelona-sc-y-aucas-se-juegan-una-final-anticipada-por-el-ultimo-cupo-a-la-copa-libertadores-2027-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "'You're not welcome here' - fans turn on Fofana as Chelsea lose again",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmqlqeqd4wg5o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "How a football team rebuilt after 19 players died in plane crash",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "'It doesn't come from me' - Eckert irked by Southampton's jibes at Boro",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cq8e0xrk2gwno?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Wilshere v Ramsey - Arsenal legends treading similar managerial paths",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cm1dvn9w1px4o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "How dad's embarrassment was making of Gross at Brighton",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cm3egnw0y0d0o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Gibbs-White scores twice as Forest beat struggling Chelsea",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cm5y10n8e737o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Gibbs-White stars, Fofana struggles - player ratings for Forest v Chelsea",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmwy85xxjgxvo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Celtic defend head of security amid Green Brigade row",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/ck1ewjw1qqn7o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Champions League to be a factor in Paz move - Saturday's gossip",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cqvg23jg6x78o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Chelsea must stick together in 'difficult moment' - Alonso",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cq3dgpj5xn0do?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Bremen fight back to earn draw in six-goal thriller",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cm0qjlq19qw3o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Glasner praises 'smart' Igor Jesus after Chelsea win",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/ck7v2lpe2rpgo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "I watched every Brighton game at Dortmund - Gross",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cw5y1e747375o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "The youngest Premier League goalscorers this season",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cme39v4w7ykqo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Gibbs-White and Igor Jesus fire Nottingham Forest past shaky Chelsea",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/nov/27/nottingham-forest-chelsea-premier-league-match-report",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Spygate tensions erupt at Southampton after Finn Azaz’s cry-baby celebration riles Boro",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/nov/27/southampton-middlesbrough-championship-match-report-spygate-finn-azaz",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Arteta sets Arsenal 100-point Premier League target to emulate Manchester City",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/nov/27/arteta-sets-arsenal-100-point-premier-league-target-to-emulate-manchester-city",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Columbus Crew eliminate Messi and Inter Miami from MLS playoffs with stoppage-time strike",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/nov/27/inter-miami-columbus-crew-mls-playoffs-lionel-messi",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "‘My Tottenham was born’: De Zerbi harks back to opening defeat for Sunderland return",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/nov/27/roberto-de-zerbi-tottenham-sunderland",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "USWNT seal Women’s World Cup qualification with 8-0 win over El Salvador",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/nov/27/uswnt-el-salvador-womens-world-cup-qualifier",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Barcelona SC presenta reclamo por el arbitraje ante Independiente del Valle y denuncia a Jhegson Méndez",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/barcelona-sc-presenta-reclamo-por-el-arbitraje-ante-independiente-del-valle-y-denuncia-a-jhegson-mendez-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Moisés Caicedo jugó como defensa central en la derrota 3-2 del Chelsea ante Nottingham Forest",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/moises-caicedo-jugo-como-defensa-central-en-la-derrota-3-2-del-chelsea-ante-nottingham-forest-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "A defence with relegation written all over it - no Man Utd honeymoon for Pochettino",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "From jeers to European dreams - how Farke transformed Leeds",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cm782446d9n6o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Whose Man Utd days look numbered? Player ratings",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6x2wjegj9nko?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Lens striker Sima scores five goals in 38 minutes",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cw05399rqzqvo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Will 2024 version of Palmer ever re-emerge for Chelsea?",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cwzd9yj44190o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
       "titulo": "Difficult to be positive after Brentford loss - Pochettino",
       "categoria": "mundial",
       "fuente": "BBC Sport - Futbol",
@@ -1404,6 +1054,356 @@
       "categoria": "ecuador",
       "fuente": "El Universo - Ecuador",
       "enlace_fuente": "https://eluniverso.com/deportes/futbol/vicente-sanchez-extecnico-de-emelec-opcion-para-dirigir-al-toluca-esto-dice-la-prensa-de-mexico-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Wilcox out, anyone else? What does it mean for Pochettino and Man Utd?",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "From non-league to Premier League - Thomas-Asante relishes fairytale rise",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cqe8762x3w35o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Have England made most of lengthy World Cup qualification?",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/ckyvdgp70qllo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Bullish Wilkinson says Wales can still reach World Cup",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/ckge3x994533o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Neymar 'never wanted to leave' PSG after Mbappe fallout",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c8g46nvdd15go?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Thomas-Asante double earns Coventry win over Ipswich",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cr8685w9685wo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Republic of Ireland's first-leg display 'deserves credit' - Ward",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/articles/cwvg2k15nve0o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Chelsea fans 'entitled' to boo Fofana, says boss Alonso",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6gm3ny71ydxo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Arsenal 'owed a lot' by VAR - Arteta",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cj1dvzpd63zlo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Man City's guilty verdict and the growing concerns of their players",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cm702j22zwp3o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Bayern still want Ngumoha deal - Wednesday's gossip",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c85y12w992vqo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Freedman in talks over Forest sporting director job",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c65y190e0rnmo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Man Utd director of football Wilcox leaves club",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c920xkmdz55no?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "What did we learn from NI's friendlies against Greece?",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cq1k9p4j13pzo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Norway comeback sinks Wales in World Cup play-off",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/c51k9p48l1zko?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Lampard praises 'invaluable' match-winner Thomas-Asante",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cq8e09wkre1yo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Highlights: Northern Ireland beat Greece in friendly",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cm04wvn0n41po?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Entire world needs VAR explanation - Maresca",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/c63eg0jq2x24o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Littler would pick Man Utd staying up over third world title",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/darts/articles/cwp9dk587v43o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "'Entire world' needs to see answers from VAR - Maresca",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cwr5gzn49pjzo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Football Daily",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sounds/play/p0pqxdqh?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "After yet more VAR controversy - is a challenge system the answer?",
+      "categoria": "polemicas",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cw782zm8erkpo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "'Bellingham would never lie' - Mourinho defends red card",
+      "categoria": "polemicas",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cw7v2men5pnyo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "What next for Arsenal after Slegers' departure?",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cxvg27glmqmdo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Former Man Utd coach Binnion named Blackpool boss",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cwx2e73zd28po?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Why will Arteta not be on touchline for Brentford v Arsenal?",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cq808xl41kzgo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Kenya part company with McCarthy seven months before Afcon",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmlydk9yq94wo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Wilcox the latest fall guy under Ratcliffe as exit exposes cracks at Manchester United  | Jamie Jackson",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/01/wilcox-the-latest-fall-guy-under-ratcliffe-as-exit-exposes-cracks-at-manchester-united",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "England close on Women’s World Cup after Stanway double in Ukraine playoff",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/01/ukraine-england-womens-world-cup-playoff-first-leg-match-report",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Scotland face struggle to qualify for Women’s World Cup after Vinberg lifts Sweden",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/01/scotland-sweden-womens-world-cup-playoff-first-leg-match-report",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Thomas-Asante keeps up Coventry’s home comforts against stalling Ipswich",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/01/coventry-ipswich-premier-league-match-report",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Premier League news: Arteta insists Arsenal are ‘owed a lot’ over referee decisions",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/01/premier-league-news-mikel-arteta-arsenal-referees-liverpool-chelsea-everton",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Clubs could receive vital windfalls for developing Champions League stars",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/01/clubs-could-receive-vital-windfalls-for-developing-champions-league-stars",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Son of Celtic’s main shareholder uses AGM to launch stinging attack on Rodgers",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/01/son-of-celtics-main-shareholder-uses-agm-to-launch-stinging-attack-on-rodgers",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Managers to be allowed VAR-style challenges to refereeing decisions in EFL Trophy",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/01/managers-var-style-challenges-referee-decisions-efl-trophy-football-video-support-fvs",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "David Squires on … the drama getting out of hand in Arsenal’s grudge draw with City",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/picture/2026/dec/01/david-squires-on-drama-arsenal-manchester-city-handball-controversy",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "USWNT World Cup squad projection: who will Emma Hayes take to Brazil?",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/01/uswnt-womens-world-cup-squad-projection-roster",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "How Sirius went from ultimate choke to last-gasp Swedish title triumph",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/01/ik-sirius-allsvenskan-title-triumph-goteborg-hammarby-vasteras-final-day",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Manchester City need Pro Ref apology for sake of ‘entire world’, claims Maresca",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/01/manchester-city-pro-ref-apology-entire-world-enzo-maresca-arsenal",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Kyra Cooney-Cross braces for ‘emotional’ Matildas homecoming after mother’s death",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/01/arsenal-kyra-cooney-cross-matildas-emotional-homecoming-vs-colombia-mother-cancer",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Southampton win Spygate showdown and Cambridge savage Posh | Football Weekly – video",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/video/2026/dec/01/southampton-win-spygate-showdown-and-cambridge-savage-posh-football-weekly-video",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "La selección femenina de Ecuador pierde 0-1 con Sudáfrica y se queda sin cupo al Mundial de Brasil 2027",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/la-seleccion-femenina-de-ecuador-pierde-0-1-con-sudafrica-y-se-queda-sin-cupo-al-mundial-de-brasil-2027-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Gobierno de Uruguay considera jurídicamente inviable un tercer mandato de Ignacio Alonso en la Asociación Uruguaya de Fútbol",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/gobierno-de-uruguay-considera-juridicamente-inviable-un-tercer-mandato-de-ignacio-alonso-al-mando-de-la-asociacion-uruguaya-de-futbol-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Ecuador vs. Sudáfrica en el Mundial Femenino 2027: hora y dónde ver a la Tri en vivo",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/ecuador-vs-sudafrica-por-el-mundial-femenino-2027-hora-y-donde-ver-a-la-tri-en-vivo-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Ecuador cae 3-4 ante Grecia en los penales y se elimina en el Mundial Sub-17 Qatar 2026",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/en-vivo-ecuador-vs-grecia-por-los-dieciseisavos-del-mundial-sub-17-qatar-2026-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Jordi Cruyff, exseleccionador de Ecuador, es uno de los candidatos para ser director deportivo del Manchester United",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/jordi-cruyff-exseleccionador-de-ecuador-es-uno-de-los-candidatos-para-ser-director-deportivo-del-manchester-united-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Seleccionado de México, que sumó minutos en el Mundial de Norteamérica 2026, dio positivo en control antidopaje",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/seleccionado-de-mexico-que-sumo-minutos-en-el-mundial-de-norteamerica-2026-dio-positivo-en-control-antidopaje-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Por qué Luis Fragozo no fue convocado para el partido de Ecuador contra Grecia en el Mundial Sub-17 de Qatar 2026",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/por-que-luis-fragozo-no-fue-convocado-para-el-partido-de-ecuador-contra-grecia-en-el-mundial-sub-17-de-qatar-2026-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "“Enner Valencia desmiente sus 37 años, que la selección de Ecuador no cuente con él porque se retiró o porque allí no hay ambiente es curioso”",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/enner-valencia-desmiente-sus-37-anos-que-la-seleccion-de-ecuador-no-cuente-con-el-porque-se-retiro-o-porque-alli-no-hay-ambiente-es-curioso-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "“Está cumpliendo con creces”, destaca la prensa internacional sobre la actuación de Enner Valencia en Boca Juniors",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/esta-cumpliendo-con-creces-destaca-la-prensa-internacional-sobre-la-actuacion-de-enner-valencia-en-boca-juniors-nota/",
       "estado": "pendiente"
     }
   ]
