@@ -7,293 +7,6 @@
   },
   "noticias": [
     {
-      "titulo": "Diego Martínez, DT de Universidad Católica, confirma dos bajas sensibles para la final de la Copa Ecuador ante Independiente del Valle",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/diego-martinez-confirma-dos-bajas-sensibles-de-universidad-catolica-para-la-final-de-la-copa-ecuador-ante-independiente-del-valle-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Willian Pacho recuerda sus inicios en el fútbol: “Nunca imaginé que podía ser profesional”",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/willian-pacho-recuerda-sus-inicios-en-el-futbol-nunca-imagine-que-podia-ser-profesional-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "España clasifica a su quinta final del Mundial Sub-17 tras eliminar a Senegal",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/espana-clasifica-a-su-quinta-final-del-mundial-sub-17-tras-eliminar-a-senegal-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "“Independiente, en todo lo que participa, tiene el objetivo de ganarlo″: Santiago Morales, gerente general de IDV, antes de la final de la Copa Ecuador",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/independiente-en-todo-lo-que-participa-tiene-el-objetivo-de-ganarlo-santiago-morales-gerente-general-de-idv-previo-a-la-final-de-la-copa-ecuador-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "¿A qué hora y dónde ver EN VIVO Independiente del Valle vs. Universidad Católica por la final de la Copa Ecuador?",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/a-que-hora-y-donde-ver-en-vivo-independiente-del-valle-vs-universidad-catolica-por-la-final-de-la-copa-ecuador-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "¿Cómo le fue a Liga de Quito en 2026? El balance de sus 12 refuerzos y los cambios en el equipo",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/como-le-fue-a-liga-de-quito-en-2026-el-balance-de-sus-12-refuerzos-y-los-cambios-en-el-equipo-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "207? 77? 42? Calculating how many points Man City could be deducted",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Man Utd 'on a race to believe' - Pochettino",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmly797zdpy9o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Resurgent Wirtz named Premier League player of month",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cq4gny1mlnr8o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Mansfield-Spurs and Forest-Liverpool to air on BBC",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c65y1z198y09o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Have Newcastle made a mistake letting Woltemade go?",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "England, Spain and Kaka - what to expect from Women's World Cup draw",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "'Today might be the last day' - the bond between Bronze & Putellas",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cv62pnej4jr7o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Middlesbrough's Lankshear set to miss festive period",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmvg2728zz8lo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "San Siro day out turns into nightmare, but Sunderland 'still growing'",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Too late to sign Fernandes? FPL gameweek 15 dilemmas",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cr868ey95edeo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Notts County hold off Guiseley fightback to reach FA Cup third round",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cr742vw2j3lko?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "The best goals from round two of the FA Cup",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cw0740zv05x4o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Late Gabriel header rescues point for Arsenal against Spurs",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "EFL preview: Smiles and frowns among ups and downs",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cw1md21zdlg9o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Fulham lose King and Sessegnon for several weeks",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cqvg250ejgz3o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Midfielders most affected as footballers' MND risk revealed",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Libya bids to host Afcon in 2031 or 2033",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/ck05322ln8jro?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Chelsea in race for Nusa - Friday's gossip",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmlyjx20e09wo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Eidur to Andri: The Gudjohnsen propelling Blackburn's promotion bid",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c98r73x74d00o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "'Non-negotiable' - Frank rules out January Palace exit for Mateta",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6ewvqjw4keyo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Martin hopes Chaplin goal marks his Leicester arrival",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmy0e6z43zddo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Coventry compiling Manchester United delay dossier; Women’s World Cup draw: football news – live",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-draw-premier-league-latest-and-more-football-news-live",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Fifa hopefuls should ‘reassess’ human rights risk of Saudi World Cup, warns trade union",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/11/fifa-hopefuls-should-reassess-human-rights-risk-of-saudi-world-cup-says-trade-union",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "The Championship title race is extremely tight. Who will be promoted to the Premier League?",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/11/championship-title-race-premier-league-wolves-middlesbrough-west-brom-stoke-promoted",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Premier League: 10 things to look out for this weekend",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/11/premier-league-10-things-to-look-out-for-this-weekend",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Growing rage with soccer’s technocrats allows the real disruptors off the hook | Aaron Timms",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/11/growing-rage-with-soccers-technocrats-allows-the-real-disruptors-off-the-hook",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "‘It is a huge honour’: Alexia Putellas tops the Guardian’s 100 best female footballers list for 2026",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/11/alexia-putellas-top-100-female-footballers-for-2026-interview",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Ryan Gauld: ‘It would be terrible to imagine Vancouver without an MLS team’",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/11/ryan-gauld-it-would-be-terrible-to-imagine-vancouver-without-an-mls-team",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "The 100 best female footballers 2026: what we learned from the data",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/11/the-100-best-female-footballers-2026-what-we-learned-from-the-data",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Luis Noboa llega a Guayaquil y asegura que tiene las firmas para inscribir su candidatura a la presidencia de Barcelona SC",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/luis-noboa-llega-a-guayaquil-y-asegura-que-tiene-las-firmas-para-inscribir-su-candidatura-a-la-presidencia-de-barcelona-sc-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Moisés Caicedo da un nuevo paso fuera de las canchas: crea un instituto para formar profesionales del deporte en Ecuador",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/moises-caicedo-da-un-nuevo-paso-fuera-de-las-canchas-crea-un-instituto-para-formar-profesionales-del-deporte-en-ecuador-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "La Libertadores 2027 espera por su último representante ecuatoriano: Aucas y Liga de Quito se juegan el cupo",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/aucas-y-liga-de-quito-se-juegan-el-ultimo-boleto-a-la-copa-libertadores-2027-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Independiente del Valle alcanza los 10 títulos en su historia: Richard Schunke y Junior Sornoza, los jugadores con más conquistas",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/idv-alcanza-los-10-titulos-en-su-historia-richard-schunke-y-junior-sornoza-los-jugadores-con-mas-conquistas-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Independiente del Valle hace historia: es el primer equipo en ganar dos Copas Ecuador",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/independiente-del-valle-hace-historia-es-el-primer-equipo-en-ganar-dos-copas-ecuador-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Estos son los equipos que han ganado la Copa Ecuador: Independiente del Valle y Universidad Católica buscan otro título",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/estos-son-los-equipos-que-han-ganado-la-copa-ecuador-independiente-del-valle-y-universidad-catolica-buscan-otro-titulo-nota/",
-      "estado": "pendiente"
-    },
-    {
       "titulo": "Busy schedule exposes Liverpool squad - will they act in January?",
       "categoria": "mundial",
       "fuente": "BBC Sport - Futbol",
@@ -1404,6 +1117,293 @@
       "categoria": "ecuador",
       "fuente": "El Universo - Ecuador",
       "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/tomamos-taxis-para-venir-al-estadio-esa-es-la-realidad-admite-pablo-trobbiani-dt-de-barcelona-sc-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Hull's winning streak is longest in Premier League - and sums up its unpredictability",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "The weird and wonderful phenomenon of 'positionless' players",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cvlyjp46gjgzo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Ex-Scotland defender Pressley resigns as Dundee boss",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/ckp80gqn592no?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Bradford expect 'world class' Man City opposition",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cqx2xz5475pdo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Cushing leading candidate to become Arsenal head coach",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "De Zerbi's January dilemma as Tottenham striker problems laid bare",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "'A lot of confusion' - why isn't Earps starting for London City?",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cr20v920218qo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Who has made Troy's Premier League team of the week?",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c64gnvvz0j12o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "PSG rival Arsenal for Nusa - Tuesday's gossip",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cw5y1merldkvo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Why McBurnie got yellow card for mask celebration - and Crooks didn't",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cqpv9gm1dlvpo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Hull punish Spurs' early errors to extend unbeaten run",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Two big mistakes cost Spurs in defeat by Hull - De Zerbi",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cmkg5xp2r0wxo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "The Irishman thriving in Norway after leaving Liverpool",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cm0l321z6lj7o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "European football agrees deal to protect player welfare",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cw0743g5v053o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Scottish Women's Football reported to Uefa over handling of bullying claims at club",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/news/articles/ckvg2yp69y56o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Rangers lose £14.7m despite profit on player sales",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6kgd89ygxnqo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Charity renews calls for temporary concussion subs",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cvze7z958wpjo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Rangers and Hibs face sanctions over use of flares",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/news/articles/ckeq48p5v379o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "David Squires on … a football journeyman serving up a Christmas classic",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/picture/2026/dec/15/david-squires-on-a-football-journeyman-serving-up-a-christmas-classic",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "The revamped Women’s Players’ Cup is about to enter the knockout stage – have the changes worked?",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/15/womens-players-cup-knockout-stage-have-the-changes-worked",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Thomas Frank bemoans ‘horrendous’ two-legged Carabao Cup semi-finals",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/15/thomas-frank-carabao-cup-semi-final-crystal-palace-sunderland",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Hull accept Tottenham’s festive gifts to climb into top six after Kinsky clanger",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/14/hull-tottenham-premier-league-match-report",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Only two Fifa council members took chance to read World Cup sell-off documents",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/14/only-two-fifa-council-members-took-chance-to-read-world-cup-sell-off-documents",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Ange Postecoglou locked in media battle but rediscovering his touch at Al-Nassr",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/15/ange-postecoglou-al-nassr-saudi-pro-league",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Manchester United’s defensive disasterclass leaves Pochettino with no easy fixes",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/14/manchester-united-defence-mauricio-pochettino-no-easy-fixes",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Folding clubs, pro-rel plans and $25m expansion fees: has USL become soccer’s wild west?",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/15/usl-club-folding-business-model-oakland-roots",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "VAR adds plenty of drama but is it worth the cost? Perhaps not | Jonathan Wilson",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/14/is-var-worth-the-cost-perhaps-not",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Pochettino insists Manchester United ‘cannot give up’ and have quality to stay up",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/13/mauricio-pochettino-crystal-palace-manchester-united-premier-league",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Barcelona SC busca reconstruirse para 2027: los cambios que necesita tras un año de fracasos",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/barcelona-sc-busca-reconstruirse-para-2027-los-cambios-que-necesita-tras-un-ano-de-fracasos-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "“El camerino siempre estuvo unido”, asegura Pablo Trobbiani, DT de Barcelona SC",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/el-camerino-siempre-estuvo-unido-asegura-pablo-trobbiani-dt-de-barcelona-sc-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Liga de Quito, Independiente del Valle y Barcelona SC, entre los 30 mejores del ‘ranking’ de Conmebol de 2027",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/liga-de-quito-independiente-del-valle-y-barcelona-sc-entre-los-30-mejores-del-ranking-conmebol-2027-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Presidente de Libertad FC lanza crítica a Barcelona SC: “Siempre es un equipo favorecido”",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/presidente-de-libertad-fc-lanza-critica-a-barcelona-sc-siempre-es-un-equipo-favorecido-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Macará asegura haber pagado la opción de compra por Franco Posse; el jugador devolvió el dinero y quiere ser agente libre",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/macara-asegura-haber-pagado-la-opcion-de-compra-por-franco-posse-el-jugador-devolvio-el-dinero-y-quiere-ser-agente-libre-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "“Estamos muy avanzados con la renovación”, asegura Norberto Araujo, DT de Aucas",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/estamos-muy-avanzados-con-la-renovacion-asegura-norberto-araujo-dt-de-aucas-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Ayrton Preciado, a solo ‘una firma’ de regresar a Emelec para la temporada 2027",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/ayrton-preciado-a-solo-una-firma-de-regresar-a-emelec-para-la-temporada-2027-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Pese a haber un solo candidato, ¿debe haber elecciones en Barcelona SC?",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/pese-a-haber-un-solo-candidato-debe-haber-elecciones-en-barcelona-sc-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Independiente del Valle es el campeón de la Liga Ecuabet 2026, pero ¿fue regular durante toda la temporada? Los datos dicen que no",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/independiente-del-valle-es-el-campeon-de-la-liga-ecuabet-2026-pero-fue-regular-durante-toda-la-temporada-los-datos-dicen-que-no-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Macará fue el equipo de mejor rendimiento en el hexagonal por el título de la Liga Ecuabet 2026",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/macara-fue-el-equipo-de-mejor-rendimiento-en-el-hexagonal-por-el-titulo-de-la-liga-ecuabet-2026-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Río Aguarico se convierte en el primer equipo de la Amazonía que jugará en el fútbol profesional de Ecuador",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/rio-aguarico-se-convierte-en-el-primer-equipo-de-la-amazonia-que-jugara-en-el-futbol-profesional-de-ecuador-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Conmebol le da la bienvenida a Liga de Quito a la Copa Sudamericana 2027 con un mensaje especial",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/conmebol-le-da-la-bienvenida-a-liga-de-quito-a-la-copa-sudamericana-2027-con-un-mensaje-especial-nota/",
       "estado": "pendiente"
     }
   ]
