@@ -1,97 +1,9 @@
 {
-  "actualizado": "2026-12-16T21:02:44.033190+00:00",
+  "actualizado": "2026-12-17T05:50:26.810122+00:00",
   "total": 200,
-  "nuevas": 43,
-  "descartadas": 12,
+  "nuevas": 11,
+  "descartadas": 13,
   "noticias": [
-    {
-      "titulo_original": "Manchester City y Chelsea igualan en un vibrante partido de Premier League",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/en-vivo-manchester-city-vs-chelsea-por-la-fecha-15-de-la-premier-league-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-13T04:24:05.339559+00:00"
-    },
-    {
-      "titulo_original": "Liverpool deja escapar puntos de local ante Leeds en la Premier League",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/liverpool-deja-escapar-puntos-de-local-ante-leeds-en-la-premier-league-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-13T04:24:05.339559+00:00"
-    },
-    {
-      "titulo_original": "“El control económico no sirve para salvar a los clubes”, apunta Miguel Ángel Loor, presidente de la Liga Pro",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/el-control-economico-no-sirve-para-salvar-a-los-clubes-apunta-miguel-angel-loor-presidente-de-la-liga-pro-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-13T04:24:05.339559+00:00"
-    },
-    {
-      "titulo_original": "Franco Posse rechaza opción de compra de Macará y sería agente libre",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/franco-posse-rechaza-opcion-de-compra-de-macara-y-seria-agente-libre-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-13T04:24:05.339559+00:00"
-    },
-    {
-      "titulo_original": "“Los dirigentes de turno de Barcelona SC no entienden de fútbol”, la ácida crítica de César Farías, extécnico torero",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/los-dirigentes-de-turno-de-barcelona-sc-no-entienden-de-futbol-la-acida-critica-de-cesar-farias-extecnico-torero-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-13T04:24:05.339559+00:00"
-    },
-    {
-      "titulo_original": "Así quedaron los grupos del Mundial Femenino Brasil 2027",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/asi-quedaron-los-grupos-del-mundial-femenino-brasil-2027-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-13T04:24:05.339559+00:00"
-    },
-    {
-      "titulo_original": "¿A qué hora y dónde ver EN VIVO Chelsea, de Moisés Caicedo, vs. Manchester City, de Erling Haaland, por la Premier League?",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/a-que-hora-y-donde-ver-en-vivo-chelsea-de-moises-caicedo-vs-manchester-city-de-erling-haaland-por-la-premier-league-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-13T04:24:05.339559+00:00"
-    },
-    {
-      "titulo_original": "Universidad Católica se desinfló en el hexagonal y afrontará un camino más complicado en la Copa Libertadores 2027",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/universidad-catolica-se-desinflo-en-el-hexagonal-y-afrontara-un-camino-mas-complicado-en-la-copa-libertadores-2027-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-13T04:24:05.339559+00:00"
-    },
-    {
-      "titulo_original": "Jornada decisiva para el descenso a la serie B: Delfín, el más opcionado, pero Orense no debe caer goleado en su estadio",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/jornada-decisiva-para-el-descenso-a-la-serie-b-delfin-el-mas-opcionado-pero-orense-no-debe-caer-goleado-en-su-estadio-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-13T04:24:05.339559+00:00"
-    },
-    {
-      "titulo_original": "Independiente del Valle y sus entrenadores: ¿el éxito está en los técnicos o en el modelo del club?",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/independiente-del-valle-y-sus-entrenadores-el-exito-esta-en-los-tecnicos-o-en-el-modelo-del-club-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-13T04:24:05.339559+00:00"
-    },
-    {
-      "titulo_original": "Kane wins BBC Sports Personality of the Year 2026",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-13T21:31:39.886214+00:00"
-    },
     {
       "titulo_original": "Who 'blended into the bleakness'? Player ratings for Crystal Palace v Man Utd",
       "fuente": "BBC Sport - Futbol",
@@ -1603,6 +1515,94 @@
       "categoria": "ecuador",
       "estado": "pendiente",
       "fecha_detectada": "2026-12-16T21:02:44.033190+00:00"
+    },
+    {
+      "titulo_original": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-17T05:50:26.810122+00:00"
+    },
+    {
+      "titulo_original": "Why Arsenal & Man City enter play-offs without fear",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-17T05:50:26.810122+00:00"
+    },
+    {
+      "titulo_original": "'It still feels like the beginning' - Timber extends Arsenal deal",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c3dx1w7djjk2o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-17T05:50:26.810122+00:00"
+    },
+    {
+      "titulo_original": "When is the EFL Cup semi-final draw?",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c1kx39230dzo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-17T05:50:26.810122+00:00"
+    },
+    {
+      "titulo_original": "Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-17T05:50:26.810122+00:00"
+    },
+    {
+      "titulo_original": "Shaw helps see off Austria Vienna but Manchester City must settle for WCL playoffs",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/16/manchester-city-austria-vienna-womens-champions-league-match-report",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-17T05:50:26.810122+00:00"
+    },
+    {
+      "titulo_original": "Crystal Palace’s Quinten Timber fells Sunderland to book Carabao Cup semi-final",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/16/crystal-palace-sunderland-carabao-cup-quarter-final-match-report",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-17T05:50:26.810122+00:00"
+    },
+    {
+      "titulo_original": "The 100 best female footballers in the world 2026",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/ng-interactive/2026/dec/08/the-100-best-female-footballers-in-the-world-2026",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-17T05:50:26.810122+00:00"
+    },
+    {
+      "titulo_original": "Universidad Católica confirma a Sergio Pellicer como su nuevo entrenador para la temporada 2027",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/universidad-catolica-confirma-a-sergio-pellicer-como-su-nuevo-entrenador-para-la-temporada-2027-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-17T05:50:26.810122+00:00"
+    },
+    {
+      "titulo_original": "Aucas renueva a Norberto Araujo y confirma su continuidad para la temporada 2027: estos son sus números como entrenador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/aucas-renueva-a-norberto-araujo-y-confirma-su-continuidad-como-dt-para-la-temporada-2027-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-17T05:50:26.810122+00:00"
+    },
+    {
+      "titulo_original": "Conmebol tendrá hasta ocho cupos para el Mundial 2030: estos son los tres impactos deportivos del día",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/conmebol-tendra-hasta-ocho-cupos-para-el-mundial-2030-estos-son-los-tres-impactos-deportivos-del-dia-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-17T05:50:26.810122+00:00"
     }
   ]
 }
