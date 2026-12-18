@@ -7,118 +7,6 @@
   },
   "noticias": [
     {
-      "titulo": "Volante colombiano Edwin Cardona tendría propuesta de un club de Guayaquil, según prensa cafetera: ¿Barcelona SC o Emelec?",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/volante-colombiano-edwin-cardona-tendria-propuesta-de-un-club-de-guayaquil-segun-prensa-cafetera-barcelona-sc-o-emelec-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Joaquín Papa, DT de Independiente del Valle, se despidió del club con un triplete histórico: “Nos vamos con el corazón lleno”",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/joaquin-papa-dt-de-independiente-del-valle-se-despidio-del-club-con-un-triplete-historico-nos-vamos-con-el-corazon-lleno-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Aucas se mete a la Copa Libertadores 2027 tras goleada sobre Macará",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/aucas-se-mete-a-la-copa-libertadores-2027-tras-goleada-sobre-macara-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Liga de Quito se queda sin Copa Libertadores para 2027: ganó, pero no le alcanzó",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/liga-de-quito-se-queda-sin-copa-libertadores-para-el-2027-gano-pero-no-le-alcanzo-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "“Muchos periodistas hablan mal de mí, pero no han logrado lo que he logrado yo en mi carrera”, apunta Deyverson, delantero de Liga de Quito",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/muchos-periodistas-hablan-mal-de-mi-pero-no-han-logrado-lo-que-yo-en-mi-carrera-apunta-deyverson-delantero-de-liga-de-quito-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "“Tomamos taxis para venir al estadio, esa es la realidad”, admite Pablo Trobbiani, DT de Barcelona SC",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/tomamos-taxis-para-venir-al-estadio-esa-es-la-realidad-admite-pablo-trobbiani-dt-de-barcelona-sc-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Hull's winning streak is longest in Premier League - and sums up its unpredictability",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "The weird and wonderful phenomenon of 'positionless' players",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cvlyjp46gjgzo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Ex-Scotland defender Pressley resigns as Dundee boss",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/ckp80gqn592no?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Bradford expect 'world class' Man City opposition",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cqx2xz5475pdo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Cushing leading candidate to become Arsenal head coach",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "De Zerbi's January dilemma as Tottenham striker problems laid bare",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "'A lot of confusion' - why isn't Earps starting for London City?",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cr20v920218qo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Who has made Troy's Premier League team of the week?",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c64gnvvz0j12o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "PSG rival Arsenal for Nusa - Tuesday's gossip",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cw5y1merldkvo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
       "titulo": "Why McBurnie got yellow card for mask celebration - and Crooks didn't",
       "categoria": "mundial",
       "fuente": "BBC Sport - Futbol",
@@ -1404,6 +1292,118 @@
       "categoria": "ecuador",
       "fuente": "El Universo - Ecuador",
       "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/el-nacional-negocia-con-johvani-ibarra-y-cleber-chala-para-conformar-su-cuerpo-tecnico-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "'Bring on relegation' - why some Man Utd fans want the drop",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Man Utd boss Pochettino happy with Rashford talks",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "'We wanted to win for Demi' – Tenerife dedicate win to De Miguel",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Brazil striker Endrick wants to leave Real Madrid",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Why the Scottish Premiership is Europe's most entertaining league",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "92 of 92: 'Shambolic' Rotherham struggling to arrest slide",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cme8770r5y50o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Time to buy Chelsea attackers? FPL gameweek 16 dilemmas",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c8vg22q2z269o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Players will be happy to join Man City - Maresca",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Swindon leave 'mediocre' training ground",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cr15eek80gy0o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Women’s Champions League draw; Endrick wants to leave Madrid; Maresca on City transfer business: football – live",
+      "categoria": "fichajes",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/live/2026/dec/18/weekend-football-countdown-premier-league-latest-and-more-football-news-live",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "‘Football is never linear’: Jaidon Anthony on Hackney cage football, wing play and Brentford",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/18/jaidon-anthony-interview-brentford",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Nick Cushing may not set pulses raising but is a safe-hands choice for Arsenal | Tom Garry",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "‘Leeds was a big learning point’: Jack Harrison on being valued and aiming high in MLS",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/18/jack-harrison-new-england-revolution-mls-cup-leeds",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Charlie Nicholas: ‘I knew my days were numbered when George Graham got the Arsenal job’",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/14/charlie-nicholas-arsenal-celtic-aberdeen-interview",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Alfredo Arias dejó más del 50 % de efectividad y un título tras su paso por Emelec",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/alfredo-arias-dejo-mas-del-50-de-efectividad-y-un-titulo-tras-su-paso-por-emelec-nota/",
       "estado": "pendiente"
     }
   ]
