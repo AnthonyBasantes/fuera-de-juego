@@ -7,62 +7,6 @@
   },
   "noticias": [
     {
-      "titulo": "PSG ease to victory against Paris FC in a derby that does not yet really matter",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/14/psg-paris-fc-derby-matter-ligue-1-luis-enrique",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "WSL talking points: Olsson makes history and Earps watches thrashing from bench",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/14/wsl-talking-points-beata-olsson-mary-earps",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Premier League: 10 talking points from the weekend’s action",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/14/premier-league-10-talking-points-from-the-weekends-action",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Charlie Nicholas: ‘I knew my days were numbered when George Graham got the Arsenal job’",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/14/charlie-nicholas-arsenal-celtic-aberdeen-interview",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "The Hotspot | Power to the people: how Udinese’s stadium became a renewable energy community hub",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/sport/2026/dec/14/power-to-the-people-how-udinese-stadium-became-renewable-energy-community-hub-the-hotspot-newsletter",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Harry Kane reveals twin 2027 targets to improve on memorable personal year",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/14/harry-kane-2027-ballon-dor-sports-peronality-of-the-year",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Maguire and Heaven’s clash of heads sums up United’s tragi-comedy | Ed Aarons",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/13/mauricio-pochettino-manchester-united-crystal-palace-premier-league",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Arsenal can cruise to title in a league made dysfunctional by 17 years of the City supremacy | Barney Ronay",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/13/manchester-city-chelsea-arsenal-premier-league-title-race",
-      "estado": "pendiente"
-    },
-    {
       "titulo": "Volante colombiano Edwin Cardona tendría propuesta de un club de Guayaquil, según prensa cafetera: ¿Barcelona SC o Emelec?",
       "categoria": "ecuador",
       "fuente": "El Universo - Ecuador",
@@ -1404,6 +1348,62 @@
       "categoria": "ecuador",
       "fuente": "El Universo - Ecuador",
       "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/alfredo-arias-vuelve-para-dirigir-emelec-al-que-le-dio-su-ultimo-titulo-en-2017-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Vrancken's Hearts keep believing to secure landmark win",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Netflix wins US rights for 2030 & 2034 World Cups",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Premier League: 10 things to look out for this weekend",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Barry at the double as dominant Everton end Fleetwood’s Carabao Cup adventure",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Liga de Quito prepara su Noche Blanca para el 23 de enero de 2027",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/liga-de-quito-prepara-su-noche-blanca-para-el-23-de-enero-de-2027-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Diego Martínez presenta su primera convocatoria para la selección de Ecuador sub-20",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/diego-martinez-presenta-su-primera-convocatoria-para-la-seleccion-de-ecuador-sub-20-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "El Nacional negocia con Johvani Ibarra y Cléber Chalá para conformar su cuerpo técnico",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/el-nacional-negocia-con-johvani-ibarra-y-cleber-chala-para-conformar-su-cuerpo-tecnico-nota/",
       "estado": "pendiente"
     }
   ]
