@@ -1,25 +1,9 @@
 {
-  "actualizado": "2026-12-18T21:57:43.575447+00:00",
+  "actualizado": "2026-12-19T05:09:02.891183+00:00",
   "total": 200,
-  "nuevas": 39,
-  "descartadas": 16,
+  "nuevas": 2,
+  "descartadas": 18,
   "noticias": [
-    {
-      "titulo_original": "What now as Dundee search for eighth manager in eight years?",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmj4r72j25z8o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-16T08:32:00.500422+00:00"
-    },
-    {
-      "titulo_original": "QPR boss wants VAR in Championship for specific scenarios",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmlyd0n7vprdo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-16T08:32:00.500422+00:00"
-    },
     {
       "titulo_original": "Swansea City stronger after Matos exit - Gorringe",
       "fuente": "BBC Sport - Futbol",
@@ -1603,6 +1587,22 @@
       "categoria": "ecuador",
       "estado": "pendiente",
       "fecha_detectada": "2026-12-18T21:57:43.575447+00:00"
+    },
+    {
+      "titulo_original": "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-19T05:09:02.891183+00:00"
+    },
+    {
+      "titulo_original": "¡No fue a Brasil! Emelec anuncia fichaje de Gregori Anangonó para el 2027",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/no-fue-a-brasil-emelec-anuncia-fichaje-de-gregori-anangono-para-el-2027-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-19T05:09:02.891183+00:00"
     }
   ]
 }
