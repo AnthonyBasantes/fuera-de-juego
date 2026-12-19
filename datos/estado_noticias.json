@@ -7,20 +7,6 @@
   },
   "noticias": [
     {
-      "titulo": "What now as Dundee search for eighth manager in eight years?",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmj4r72j25z8o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "QPR boss wants VAR in Championship for specific scenarios",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmlyd0n7vprdo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
       "titulo": "Swansea City stronger after Matos exit - Gorringe",
       "categoria": "mundial",
       "fuente": "BBC Sport - Futbol",
@@ -1404,6 +1390,20 @@
       "categoria": "ecuador",
       "fuente": "El Universo - Ecuador",
       "enlace_fuente": "https://eluniverso.com/deportes/futbol/pablo-repetto-y-el-titulo-logrado-con-independiente-santa-fe-de-colombia-es-una-de-las-alegrias-mas-grandes-que-me-ha-dado-el-futbol-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "¡No fue a Brasil! Emelec anuncia fichaje de Gregori Anangonó para el 2027",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/no-fue-a-brasil-emelec-anuncia-fichaje-de-gregori-anangono-para-el-2027-nota/",
       "estado": "pendiente"
     }
   ]
