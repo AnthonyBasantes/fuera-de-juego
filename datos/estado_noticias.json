@@ -7,90 +7,6 @@
   },
   "noticias": [
     {
-      "titulo": "Swansea City stronger after Matos exit - Gorringe",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c8qlqnzeddg2o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Do Liverpool have a big enough squad to compete on all fronts?",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/16/liverpool-squad-andoni-iraola-premier-league-europe-cups-opta",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "For goals scored, what was the most Scrooge-like run of festive fixtures? | The Christmas Knowledge",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/16/goals-scored-most-scrooge-like-run-of-festive-fixtures-christmas-knowledge",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Manchester United’s Eva Olid: ‘I hate people who prejudge and don’t give opportunities’",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/16/manchester-united-eva-olid-coach-wsl",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Cherki runs show as Manchester City rout 10-man Bradford to reach semis",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/15/manchester-city-bradford-carabao-cup-quarter-final-match-report",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Diallo asks for Fifa electoral commission chair to step down over neutrality worries",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/15/diallo-asks-for-fifa-electoral-commission-chair-to-step-down-amid-neutrality-worries",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Rui Pinto to lose safe house after Portuguese authorities confirm end of protected status",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/15/rui-pinto-lose-safe-house-portuguese-authorities-end-protected-witness-status-whistleblower-manchester-city",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Prince William claims Premier League financial rules are ‘not fit for purpose’",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/15/prince-william-claims-premier-league-financial-rules-are-not-fit-for-purpose",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Barcelona bus attacked by Real Zaragoza fans on way to Copa del Rey match",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/15/barcelona-bus-attacked-by-real-zaragoza-fans-on-way-to-copa-del-rey-match",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Hurry up and wait: twin burden of speed and accuracy puts VAR on the spot | William Ralston",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/15/video-assistant-referees-var-speed-accuracy-football-var",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Keep it tight? There are more early goals than ever in this Premier League season | Andrew Beasley",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/15/keep-it-tight-there-are-more-early-goals-than-ever-in-this-premier-league-season",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "‘It is a huge honour’: Alexia Putellas tops the Guardian’s 100 best female footballers list for 2026",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/11/alexia-putellas-top-100-female-footballers-for-2026-interview",
-      "estado": "pendiente"
-    },
-    {
       "titulo": "The 100 best female footballers 2026: what we learned from the data",
       "categoria": "mundial",
       "fuente": "The Guardian - Futbol",
@@ -1404,6 +1320,90 @@
       "categoria": "ecuador",
       "fuente": "El Universo - Ecuador",
       "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/no-fue-a-brasil-emelec-anuncia-fichaje-de-gregori-anangono-para-el-2027-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Fernandez v Cherki - Man City's revolving door at number 10",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Muller and Gauld help Vancouver win first MLS Cup",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Door 'even more closed' on Endrick exit - Mourinho",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "The people in football with a mission to save lives",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Rangers 'deeply concerned' over Rommens penalty denial",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6y808vm2r2zo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Do Celtic face goalkeeping conundrum for critical spell?",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Football Daily",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sounds/play/p0ptztml?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Liverpool v Spurs buildup as festive season kicks off; Mourinho closes door on Endrick exit – matchday live",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/live/2026/dec/19/matchday-live-news-updates-premier-league-wsl-efl",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Brentford v Newcastle United: Premier League – live",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/live/2026/dec/19/brentford-v-newcastle-united-premier-league-live",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Xaver Schlager: ‘We train our body every day but we should also train our mind’",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/19/xaver-schlager-interview-nottingham-forest-football",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Hearts have free hit at Ibrox as future Blooms and short-termism saps Old Firm",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/19/hearts-free-hit-rangers-tony-bloom",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "“Son partidos diferentes donde ellos tienen mucho peso”: Pool Gavilánez, DT de Guayaquil City, palpita la llave ante Barcelona SC de la Copa Sudamericana",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/son-partidos-diferentes-donde-ellos-tienen-mucho-peso-pool-gavilanez-dt-de-guayaquil-city-palpita-la-llave-ante-barcelona-sc-por-copa-sudamericana-nota/",
       "estado": "pendiente"
     }
   ]
