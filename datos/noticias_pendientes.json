@@ -1,145 +1,9 @@
 {
-  "actualizado": "2026-12-19T12:01:53.186250+00:00",
+  "actualizado": "2026-12-19T17:01:56.855475+00:00",
   "total": 200,
-  "nuevas": 12,
-  "descartadas": 17,
+  "nuevas": 17,
+  "descartadas": 19,
   "noticias": [
-    {
-      "titulo_original": "The 100 best female footballers 2026: what we learned from the data",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/11/the-100-best-female-footballers-2026-what-we-learned-from-the-data",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-16T08:32:00.500422+00:00"
-    },
-    {
-      "titulo_original": "Lionel Messi becomes MLS’s first-ever three-time MVP, winning his third straight",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/15/lionel-messi-mls-mvp",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-16T08:32:00.500422+00:00"
-    },
-    {
-      "titulo_original": "¿A qué hora y dónde ver EN VIVO PSG, de Willian Pacho, vs. Mamelodi Sundowns por la final de la Copa Intercontinental de la FIFA?",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/a-que-hora-y-donde-ver-en-vivo-psg-de-willian-pacho-vs-mamelodi-sundowns-por-la-final-de-la-copa-intercontinental-de-la-fifa-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-16T08:32:00.500422+00:00"
-    },
-    {
-      "titulo_original": "“Emelec vale más de $ 100 millones”, advierte Enner Valencia",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/emelec-vale-mas-de-100-millones-advierte-enner-valencia-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-16T08:32:00.500422+00:00"
-    },
-    {
-      "titulo_original": "Deyverson se despide de Liga de Quito: “Me voy con mucho respeto, gratitud y grandes recuerdos”",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/deyverson-se-despide-de-liga-de-quito-me-voy-con-mucho-respeto-gratitud-y-grandes-recuerdos-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-16T08:32:00.500422+00:00"
-    },
-    {
-      "titulo_original": "Miguel Montalvo y Rafael Verduga arrancan proceso de transición en Barcelona SC: “Vamos a solucionar los problemas urgentes”",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/miguel-montalvo-y-rafael-verduga-arrancan-proceso-de-transicion-en-barcelona-sc-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-16T08:32:00.500422+00:00"
-    },
-    {
-      "titulo_original": "“Conversé con Emelec y Liga de Quito, pero la prioridad la tiene Barcelona SC”, apunta Jefferson Intriago",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/converse-con-emelec-y-liga-de-quito-pero-la-prioridad-la-tiene-barcelona-sc-apunta-jefferson-intriago-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-16T08:32:00.500422+00:00"
-    },
-    {
-      "titulo_original": "Javier Báez es el jugador con más minutos disputados con Barcelona SC en la temporada 2026",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/javier-baez-es-el-jugador-con-mas-minutos-disputados-con-barcelona-sc-en-la-temporada-2026-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-16T08:32:00.500422+00:00"
-    },
-    {
-      "titulo_original": "Rafael Verduga se reunirá con Miguel Montalvo para gestionar una transición y buscar el armado del plantel de Barcelona SC para 2027",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/rafael-verduga-se-reunira-con-miguel-montalvo-para-gestionar-una-transicion-y-buscar-el-armado-del-plantel-de-barcelona-sc-para-el-2027-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-16T08:32:00.500422+00:00"
-    },
-    {
-      "titulo_original": "El argentino Diego Martínez será el nuevo entrenador de Independiente del Valle",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/el-argentino-diego-martinez-sera-el-nuevo-entrenador-de-independiente-del-valle-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-16T08:32:00.500422+00:00"
-    },
-    {
-      "titulo_original": "La FIFA ya vendió un millón de entradas para el Mundial Femenino Brasil 2027",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/la-fifa-ya-vendio-un-millon-de-entradas-para-el-mundial-femenino-brasil-2027-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-16T08:32:00.500422+00:00"
-    },
-    {
-      "titulo_original": "Fifa to revamp Peace Prize after Trump controversy",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o?at_medium=RSS&at_campaign=rss",
-      "categoria": "polemicas",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-16T21:02:44.033190+00:00"
-    },
-    {
-      "titulo_original": "Newcastle United announce plan to build new stadium",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-16T21:02:44.033190+00:00"
-    },
-    {
-      "titulo_original": "Man Utd target Schlotterbeck move - Thursday's gossip",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-16T21:02:44.033190+00:00"
-    },
-    {
-      "titulo_original": "'Nonsense' - clubs frustrated by potential Man City January transfers",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss",
-      "categoria": "fichajes",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-16T21:02:44.033190+00:00"
-    },
-    {
-      "titulo_original": "Watford owner Pozzo in talks to sell Championship club",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-16T21:02:44.033190+00:00"
-    },
-    {
-      "titulo_original": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-16T21:02:44.033190+00:00"
-    },
     {
       "titulo_original": "Man City will still qualify for Europe if they win EFL Cup",
       "fuente": "BBC Sport - Futbol",
@@ -1603,6 +1467,142 @@
       "categoria": "ecuador",
       "estado": "pendiente",
       "fecha_detectada": "2026-12-19T12:01:53.186250+00:00"
+    },
+    {
+      "titulo_original": "Hull punish Spurs' early errors to extend unbeaten run",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-19T17:01:56.855475+00:00"
+    },
+    {
+      "titulo_original": "Two big mistakes cost Spurs in defeat by Hull - De Zerbi",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cmkg5xp2r0wxo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-19T17:01:56.855475+00:00"
+    },
+    {
+      "titulo_original": "Kane is crowned BBC's Sports Personality of the Year",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cwz0kz3gjlp5o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-19T17:01:56.855475+00:00"
+    },
+    {
+      "titulo_original": "'They're in a relegation fight' - Rooney's warning to Man Utd",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/c6742kq01832o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-19T17:01:56.855475+00:00"
+    },
+    {
+      "titulo_original": "Pochettino 'not surprised' by Man Utd issues after defeat at Palace",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cj62p4xgkwnvo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-19T17:01:56.855475+00:00"
+    },
+    {
+      "titulo_original": "Manchester City v Hull, Leeds v Fulham: Premier League, EFL and more – live",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-19T17:01:56.855475+00:00"
+    },
+    {
+      "titulo_original": "Liverpool v Tottenham: Premier League – live",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-19T17:01:56.855475+00:00"
+    },
+    {
+      "titulo_original": "Newcastle hit four to crush Brentford after costly Caoimhín Kelleher red card",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/19/brentford-newcastle-premier-league-match-report",
+      "categoria": "polemicas",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-19T17:01:56.855475+00:00"
+    },
+    {
+      "titulo_original": "Championship roundup: Ajala banishes West Ham’s away-day blues at Birmingham",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/19/championship-roundup-birmingham-west-ham-middlesbrough-wolves-stoke",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-19T17:01:56.855475+00:00"
+    },
+    {
+      "titulo_original": "Mary Earps saves another penalty as London City Lionesses beat Aston Villa",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-19T17:01:56.855475+00:00"
+    },
+    {
+      "titulo_original": "As MLS champions, the Vancouver Whitecaps proved to be a juggernaut of depth",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/19/vancouver-whitecaps-mls-cup-new-england-revolution-mathias-laborda",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-19T17:01:56.855475+00:00"
+    },
+    {
+      "titulo_original": "‘It is a huge honour’: Alexia Putellas tops the Guardian’s 100 best female footballers list for 2026",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/11/alexia-putellas-top-100-female-footballers-for-2026-interview",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-19T17:01:56.855475+00:00"
+    },
+    {
+      "titulo_original": "Liga de Quito presenta sus nuevas camisetas para la temporada 2027",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/liga-de-quito-presenta-sus-nuevas-camisetas-para-la-temporada-2027-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-19T17:01:56.855475+00:00"
+    },
+    {
+      "titulo_original": "Alfredo Arias regresa a Emelec con la expectativa de recuperar la gloria del Bombillo",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/alfredo-arias-regresa-a-emelec-con-la-expectativa-de-recuperar-la-gloria-del-bombillo-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-19T17:01:56.855475+00:00"
+    },
+    {
+      "titulo_original": "A qué hora y dónde ver EN VIVO el PSG, de Willian Pacho, vs. Saint-Pierre Milizac por los treintaidosavos de final de la Copa de Francia",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/a-que-hora-y-donde-ver-en-vivo-el-psg-de-willian-pacho-vs-saint-pierre-milizac-por-los-32avos-de-final-de-la-copa-de-francia-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-19T17:01:56.855475+00:00"
+    },
+    {
+      "titulo_original": "A Miguel Parrales, delantero de Orense SC, lo quieren en Perú: “Existen tratativas formales para alcanzar un acuerdo”",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/a-miguel-parrales-delantero-de-orense-sc-lo-quieren-en-peru-existen-tratativas-formales-para-alcanzar-un-acuerdo-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-19T17:01:56.855475+00:00"
+    },
+    {
+      "titulo_original": "¿Qué expectativas hay con Aucas y Universidad Católica en la fase previa de la Copa Libertadores 2027?",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/que-expectativas-hay-con-aucas-y-universidad-catolica-en-la-fase-previa-de-la-copa-libertadores-2027-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-19T17:01:56.855475+00:00"
     }
   ]
 }
