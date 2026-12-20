@@ -7,118 +7,6 @@
   },
   "noticias": [
     {
-      "titulo": "Ezequiel Medrán, fuera de Emelec para la temporada 2027",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/ezequiel-medran-fuera-de-emelec-para-la-temporada-2027-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Rafael Louzán: “La final del Mundial 2030 debe jugarse en España”",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/rafael-louzan-la-final-del-mundial-2030-debe-jugarse-en-espana-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "¿Quién es el Mamelodi Sundowns, el equipo sudafricano que enfrentará al PSG de Willian Pacho en la final de la Copa Intercontinental?",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/quien-es-el-mamelodi-sundowns-el-equipo-sudafricano-que-enfrentara-al-psg-de-willian-pacho-en-la-final-de-la-copa-intercontinental-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "“No lo cuidamos a Luca, jugó el 50 % del año lesionado”, revela su padre Javier Klimowicz, ex asistente técnico de Emelec",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/no-lo-cuidamos-a-luca-jugo-el-50-del-ano-lesionado-revela-su-padre-javier-klimowicz-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Mauro Silva sobre Mundial femenino 2027 en Brasil: “Es la oportunidad de una reparación histórica a las injusticias con las mujeres”",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/mauro-silva-sobre-mundial-femenino-2027-en-brasil-es-la-oportunidad-de-una-reparacion-historica-a-las-injusticias-con-las-mujeres-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Why Arsenal & Man City enter play-offs without fear",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "'It still feels like the beginning' - Timber extends Arsenal deal",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c3dx1w7djjk2o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "When is the EFL Cup semi-final draw?",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c1kx39230dzo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Shaw helps see off Austria Vienna but Manchester City must settle for WCL playoffs",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/16/manchester-city-austria-vienna-womens-champions-league-match-report",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Crystal Palace’s Quinten Timber fells Sunderland to book Carabao Cup semi-final",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/16/crystal-palace-sunderland-carabao-cup-quarter-final-match-report",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "The 100 best female footballers in the world 2026",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/ng-interactive/2026/dec/08/the-100-best-female-footballers-in-the-world-2026",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Universidad Católica confirma a Sergio Pellicer como su nuevo entrenador para la temporada 2027",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/universidad-catolica-confirma-a-sergio-pellicer-como-su-nuevo-entrenador-para-la-temporada-2027-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Aucas renueva a Norberto Araujo y confirma su continuidad para la temporada 2027: estos son sus números como entrenador",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/aucas-renueva-a-norberto-araujo-y-confirma-su-continuidad-como-dt-para-la-temporada-2027-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Conmebol tendrá hasta ocho cupos para el Mundial 2030: estos son los tres impactos deportivos del día",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/conmebol-tendra-hasta-ocho-cupos-para-el-mundial-2030-estos-son-los-tres-impactos-deportivos-del-dia-nota/",
-      "estado": "pendiente"
-    },
-    {
       "titulo": "Will Sheikh Mansour be forced to sell Man City?",
       "categoria": "mundial",
       "fuente": "BBC Sport - Futbol",
@@ -1404,6 +1292,118 @@
       "categoria": "ecuador",
       "fuente": "El Universo - Ecuador",
       "enlace_fuente": "https://eluniverso.com/deportes/futbol/la-tri-ya-se-prepara-para-su-proximo-duelo-ante-japon-estos-son-los-tres-impactos-deportivos-de-hoy-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Pochettino was once his 'protection', now Arteta is the benchmark",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Spurs crying out for a goalscorer - and a penalty",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "'Thief of our own wallets again' - Reedijk bemoans Hibs collapse",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c67020dp5117o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "'He's forcing it' - What went wrong with Donnarumma blunder?",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Why Spurs should have been given a penalty in Liverpool loss",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/programmes/p0pv6rqq?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Could Valdimarsson have saved Barnes' free-kick?",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/crwy4yzp51l7o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Unhappy De Zerbi says Spurs denied ‘clear penalty’ in defeat at Liverpool",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/19/unhappy-de-zerbi-says-spurs-denied-clear-penalty-in-defeat-at-liverpool",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Ex-England manager Steve McClaren takes interim charge at League Two’s bottom club",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/19/ex-england-manager-steve-mcclaren-takes-interim-charge-at-league-twos-bottom-club",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "‘I am very grateful’: no seven-year itch for Arsenal’s milestone man Mikel Arteta",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/19/mikel-arteta-arsenal-seven-years",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "How the Guardian ranked the 100 best female footballers in the world 2026",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/07/how-the-guardian-ranked-the-100-best-female-footballers-in-the-world-2026",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "A qué hora y dónde ver EN VIVO Arsenal, de Piero Hincapié, vs. Manchester United por Premier League",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/a-que-hora-y-donde-ver-en-vivo-arsenal-de-piero-hincapie-vs-manchester-united-por-premier-league-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Barcelona SC despide a Daniel Betancourth con un emotivo mensaje tras su fallecimiento: “Cada vez que suene ‘Barcelona soy yo’, volveremos a cantar contigo”",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/barcelona-sc-despide-a-daniel-betancourth-con-un-emotivo-mensaje-tras-su-fallecimiento-cada-vez-que-suene-barcelona-soy-yo-volveremos-a-cantar-contigo-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Luto en Aucas: falleció Emilio ‘Gato’ Segovia, exarquero y gloria del club oriental",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/luto-en-aucas-fallecio-emilio-gato-segovia-exarquero-y-gloria-del-club-oriental-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Ecuatoriano Carlos Vera peleará contra Cody Garbrandt, excampeón mundial de peso gallo de la UFC",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/otros-deportes/ecuatoriano-carlos-vera-peleara-contra-cody-garbrandt-excampeon-mundial-de-peso-gallo-de-la-ufc-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "PSG desató una lluvia de goles sin Willian Pacho: goleó por 6-0 al Saint-Pierre de Milizac y avanza a los dieciseisavos de final de la Copa de Francia",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/psg-desato-una-lluvia-de-goles-sin-willian-pacho-goleo-6-0-al-saint-pierre-de-milizac-y-avanza-a-los-dieciseisavos-de-final-de-la-copa-de-francia-nota/",
       "estado": "pendiente"
     }
   ]
