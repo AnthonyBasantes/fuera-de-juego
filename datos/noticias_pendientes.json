@@ -1,89 +1,9 @@
 {
-  "actualizado": "2026-12-20T12:12:21.355845+00:00",
+  "actualizado": "2026-12-20T17:19:54.745518+00:00",
   "total": 200,
-  "nuevas": 9,
-  "descartadas": 15,
+  "nuevas": 10,
+  "descartadas": 18,
   "noticias": [
-    {
-      "titulo_original": "Clubs set to agree £220m Scottish Premiership TV rights deal",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/news/articles/cx7v2p2zj851o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-17T13:00:13.934893+00:00"
-    },
-    {
-      "titulo_original": "The Spurs player who returned four months after brain surgery",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-17T13:00:13.934893+00:00"
-    },
-    {
-      "titulo_original": "How to follow the Premier League on the BBC this weekend",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-17T13:00:13.934893+00:00"
-    },
-    {
-      "titulo_original": "Chelsea ease past OH Leuven to reach Champions League quarter-finals",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/crn800443g1yo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-17T13:00:13.934893+00:00"
-    },
-    {
-      "titulo_original": "Russo scores hat-trick as Arsenal thrash Inter",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-17T13:00:13.934893+00:00"
-    },
-    {
-      "titulo_original": "Man City put three past Austria Vienna but miss out on top four",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/c6pqrrevpzw1o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-17T13:00:13.934893+00:00"
-    },
-    {
-      "titulo_original": "Le Tissier dreaming of World Cup with England",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cx5y1nl0439lo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-17T13:00:13.934893+00:00"
-    },
-    {
-      "titulo_original": "The Football Daily Christmas Awards 2026",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/17/the-football-daily-christmas-awards-2026",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-17T13:00:13.934893+00:00"
-    },
-    {
-      "titulo_original": "Wenger to ignore break clause and stay at Fifa after criticising Infantino plan",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/17/arsene-wenger-to-stay-at-fifa-break-clause-contract-gianni-infantino",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-17T13:00:13.934893+00:00"
-    },
-    {
-      "titulo_original": "Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/17/manchester-united-target-al-nassr-mohamed-simakan-transfer",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-17T13:00:13.934893+00:00"
-    },
     {
       "titulo_original": "‘My confidence comes from me’: Charalampos Kostoulas on Brighton teething troubles and Batistuta comparisons",
       "fuente": "The Guardian - Futbol",
@@ -1603,6 +1523,86 @@
       "categoria": "ecuador",
       "estado": "pendiente",
       "fecha_detectada": "2026-12-20T12:12:21.355845+00:00"
+    },
+    {
+      "titulo_original": "'Disappointing and embarrassing' - what now for Bristol City?",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cwzr5r0zngn6o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-20T17:19:54.745518+00:00"
+    },
+    {
+      "titulo_original": "'He loved Wales' - Logan recalls Yorath's Welsh pride",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cqj335mn6mp6o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-20T17:19:54.745518+00:00"
+    },
+    {
+      "titulo_original": "Arsenal v Manchester United: Premier League – live",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-20T17:19:54.745518+00:00"
+    },
+    {
+      "titulo_original": "Sunderland snatch last-gasp draw as Palace edge off bottom despite squandering lead",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/20/sunderland-crystal-palace-premier-league-match-report",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-20T17:19:54.745518+00:00"
+    },
+    {
+      "titulo_original": "Ipswich fans turn on O’Neil after Gómez double inspires Brighton thrashing",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/20/brighton-ipswich-premier-league-match-report",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-20T17:19:54.745518+00:00"
+    },
+    {
+      "titulo_original": "Ndoye and Delap on target as Nottingham Forest hold on to defeat Everton",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/20/nottingham-forest-everton-premier-league-match-report",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-20T17:19:54.745518+00:00"
+    },
+    {
+      "titulo_original": "Rangers thump Hearts at home to render title race a strictly Glasgow affair",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/20/rangers-hearts-scottish-premiership-match-report",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-20T17:19:54.745518+00:00"
+    },
+    {
+      "titulo_original": "River Plate y el Boca Juniors de Enner Valencia jugarán dos finales por títulos en 2027",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/river-plate-y-el-boca-juniors-de-enner-valencia-jugaran-dos-finales-por-titulos-en-2027-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-20T17:19:54.745518+00:00"
+    },
+    {
+      "titulo_original": "(VIDEO) ¡Gol de Piero Hincapié! El ecuatoriano marca de cabeza para el Arsenal ante el Manchester United",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/video-gol-de-piero-hincapie-el-ecuatoriano-marca-de-cabeza-para-el-arsenal-ante-el-manchester-united-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-20T17:19:54.745518+00:00"
+    },
+    {
+      "titulo_original": "Piero Hincapié es titular en el Arsenal para enfrentar al Manchester United",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/piero-hincapie-es-titular-en-el-arsenal-para-enfrentar-al-manchester-united-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-20T17:19:54.745518+00:00"
     }
   ]
 }
