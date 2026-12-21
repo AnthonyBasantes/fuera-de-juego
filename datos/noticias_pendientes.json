@@ -1,73 +1,9 @@
 {
-  "actualizado": "2026-12-20T21:35:12.451008+00:00",
+  "actualizado": "2026-12-21T05:37:35.876989+00:00",
   "total": 200,
-  "nuevas": 29,
-  "descartadas": 16,
+  "nuevas": 8,
+  "descartadas": 21,
   "noticias": [
-    {
-      "titulo_original": "Liga de Quito: Top 5 de los futbolistas con mejor rendimiento en la temporada 2026",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/liga-de-quito-top-5-de-los-futbolistas-con-mejor-rendimiento-en-la-temporada-2026-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-17T22:02:56.816407+00:00"
-    },
-    {
-      "titulo_original": "Ariel Graziani, presidente del Delfín, y su reproche contra Barcelona SC: “Todavía estamos queriendo cobrar por Erick Mendoza”",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/ariel-graziani-presidente-del-delfin-y-su-reproche-contra-barcelona-sc-todavia-estamos-queriendo-cobrar-por-erick-mendoza-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-17T22:02:56.816407+00:00"
-    },
-    {
-      "titulo_original": "Ángel Mena y Ayrton Preciado regresarán a Emelec para la temporada 2027",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/angel-mena-y-ayrton-preciado-regresaran-a-emelec-para-la-temporada-2027-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-17T22:02:56.816407+00:00"
-    },
-    {
-      "titulo_original": "Universidad Católica y Aucas podrían protagonizar un duelo ecuatoriano en la fase 3 de la Libertadores 2027",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/universidad-catolica-y-aucas-podrian-protagonizar-un-duelo-ecuatoriano-en-la-fase-3-de-la-libertadores-2027-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-17T22:02:56.816407+00:00"
-    },
-    {
-      "titulo_original": "Aucas se enfrentará a Montevideo City Torque en la fase 2 de la Copa Libertadores 2027",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/aucas-se-enfrentara-a-montevideo-city-torque-en-la-fase-2-de-la-copa-libertadores-2027-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-17T22:02:56.816407+00:00"
-    },
-    {
-      "titulo_original": "Universidad Católica inicia su camino en la Copa Libertadores 2027 ante Recoleta de Paraguay",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/universidad-catolica-inicia-su-camino-en-la-copa-libertadores-2027-ante-recoleta-de-paraguay-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-17T22:02:56.816407+00:00"
-    },
-    {
-      "titulo_original": "Liga de Quito tendrá a Libertad de Loja como rival en la fase preliminar de la Sudamericana 2027",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/liga-de-quito-tendra-a-libertad-de-loja-como-rival-en-la-fase-preliminar-de-la-sudamericana-2027-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-17T22:02:56.816407+00:00"
-    },
-    {
-      "titulo_original": "Barcelona SC se enfrentará a Guayaquil City en la fase preliminar de la Copa Sudamericana 2027",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/barcelona-sc-se-enfrentara-a-guayaquil-city-en-la-fase-preliminar-de-copa-sudamericana-2027-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-17T22:02:56.816407+00:00"
-    },
     {
       "titulo_original": "Ariel Graziani, presidente del Delfín, una dura decisión ante amenazas: “Era arriesgar la vida o manejar a distancia”",
       "fuente": "El Universo - Ecuador",
@@ -1603,6 +1539,70 @@
       "categoria": "ecuador",
       "estado": "pendiente",
       "fecha_detectada": "2026-12-20T21:35:12.451008+00:00"
+    },
+    {
+      "titulo_original": "State of play as European football enters winter break",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6800ekrn2j1o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-21T05:37:35.876989+00:00"
+    },
+    {
+      "titulo_original": "Man Utd players need to acknowledge relegation battle - Rooney",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-21T05:37:35.876989+00:00"
+    },
+    {
+      "titulo_original": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-21T05:37:35.876989+00:00"
+    },
+    {
+      "titulo_original": "Sutton's predictions v Mr Blobby & The Wild Things",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-21T05:37:35.876989+00:00"
+    },
+    {
+      "titulo_original": "Xabi Alonso will not offer Alejandro Garnacho a way back from Aston Villa",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/20/xabi-alonso-will-not-offer-alejandro-garnacho-a-way-back-from-aston-villa",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-21T05:37:35.876989+00:00"
+    },
+    {
+      "titulo_original": "European football: Mbappé scores twice in Real Madrid win, Napoli draw piles pressure on Allegri",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-21T05:37:35.876989+00:00"
+    },
+    {
+      "titulo_original": "Stranger things: welcome to the upside down where Arsenal stumble and Maguire is majestic | Barney Ronay",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/20/mikel-arteta-mauricio-pochettino-arsenal-manchester-united-premier-league",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-21T05:37:35.876989+00:00"
+    },
+    {
+      "titulo_original": "Lionel Messi recuerda a su padre en la despedida de Carlos Tévez: “Ganar con la selección fue lo más grande para él”",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/lionel-messi-recuerda-a-su-padre-en-la-despedida-de-carlos-tevez-ganar-con-la-seleccion-fue-lo-mas-grande-para-el-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-21T05:37:35.876989+00:00"
     }
   ]
 }
