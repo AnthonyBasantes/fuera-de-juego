@@ -7,188 +7,6 @@
   },
   "noticias": [
     {
-      "titulo": "Ariel Graziani, presidente del Delfín, una dura decisión ante amenazas: “Era arriesgar la vida o manejar a distancia”",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/ariel-graziani-presidente-del-delfin-una-dura-decision-ante-amenazas-era-arriesgar-la-vida-o-manejar-a-distancia-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Emelec anuncia como su nuevo técnico al uruguayo Alfredo Arias, con quien conquistó su último título en 2017",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/alfredo-arias-vuelve-para-dirigir-emelec-al-que-le-dio-su-ultimo-titulo-en-2017-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Vrancken's Hearts keep believing to secure landmark win",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Netflix wins US rights for 2030 & 2034 World Cups",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Premier League: 10 things to look out for this weekend",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Barry at the double as dominant Everton end Fleetwood’s Carabao Cup adventure",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Liga de Quito prepara su Noche Blanca para el 23 de enero de 2027",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/liga-de-quito-prepara-su-noche-blanca-para-el-23-de-enero-de-2027-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Diego Martínez presenta su primera convocatoria para la selección de Ecuador sub-20",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/diego-martinez-presenta-su-primera-convocatoria-para-la-seleccion-de-ecuador-sub-20-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "El Nacional negocia con Johvani Ibarra y Cléber Chalá para conformar su cuerpo técnico",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/el-nacional-negocia-con-johvani-ibarra-y-cleber-chala-para-conformar-su-cuerpo-tecnico-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "'Bring on relegation' - why some Man Utd fans want the drop",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Man Utd boss Pochettino happy with Rashford talks",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "'We wanted to win for Demi' – Tenerife dedicate win to De Miguel",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Brazil striker Endrick wants to leave Real Madrid",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Why the Scottish Premiership is Europe's most entertaining league",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "92 of 92: 'Shambolic' Rotherham struggling to arrest slide",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cme8770r5y50o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Time to buy Chelsea attackers? FPL gameweek 16 dilemmas",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c8vg22q2z269o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Players will be happy to join Man City - Maresca",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Swindon leave 'mediocre' training ground",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cr15eek80gy0o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Women’s Champions League draw; Endrick wants to leave Madrid; Maresca on City transfer business: football – live",
-      "categoria": "fichajes",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/live/2026/dec/18/weekend-football-countdown-premier-league-latest-and-more-football-news-live",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "‘Football is never linear’: Jaidon Anthony on Hackney cage football, wing play and Brentford",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/18/jaidon-anthony-interview-brentford",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Nick Cushing may not set pulses raising but is a safe-hands choice for Arsenal | Tom Garry",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "‘Leeds was a big learning point’: Jack Harrison on being valued and aiming high in MLS",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/18/jack-harrison-new-england-revolution-mls-cup-leeds",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Charlie Nicholas: ‘I knew my days were numbered when George Graham got the Arsenal job’",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/14/charlie-nicholas-arsenal-celtic-aberdeen-interview",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Alfredo Arias dejó más del 50 % de efectividad y un título tras su paso por Emelec",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/alfredo-arias-dejo-mas-del-50-de-efectividad-y-un-titulo-tras-su-paso-por-emelec-nota/",
-      "estado": "pendiente"
-    },
-    {
       "titulo": "Why Arsenal spent £850k to make Cushing head coach",
       "categoria": "mundial",
       "fuente": "BBC Sport - Futbol",
@@ -1404,6 +1222,188 @@
       "categoria": "ecuador",
       "fuente": "El Universo - Ecuador",
       "enlace_fuente": "https://eluniverso.com/deportes/futbol/lionel-messi-recuerda-a-su-padre-en-la-despedida-de-carlos-tevez-ganar-con-la-seleccion-fue-lo-mas-grande-para-el-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
+      "categoria": "fichajes",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "England assistant Barry on Ipswich job shortlist",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Martinez confirmed as new USA manager",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cvp86877252eo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Tottenham agree to sell Richarlison to Trabzonspor",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Pocognoli - from humble beginnings to Scotland job",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cm9wwjne728qo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "I block critics on social media - Kerkez",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "'I felt I was representing all girls' - life as a female Premier League official",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Gardening, walking, choirs - Colwill enjoys 'slow' life",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cv1j6jde5gk9o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Winning bears & Donkey Derbies - how Burton warmed up for Blackpool win",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c62004qqv5z8o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Football Daily",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/iplayer/episode/m0035lxg?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Buzz off! Swarm of bees stops game in Benin",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cmgeedvy0jvlo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "'Beautifully made, calmly finished' - all the goals from WSL matchweek 13",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cqlyyn8k2v4go?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "The 100 best male footballers in the world 2026 – Nos 100-71",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Roberto Martínez accepts USMNT job eager to lead the ‘underdogs’ again",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-hired-coach",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Napoli embroiled in blame game as De Laurentiis refuses to mince his words",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/21/napoli-aurelio-de-laurentiis-massimiliano-allegri-rafa-marin-noa-lang-serie-a",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Ice-cool Schick leads Leverkusen’s enviable armada to top of the Bundesliga",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/21/patrik-schick-bayer-leverkusen-eintracht-frankfurt-top-of-bundesliga",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January",
+      "categoria": "fichajes",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/21/chelsea-exploring-re-signing-sam-kerr-gotham-fc",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "WSL talking points: Mead back among goals as Earps saves another penalty",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/21/wsl-talking-points-beth-mead-mary-earps",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Revitalised Nicolas Jackson ready for Stamford Bridge return with Aston Villa",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/21/premier-league-aston-villa-nicolas-jackson-unai-emery-chelsea",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Premier League: 10 talking points from the weekend’s action",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/21/premier-league-10-talking-points-from-the-weekend-action",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "¡Vuelve el ángel del gol!: Emelec anuncia la contratación de Ángel Mena",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/vuelve-el-angel-del-gol-emelec-anuncia-la-contratacion-de-angel-mena-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Oficial: Tigres de México anuncia llegada de Tiago Nunes, extécnico de Liga de Quito",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/oficial-tigres-de-mexico-anuncia-llegada-de-tiago-nunes-extecnico-de-liga-de-quito-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Chelsea vs. Aston Villa hoy: a qué hora y dónde ver el partido de Moisés Caicedo en Ecuador",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/chelsea-vs-aston-villa-hoy-a-que-hora-y-donde-ver-el-partido-de-moises-caicedo-en-ecuador-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Independiente de Avellaneda hace oficial contratación del extécnico de Liga de Quito, Gustavo Álvarez",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/independiente-de-avellaneda-hace-oficial-contratacion-del-extecnico-de-liga-de-quito-gustavo-alvarez-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "‘Mi decisión tuvo un componente emocional’, admite Alfredo Arias sobre su retorno a Emelec",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/mi-decision-tuvo-un-componente-emocional-admite-alfredo-arias-sobre-su-retorno-a-emelec-nota/",
       "estado": "pendiente"
     }
   ]
