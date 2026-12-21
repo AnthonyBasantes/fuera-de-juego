@@ -7,62 +7,6 @@
   },
   "noticias": [
     {
-      "titulo": "Liga de Quito: Top 5 de los futbolistas con mejor rendimiento en la temporada 2026",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/liga-de-quito-top-5-de-los-futbolistas-con-mejor-rendimiento-en-la-temporada-2026-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Ariel Graziani, presidente del Delfín, y su reproche contra Barcelona SC: “Todavía estamos queriendo cobrar por Erick Mendoza”",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/ariel-graziani-presidente-del-delfin-y-su-reproche-contra-barcelona-sc-todavia-estamos-queriendo-cobrar-por-erick-mendoza-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Ángel Mena y Ayrton Preciado regresarán a Emelec para la temporada 2027",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/angel-mena-y-ayrton-preciado-regresaran-a-emelec-para-la-temporada-2027-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Universidad Católica y Aucas podrían protagonizar un duelo ecuatoriano en la fase 3 de la Libertadores 2027",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/universidad-catolica-y-aucas-podrian-protagonizar-un-duelo-ecuatoriano-en-la-fase-3-de-la-libertadores-2027-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Aucas se enfrentará a Montevideo City Torque en la fase 2 de la Copa Libertadores 2027",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/aucas-se-enfrentara-a-montevideo-city-torque-en-la-fase-2-de-la-copa-libertadores-2027-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Universidad Católica inicia su camino en la Copa Libertadores 2027 ante Recoleta de Paraguay",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/universidad-catolica-inicia-su-camino-en-la-copa-libertadores-2027-ante-recoleta-de-paraguay-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Liga de Quito tendrá a Libertad de Loja como rival en la fase preliminar de la Sudamericana 2027",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/liga-de-quito-tendra-a-libertad-de-loja-como-rival-en-la-fase-preliminar-de-la-sudamericana-2027-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Barcelona SC se enfrentará a Guayaquil City en la fase preliminar de la Copa Sudamericana 2027",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/barcelona-sc-se-enfrentara-a-guayaquil-city-en-la-fase-preliminar-de-copa-sudamericana-2027-nota/",
-      "estado": "pendiente"
-    },
-    {
       "titulo": "Ariel Graziani, presidente del Delfín, una dura decisión ante amenazas: “Era arriesgar la vida o manejar a distancia”",
       "categoria": "ecuador",
       "fuente": "El Universo - Ecuador",
@@ -1404,6 +1348,62 @@
       "categoria": "ecuador",
       "fuente": "El Universo - Ecuador",
       "enlace_fuente": "https://eluniverso.com/deportes/futbol/willian-pacho-ya-esta-en-quito-y-desata-la-emocion-de-los-ninos-durante-un-evento-en-el-complejo-deportivo-de-idv-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "State of play as European football enters winter break",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6800ekrn2j1o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Man Utd players need to acknowledge relegation battle - Rooney",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Sutton's predictions v Mr Blobby & The Wild Things",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Xabi Alonso will not offer Alejandro Garnacho a way back from Aston Villa",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/20/xabi-alonso-will-not-offer-alejandro-garnacho-a-way-back-from-aston-villa",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "European football: Mbappé scores twice in Real Madrid win, Napoli draw piles pressure on Allegri",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Stranger things: welcome to the upside down where Arsenal stumble and Maguire is majestic | Barney Ronay",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/20/mikel-arteta-mauricio-pochettino-arsenal-manchester-united-premier-league",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Lionel Messi recuerda a su padre en la despedida de Carlos Tévez: “Ganar con la selección fue lo más grande para él”",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/lionel-messi-recuerda-a-su-padre-en-la-despedida-de-carlos-tevez-ganar-con-la-seleccion-fue-lo-mas-grande-para-el-nota/",
       "estado": "pendiente"
     }
   ]
