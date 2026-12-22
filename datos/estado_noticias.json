@@ -7,251 +7,6 @@
   },
   "noticias": [
     {
-      "titulo": "Manchester City v Hull, Leeds v Fulham: Premier League, EFL and more – live",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Liverpool v Tottenham: Premier League – live",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Newcastle hit four to crush Brentford after costly Caoimhín Kelleher red card",
-      "categoria": "polemicas",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/19/brentford-newcastle-premier-league-match-report",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Championship roundup: Ajala banishes West Ham’s away-day blues at Birmingham",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/19/championship-roundup-birmingham-west-ham-middlesbrough-wolves-stoke",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Mary Earps saves another penalty as London City Lionesses beat Aston Villa",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "As MLS champions, the Vancouver Whitecaps proved to be a juggernaut of depth",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/19/vancouver-whitecaps-mls-cup-new-england-revolution-mathias-laborda",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "‘It is a huge honour’: Alexia Putellas tops the Guardian’s 100 best female footballers list for 2026",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/11/alexia-putellas-top-100-female-footballers-for-2026-interview",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Liga de Quito presenta sus nuevas camisetas para la temporada 2027",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/liga-de-quito-presenta-sus-nuevas-camisetas-para-la-temporada-2027-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Alfredo Arias regresa a Emelec con la expectativa de recuperar la gloria del Bombillo",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/alfredo-arias-regresa-a-emelec-con-la-expectativa-de-recuperar-la-gloria-del-bombillo-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "A qué hora y dónde ver EN VIVO el PSG, de Willian Pacho, vs. Saint-Pierre Milizac por los treintaidosavos de final de la Copa de Francia",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/a-que-hora-y-donde-ver-en-vivo-el-psg-de-willian-pacho-vs-saint-pierre-milizac-por-los-32avos-de-final-de-la-copa-de-francia-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "A Miguel Parrales, delantero de Orense SC, lo quieren en Perú: “Existen tratativas formales para alcanzar un acuerdo”",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/a-miguel-parrales-delantero-de-orense-sc-lo-quieren-en-peru-existen-tratativas-formales-para-alcanzar-un-acuerdo-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "¿Qué expectativas hay con Aucas y Universidad Católica en la fase previa de la Copa Libertadores 2027?",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/que-expectativas-hay-con-aucas-y-universidad-catolica-en-la-fase-previa-de-la-copa-libertadores-2027-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Barnes scores twice as Newcastle come back to thrash Brentford",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Coventry earn late point to extend Bournemouth's winless run",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cmy8611vnp78o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Donnarumma slips up again to leave questions over Man City keeper",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Steve McClaren takes interim charge of Rotherham after Bruce sacking",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Jaissle's improving Newcastle are Premier League's best away team",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "'Best referees in the galaxy' - Arbeloa fumes after loss",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Watkins attracting Premier League interest - Sunday's gossip",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Clement celebrates Norwich win on call with team",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cm9d7d30304no?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "The Rangers 'revelation' who trains in his local park",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6n90rnxlqr4o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/c6wy0kk7epjvo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Earps saves penalty on WSL return in narrow London City win over Villa",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cqn4e4803eewo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Liverpool deserved win in 'high-level' game - Iraola",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/c60mdmy8lv92o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Man City 'deserved' to win against 'complicated' Hull - Maresca",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Haaland double seals Manchester City win against Hull despite Donnarumma howler",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/19/manchester-city-hull-premier-league-match-report",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Pizza-throwing rivalry has gone cold but Arteta’s revival offers Pochettino hope | Jonathan Wilson",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/19/pizza-throwing-rivalry-arsenal-manchester-united-mikel-arteta-mauricio-pochettino",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Sakamoto grabs late point for Coventry as Bournemouth’s struggles continue",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/19/bournemouth-coventry-premier-league-match-report",
-      "estado": "pendiente"
-    },
-    {
       "titulo": "European football: Afonso Moreira double sends Leverkusen top; Milan held by Como",
       "categoria": "mundial",
       "fuente": "The Guardian - Futbol",
@@ -1404,6 +1159,251 @@
       "categoria": "ecuador",
       "fuente": "El Universo - Ecuador",
       "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/liga-de-quito-oficializa-la-salida-de-ricardo-ade-con-un-mensaje-de-despedida-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Man Utd consider move for England striker Toney",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Ipswich close to appointing England assistant Barry",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Six members of Maradona's medical team guilty of contributing to his death",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Kerr to rejoin Chelsea - just six months after leaving",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Sunderland want Amad return - Wednesday's gossip",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Arsenal and Palace last U21 sides to exit EFL Trophy",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cvgllknrn6ewo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Court upholds Rubiales conviction over World Cup kiss",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Ruiz leaves Brighton after only four months",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Rangers hit with ticket sanctions over fans' pyro use",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Southampton fined £80K over 'inflammatory' behaviour in Boro match",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmx22lxg55ldo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Scotland forward Davidson to join Tottenham",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Blackburn post loss of £15.8m despite player sales",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cr9ddygepjnlo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "‘I prefer to lose than be dishonest’: De Zerbi claims Spurs will not play-act for penalties",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/22/roberto-de-zerbi-spurs-not-play-act-penalties",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "England assistant Anthony Barry in talks to become Ipswich manager",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Miles better? The running data that could help Premier League teams go the distance",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
+      "categoria": "fichajes",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Gustav Isaksen double fires Lazio to Supercoppa glory against Inter",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/22/inter-lazio-supercoppa-italiana-final-gustav-isaksen",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "What happens to a club’s academy after an unexpected promotion to the Premier League?",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/sport/2026/dec/22/club-academy-unexpected-promotion-premier-league-ipswich-luton",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Southampton fined £80,000 over provocative ‘spygate’ celebrations",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/22/southampton-fined-80000-over-provocative-spygate-celebrations-middlesbrough",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Liga Pro presentó el calendario de la Liga Ecuabet 2027: estos son los 3 impactos deportivos",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/liga-pro-presento-el-calendario-de-la-liga-ecuabet-2027-estos-son-los-3-impactos-deportivos-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Independiente del Valle y PAE impulsan una campaña navideña para promover la adopción de perros",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/independiente-del-valle-y-pae-impulsan-una-campana-navidena-para-promover-la-adopcion-de-perros-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Emelec preguntó por Jefferson Intriago, mediocampista de Barcelona SC, pero aún no está cerca de ficharlo",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/emelec-pregunto-por-jefferson-intriago-mediocampista-de-barcelona-sc-pero-aun-no-esta-cerca-de-ficharlo-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Franco Posse firmaría como agente libre por tres temporadas con Independiente del Valle",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/franco-posse-firmaria-como-agente-libre-por-tres-temporadas-con-independiente-del-valle-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Emelec anuncia fichaje del defensor Jordan Mohor",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/emelec-anuncia-fichaje-del-defensor-jordan-mohor-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Willian Pacho estuvo en la Casa de la Selección para observar el partido amistoso de la Tri sub-20",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/willian-pacho-estuvo-en-la-casa-de-la-seleccion-para-observar-el-partido-amistoso-de-la-tri-sub-20-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Presidente de la UEFA destaca: “Este año ha demostrado una vez más la fuerza y la unidad del fútbol europeo”",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/presidente-de-la-uefa-destaca-este-ano-ha-demostrado-una-vez-mas-la-fuerza-y-la-unidad-del-futbol-europeo-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Enner Valencia ya conoce cuándo jugará con Boca Juniors ante River Plate en la Liga Argentina 2027",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/enner-valencia-ya-conoce-cuando-jugara-con-boca-juniors-ante-river-plate-en-la-liga-argentina-2027-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "¡Choque de campeones! Independiente del Valle arranca su defensa al título de la Liga Ecuabet ante Atlético FC",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/choque-de-campeones-independiente-del-valle-arranca-su-defensa-al-titulo-de-la-liga-ecuabet-ante-atletico-fc-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Este fue el legado que Ricardo Adé construyó en Liga de Quito durante cuatro temporadas como referente de la defensa alba",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/este-fue-el-legado-que-ricardo-ade-construyo-en-liga-de-quito-durante-cuatro-temporadas-como-referente-de-la-defensa-alba-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Deyverson se pronuncia tras la salida de Ricardo Adé de Liga de Quito: “Ahora serás valorizado como debe ser un profesional y un ser humano”",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/deyverson-se-pronuncia-tras-la-salida-de-ricardo-ade-de-liga-de-quito-ahora-seras-valorizado-como-debe-ser-un-profesional-y-un-ser-humano-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "“La presión es una bendición”, dice Tiago Nunes, extécnico de Liga de Quito, en su presentación en Tigres de México",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/la-presion-es-una-bendicion-dice-tiago-nunes-extecnico-de-liga-de-quito-en-su-presentacion-en-tigres-de-mexico-nota/",
       "estado": "pendiente"
     }
   ]
