@@ -7,188 +7,6 @@
   },
   "noticias": [
     {
-      "titulo": "Así puedes votar por los nominados a los premios de la Liga Pro 2026",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/asi-puedes-votar-por-los-nominados-a-los-premios-de-la-liga-pro-2026-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Liga Pro anuncia a los nominados a mejor jugador de la temporada 2026",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/liga-pro-anuncia-a-los-nominados-a-mejor-jugador-de-la-temporada-2026-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Bruno Caicedo busca un lugar en la selección de Ecuador y sueña con ser campeón de la MLS",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/bruno-caicedo-busca-un-lugar-en-la-seleccion-de-ecuador-y-suena-con-ser-campeon-de-la-mls-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Michael Estrada confirma que seguirá en Liga de Quito: “Tengo seis meses más”",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/michael-estrada-confirma-que-seguira-en-liga-de-quito-tengo-seis-meses-mas-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Barcelona SC ya tiene uniforme oficial para 2027: estas son las nuevas camisetas",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/barcelona-sc-ya-tiene-uniforme-oficial-para-2027-estas-son-las-nuevas-camisetas-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Ezequiel Medrán, extécnico de Emelec, dirigirá a Audax Italiano de Chile",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/ezequiel-medran-extecnico-de-emelec-dirigira-a-audax-italiano-de-chile-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Pablo Repetto y el título logrado con Independiente Santa Fe de Colombia: “Es una de las alegrías más grandes que me ha dado el fútbol”",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/pablo-repetto-y-el-titulo-logrado-con-independiente-santa-fe-de-colombia-es-una-de-las-alegrias-mas-grandes-que-me-ha-dado-el-futbol-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "¡No fue a Brasil! Emelec anuncia fichaje de Gregori Anangonó para el 2027",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/no-fue-a-brasil-emelec-anuncia-fichaje-de-gregori-anangono-para-el-2027-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Fernandez v Cherki - Man City's revolving door at number 10",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Muller and Gauld help Vancouver win first MLS Cup",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Door 'even more closed' on Endrick exit - Mourinho",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "The people in football with a mission to save lives",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Rangers 'deeply concerned' over Rommens penalty denial",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6y808vm2r2zo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Do Celtic face goalkeeping conundrum for critical spell?",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Football Daily",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sounds/play/p0ptztml?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Liverpool v Spurs buildup as festive season kicks off; Mourinho closes door on Endrick exit – matchday live",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/live/2026/dec/19/matchday-live-news-updates-premier-league-wsl-efl",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Brentford v Newcastle United: Premier League – live",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/live/2026/dec/19/brentford-v-newcastle-united-premier-league-live",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Xaver Schlager: ‘We train our body every day but we should also train our mind’",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/19/xaver-schlager-interview-nottingham-forest-football",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Hearts have free hit at Ibrox as future Blooms and short-termism saps Old Firm",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/19/hearts-free-hit-rangers-tony-bloom",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "“Son partidos diferentes donde ellos tienen mucho peso”: Pool Gavilánez, DT de Guayaquil City, palpita la llave ante Barcelona SC de la Copa Sudamericana",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/son-partidos-diferentes-donde-ellos-tienen-mucho-peso-pool-gavilanez-dt-de-guayaquil-city-palpita-la-llave-ante-barcelona-sc-por-copa-sudamericana-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Hull punish Spurs' early errors to extend unbeaten run",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Two big mistakes cost Spurs in defeat by Hull - De Zerbi",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cmkg5xp2r0wxo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Kane is crowned BBC's Sports Personality of the Year",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cwz0kz3gjlp5o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "'They're in a relegation fight' - Rooney's warning to Man Utd",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/c6742kq01832o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Pochettino 'not surprised' by Man Utd issues after defeat at Palace",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cj62p4xgkwnvo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
       "titulo": "Manchester City v Hull, Leeds v Fulham: Premier League, EFL and more – live",
       "categoria": "mundial",
       "fuente": "The Guardian - Futbol",
@@ -1404,6 +1222,188 @@
       "categoria": "ecuador",
       "fuente": "El Universo - Ecuador",
       "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/estos-son-los-brillantes-numeros-que-dejo-angel-mena-tras-su-historico-paso-por-emelec-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Man Utd target Watkins has 'no interest' in Premier League return",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "The teenager capped by three countries and tipped to replace Kane",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Man City appeal hearing concludes - this is what happens now",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "The Arsenal youngster stepping out of his comfort zone to make a name for himself",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Top for Christmas but will 2027 deliver for Boro?",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cv622rew623do?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Neymar extends contract with Santos",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c3vggw4rvwz7o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "England superstar Bellingham honoured by hometown",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Legia Warsaw fans sentenced over Villa clashes",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/news/articles/ckz6qq6je168o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Imps lost £1.9m in League One title-winning season",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmd9982k58nwo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "David Squires on … Santa Haaland bringing joy to the football world",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/picture/2026/dec/22/david-squires-on-santa-haaland-bringing-joy-to-the-football-world",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "The intense FA camps turning young ‘hobby referees’ into future professionals",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/22/football-association-referees-camp-premier-league",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-xabi-alonso-unai-emery-reaction",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Moving the Goalposts | Ten years of Season: ‘Our mission is to counter the male, pale and stale of modern football culture’",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/22/ten-years-of-season-countering-male-pale-and-stale-of-modern-football-culture",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Cushing takes charge at Arsenal as Spurs make history – Women’s Football Weekly",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/audio/2026/dec/22/arsenal-nick-cushing-tottenham-manchester-city-womens-football-weekly-podcast",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "‘I don’t see it rewinding’: ex-Fifa exec James Johnson on mega World Cups and soccer’s North American future",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/22/james-johnson-canada-soccer-interview-world-cups",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "‘The heart of our communities’: how football clubs like Everton are tackling the Neets crisis",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/society/2026/dec/22/youth-hubs-football-clubs-neets-training-employment",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Este es el fixture de la Liga Ecuabet 2027: Barcelona SC abre el torneo vs. Deportivo Cuenca",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/este-es-el-fixture-de-la-liga-ecuabet-2027-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Universitario de Perú anuncia contratación de Ricardo Adé, exdefensor de Liga de Quito",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/universitario-de-peru-anuncia-contratacion-de-ricardo-ade-exdefensor-de-liga-de-quito-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Emelec arranca de local ante Mushuc Runa en la Liga Ecuabet 2027; este es su fixture",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/emelec-arranca-de-local-ante-mushuc-runa-en-la-liga-ecuabet-2027-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Independiente del Valle lidera las nominaciones a la Gala El Pro 2026: estos son los clubes con más candidatos",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/independiente-del-valle-lidera-las-nominaciones-a-la-gala-el-pro-2026-estos-son-los-clubes-con-mas-candidatos-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Rolando Zárate, exdelantero de Barcelona SC, y una dura revelación sobre sus lesiones: “Aprendes a convivir con el dolor”",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/rolando-zarate-exdelantero-de-barcelona-sc-y-una-dura-revelacion-sobre-sus-lesiones-aprendes-a-convivir-con-el-dolor-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Independiente del Valle no ha recibido ofertas por sus jugadores y prepara el plantel para el 2027",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/independiente-del-valle-no-ha-recibido-ofertas-por-sus-jugadores-y-prepara-el-plantel-para-2027-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Liga de Quito se estrena en la Liga Ecuabet 2027 vs. Leones FC",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/liga-de-quito-se-estrena-en-la-liga-ecuabet-2027-vs-leones-fc-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Barcelona SC debutará ante Deportivo Cuenca en la Liga Ecuabet 2027; este es el calendario completo",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/barcelona-sc-debutara-ante-deportivo-cuenca-en-la-liga-ecuabet-2027-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Liga Pro define fecha para el primer Clásico del Astillero del 2027: Emelec recibirá a Barcelona SC en la fecha 5",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/liga-pro-define-fecha-para-el-primer-clasico-del-astillero-del-2027-emelec-recibira-a-barcelona-sc-en-la-fecha-5-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Liga de Quito oficializa la salida de Ricardo Adé con un mensaje de despedida",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/liga-de-quito-oficializa-la-salida-de-ricardo-ade-con-un-mensaje-de-despedida-nota/",
       "estado": "pendiente"
     }
   ]
