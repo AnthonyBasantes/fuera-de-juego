@@ -1,33 +1,9 @@
 {
-  "actualizado": "2026-12-22T23:04:30.204012+00:00",
+  "actualizado": "2026-12-23T05:58:24.528617+00:00",
   "total": 200,
-  "nuevas": 35,
+  "nuevas": 3,
   "descartadas": 22,
   "noticias": [
-    {
-      "titulo_original": "European football: Afonso Moreira double sends Leverkusen top; Milan held by Como",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-19T21:16:16.738167+00:00"
-    },
-    {
-      "titulo_original": "The 100 best female footballers 2026: what we learned from the data",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/11/the-100-best-female-footballers-2026-what-we-learned-from-the-data",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-19T21:16:16.738167+00:00"
-    },
-    {
-      "titulo_original": "Tiago Nunes, exentrenador de Liga de Quito, dirigirá a Tigres de México",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/tiago-nunes-exentrenador-de-liga-de-quito-dirigira-a-tigres-de-mexico-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-19T21:16:16.738167+00:00"
-    },
     {
       "titulo_original": "Liverpool vence al Tottenham por Premier League con doblete de Cody Gakpo en Anfield",
       "fuente": "El Universo - Ecuador",
@@ -1603,6 +1579,30 @@
       "categoria": "ecuador",
       "estado": "pendiente",
       "fecha_detectada": "2026-12-22T23:04:30.204012+00:00"
+    },
+    {
+      "titulo_original": "‘It is a huge honour’: Alexia Putellas tops the Guardian’s 100 best female footballers list for 2026",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/11/alexia-putellas-top-100-female-footballers-for-2026-interview",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-23T05:58:24.528617+00:00"
+    },
+    {
+      "titulo_original": "Martín Varini es el nuevo entrenador de Liga de Quito para la temporada 2027",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/martin-varini-es-el-nuevo-entrenador-de-liga-de-quito-para-la-temporada-2027-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-23T05:58:24.528617+00:00"
+    },
+    {
+      "titulo_original": "Alfredo Arias quiere a Sebastián Rodríguez para Emelec, pero su regreso aún no está definido",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/alfredo-arias-quiere-a-sebastian-rodriguez-para-emelec-pero-su-regreso-aun-no-esta-definido-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-23T05:58:24.528617+00:00"
     }
   ]
 }
