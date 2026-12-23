@@ -7,146 +7,6 @@
   },
   "noticias": [
     {
-      "titulo": "Liverpool vence al Tottenham por Premier League con doblete de Cody Gakpo en Anfield",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/liverpool-vence-al-tottenham-por-premier-league-con-doblete-de-cody-gakpo-en-anfield-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Manchester City vence al Hull City con doblete de Erling Haaland en la Premier League",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/manchester-city-vence-al-hull-city-con-doblete-de-erling-haaland-en-la-premier-league-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Gustavo Álvarez habría presentado su renuncia a Liga de Quito y estaría cerca de dirigir a Independiente de Avellaneda",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/gustavo-alvarez-habria-presentado-su-renuncia-a-liga-de-quito-y-estaria-cerca-de-independiente-de-avellaneda-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Moisés Caicedo fue elegido por Sandro Tonali como el mejor mediocampista de la Premier League",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/moises-caicedo-fue-elegido-por-sandro-tonali-como-el-mejor-mediocampista-de-la-premier-league-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Jorge Sampaoli, extécnico de Emelec, anuncia acciones legales contra L’Équipe por una publicación sobre su etapa en Marsella",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/jorge-sampaoli-extecnico-de-emelec-anuncia-acciones-legales-contra-lequipe-por-una-publicacion-sobre-su-etapa-en-marsella-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "La Tri ya se prepara para su próximo duelo ante Japón: estos son los tres impactos deportivos de hoy",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/la-tri-ya-se-prepara-para-su-proximo-duelo-ante-japon-estos-son-los-tres-impactos-deportivos-de-hoy-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Pochettino was once his 'protection', now Arteta is the benchmark",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Two-goal Gakpo offers Liverpool timely reminder of quality",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Spurs crying out for a goalscorer - and a penalty",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "'Thief of our own wallets again' - Reedijk bemoans Hibs collapse",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c67020dp5117o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "'He's forcing it' - What went wrong with Donnarumma blunder?",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Why Spurs should have been given a penalty in Liverpool loss",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/programmes/p0pv6rqq?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Could Valdimarsson have saved Barnes' free-kick?",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/crwy4yzp51l7o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Unhappy De Zerbi says Spurs denied ‘clear penalty’ in defeat at Liverpool",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/19/unhappy-de-zerbi-says-spurs-denied-clear-penalty-in-defeat-at-liverpool",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Ex-England manager Steve McClaren takes interim charge at League Two’s bottom club",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/19/ex-england-manager-steve-mcclaren-takes-interim-charge-at-league-twos-bottom-club",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "‘I am very grateful’: no seven-year itch for Arsenal’s milestone man Mikel Arteta",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/19/mikel-arteta-arsenal-seven-years",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "How the Guardian ranked the 100 best female footballers in the world 2026",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/07/how-the-guardian-ranked-the-100-best-female-footballers-in-the-world-2026",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "A qué hora y dónde ver EN VIVO Arsenal, de Piero Hincapié, vs. Manchester United por Premier League",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/a-que-hora-y-donde-ver-en-vivo-arsenal-de-piero-hincapie-vs-manchester-united-por-premier-league-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Barcelona SC despide a Daniel Betancourth con un emotivo mensaje tras su fallecimiento: “Cada vez que suene ‘Barcelona soy yo’, volveremos a cantar contigo”",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/barcelona-sc-despide-a-daniel-betancourth-con-un-emotivo-mensaje-tras-su-fallecimiento-cada-vez-que-suene-barcelona-soy-yo-volveremos-a-cantar-contigo-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Luto en Aucas: falleció Emilio ‘Gato’ Segovia, exarquero y gloria del club oriental",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/luto-en-aucas-fallecio-emilio-gato-segovia-exarquero-y-gloria-del-club-oriental-nota/",
-      "estado": "pendiente"
-    },
-    {
       "titulo": "Ecuatoriano Carlos Vera peleará contra Cody Garbrandt, excampeón mundial de peso gallo de la UFC",
       "categoria": "ecuador",
       "fuente": "El Universo - Ecuador",
@@ -1404,6 +1264,146 @@
       "categoria": "ecuador",
       "fuente": "El Universo - Ecuador",
       "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/alfredo-arias-quiere-a-sebastian-rodriguez-para-emelec-pero-su-regreso-aun-no-esta-definido-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "The lost art of nicknames, and why Brazilians are dropping them",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/ck987n03gqyvo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Maresca happy with Donnarumma despite mistakes",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "'What happened to us can happen today' -  Man Utd's relegation warning",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Palmer's mansion burgled as Chelsea played Villa",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "McInnes 'pretty sure' of Penrice deal & hints at Bouanani talks",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Celtic to 'robustly' defend O'Neill over SFA charge",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Ex-midfielder Barton in prison for Christmas as bail refused",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/news/articles/cmn88je29wv5o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Bolton defender Taylor charged with rape",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/news/articles/cmdxx93wrx37o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory | Nicky Bandini",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/23/lazio-revival-gennaro-gattuso-supercoppa-italiana-inter",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/23/manchester-united-nottingham-forest-game-most-important-of-our-lives-senne-lammens-pochettino",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Former Netherlands footballer Quincy Promes jailed for eight years over drug smuggling and stabbing",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/23/former-netherlands-footballer-quincy-promes-jailed-drug-smuggling-stabbing",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Maresca has no regrets over Trafford sale despite Donnarumma’s ‘mistakes’",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/23/enzo-maresca-manchester-city-james-trafford-leeds-gianluigi-donnarumma",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "After review: a clear and obvious history of football’s first decade with VAR",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/23/after-review-a-clear-and-obvious-history-of-footballs-first-decade-with-var",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "The 100 best footballers of 2026: put your questions to our football team",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "The 100 best female footballers 2026: what we learned from the data",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/11/the-100-best-female-footballers-2026-what-we-learned-from-the-data",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Merry Christos! Arsenal top of the tree, Manchester United hit bottom | Football Weekly – video",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/video/2026/dec/21/merry-christos-arsenal-top-of-the-tree-manchester-united-hit-bottom-football-weekly-video",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "¿Tiago Nunes quiere en Tigres a Jesús Prettel, volante de Liga de Quito?",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/tiago-nunes-quiere-en-tigres-a-jesus-prettel-volante-de-liga-de-quito-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "¿Quién es Martín Varini, el nuevo entrenador de Liga de Quito que dejó el fútbol profesional para estudiar Administración de Empresas?",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/quien-es-martin-varini-el-nuevo-entrenador-de-liga-de-quito-que-dejo-el-futbol-profesional-para-estudiar-administracion-de-empresas-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "“Una pelota y unos pares de zapatos nunca faltaron”: Andrés Mena, centrocampista de Aucas, recuerda los regalos que recibía en Navidad",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/una-pelota-y-unos-pares-de-zapatos-nunca-faltaron-andres-mena-centrocampista-de-aucas-recuerda-los-regalos-que-recibia-en-navidad-nota/",
       "estado": "pendiente"
     }
   ]
