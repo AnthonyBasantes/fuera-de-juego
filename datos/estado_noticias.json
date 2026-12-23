@@ -7,27 +7,6 @@
   },
   "noticias": [
     {
-      "titulo": "European football: Afonso Moreira double sends Leverkusen top; Milan held by Como",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "The 100 best female footballers 2026: what we learned from the data",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/11/the-100-best-female-footballers-2026-what-we-learned-from-the-data",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Tiago Nunes, exentrenador de Liga de Quito, dirigirá a Tigres de México",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/tiago-nunes-exentrenador-de-liga-de-quito-dirigira-a-tigres-de-mexico-nota/",
-      "estado": "pendiente"
-    },
-    {
       "titulo": "Liverpool vence al Tottenham por Premier League con doblete de Cody Gakpo en Anfield",
       "categoria": "ecuador",
       "fuente": "El Universo - Ecuador",
@@ -1404,6 +1383,27 @@
       "categoria": "ecuador",
       "fuente": "El Universo - Ecuador",
       "enlace_fuente": "https://eluniverso.com/deportes/futbol/la-presion-es-una-bendicion-dice-tiago-nunes-extecnico-de-liga-de-quito-en-su-presentacion-en-tigres-de-mexico-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "‘It is a huge honour’: Alexia Putellas tops the Guardian’s 100 best female footballers list for 2026",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/11/alexia-putellas-top-100-female-footballers-for-2026-interview",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Martín Varini es el nuevo entrenador de Liga de Quito para la temporada 2027",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/martin-varini-es-el-nuevo-entrenador-de-liga-de-quito-para-la-temporada-2027-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Alfredo Arias quiere a Sebastián Rodríguez para Emelec, pero su regreso aún no está definido",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/alfredo-arias-quiere-a-sebastian-rodriguez-para-emelec-pero-su-regreso-aun-no-esta-definido-nota/",
       "estado": "pendiente"
     }
   ]
