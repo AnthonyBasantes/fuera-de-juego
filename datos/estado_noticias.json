@@ -7,153 +7,6 @@
   },
   "noticias": [
     {
-      "titulo": "Ecuatoriano Carlos Vera peleará contra Cody Garbrandt, excampeón mundial de peso gallo de la UFC",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/otros-deportes/ecuatoriano-carlos-vera-peleara-contra-cody-garbrandt-excampeon-mundial-de-peso-gallo-de-la-ufc-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "PSG desató una lluvia de goles sin Willian Pacho: goleó por 6-0 al Saint-Pierre de Milizac y avanza a los dieciseisavos de final de la Copa de Francia",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/psg-desato-una-lluvia-de-goles-sin-willian-pacho-goleo-6-0-al-saint-pierre-de-milizac-y-avanza-a-los-dieciseisavos-de-final-de-la-copa-de-francia-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Man Utd's January signings need 'mentality for a relegation battle'",
-      "categoria": "fichajes",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Cleverley leaves Plymouth to take over at Rosenborg",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cw8dvd0yj970o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Arsenal v Manchester United buildup; Rosenborg appoint Cleverley – matchday live",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Charlton v Arsenal, Manchester City v Everton: Women’s Super League – live",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/live/2026/dec/20/charlton-v-arsenal-manchester-city-v-everton-womens-super-league-live",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "How the Guardian ranked the 100 best male footballers in the world 2026",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/20/100-best-male-footballers-in-the-world-2026-methodology-panel",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Barnsley’s survival hopes take another ‘kick in the teeth’ after dramatic derby defeat",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/20/barnsley-league-one-huddersfield-feature",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "The 100 best female footballers in the world 2026",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/ng-interactive/2026/dec/08/the-100-best-female-footballers-in-the-world-2026",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Andrés Mena y el desafío de Aucas en la Libertadores 2027: “Necesitamos representar a Ecuador como se merece”",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/andres-mena-y-el-desafio-de-aucas-en-la-libertadores-2027-necesitamos-representar-a-ecuador-como-se-merece-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "'Disappointing and embarrassing' - what now for Bristol City?",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cwzr5r0zngn6o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "'He loved Wales' - Logan recalls Yorath's Welsh pride",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cqj335mn6mp6o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Arsenal v Manchester United: Premier League – live",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Sunderland snatch last-gasp draw as Palace edge off bottom despite squandering lead",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/20/sunderland-crystal-palace-premier-league-match-report",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Ipswich fans turn on O’Neil after Gómez double inspires Brighton thrashing",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/20/brighton-ipswich-premier-league-match-report",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Ndoye and Delap on target as Nottingham Forest hold on to defeat Everton",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/20/nottingham-forest-everton-premier-league-match-report",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Rangers thump Hearts at home to render title race a strictly Glasgow affair",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/20/rangers-hearts-scottish-premiership-match-report",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "River Plate y el Boca Juniors de Enner Valencia jugarán dos finales por títulos en 2027",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/river-plate-y-el-boca-juniors-de-enner-valencia-jugaran-dos-finales-por-titulos-en-2027-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "(VIDEO) ¡Gol de Piero Hincapié! El ecuatoriano marca de cabeza para el Arsenal ante el Manchester United",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/video-gol-de-piero-hincapie-el-ecuatoriano-marca-de-cabeza-para-el-arsenal-ante-el-manchester-united-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Piero Hincapié es titular en el Arsenal para enfrentar al Manchester United",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/piero-hincapie-es-titular-en-el-arsenal-para-enfrentar-al-manchester-united-nota/",
-      "estado": "pendiente"
-    },
-    {
       "titulo": "Man Utd bottom of the table at Christmas - what does history tell us?",
       "categoria": "mundial",
       "fuente": "BBC Sport - Futbol",
@@ -1404,6 +1257,153 @@
       "categoria": "ecuador",
       "fuente": "El Universo - Ecuador",
       "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/una-pelota-y-unos-pares-de-zapatos-nunca-faltaron-andres-mena-centrocampista-de-aucas-recuerda-los-regalos-que-recibia-en-navidad-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Who is in Ballon d'Or contention at halfway point?",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Arsenal must 'minimise risk' to Saka - Arteta",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "West Brom 'great escape' hero Hoult dies aged 54",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Promes drug smuggling sentence extended",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cj622gp11xqzo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Man Utd push for January Nunez deal - Thursday's gossip",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Sunderland's Brobbey suffers 'significant' injury setback",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Oxford given January transfer fee restriction",
+      "categoria": "fichajes",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cwzdd19mz66vo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "'I won't be a Grinch' - will struggling sides be able to enjoy Christmas?",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cwj335gmke2xo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Cody Gakpo divides opinion but he is a very effective player for Liverpool",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Premier League news: Arteta wary of rushing Saka; Iraola admits ‘not easy’ without Van Dijk",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "How the Guardian ranked the 100 best female footballers in the world 2026",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/07/how-the-guardian-ranked-the-100-best-female-footballers-in-the-world-2026",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "New York Cosmos to cease operations amid unpaid wages and ownership breakdown",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/23/new-york-cosmos-usl-cease-operations",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Cole Palmer’s home burgled during Chelsea’s defeat by Aston Villa",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/uk-news/2026/dec/23/cole-palmer-home-burgled-chelsea-defeat-aston-villa",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Piero Hincapié renovó con el Arsenal hasta 2032: estos son los 3 impactos deportivos",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/piero-hincapie-renovo-con-el-arsenal-hasta-2032-estos-son-los-3-impactos-deportivos-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Emelec organiza su pretemporada 2027: Alfredo Arias y Luis Miguel Escalada ya están en Uruguay",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/emelec-organiza-su-pretemporada-2027-alfredo-arias-y-luis-miguel-escalada-ya-estan-en-uruguay-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "De Pablo Repetto a Gustavo Álvarez: así ha sido el paso de los últimos entrenadores de Liga de Quito hasta la llegada de Martín Varini",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/de-pablo-repetto-a-gustavo-alvarez-asi-ha-sido-el-paso-de-los-ultimos-entrenadores-de-liga-de-quito-hasta-la-llegada-de-martin-varini-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Piero Hincapié tras nuevo contrato con Arsenal: “Quiero ganar todo con esta camisa y sentirlos así orgullosos a los ecuatorianos”",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/piero-hincapie-tras-nuevo-contrato-con-arsenal-quiero-ganar-todo-con-esta-camisa-y-sentirlos-asi-orgullosos-a-los-ecuatorianos-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Emelec concreta alianza comercial con 22 marcas para la temporada 2027",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/emelec-concreta-alianza-comercial-con-22-marcas-para-la-temporada-2027-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Piero Hincapié renueva a largo plazo con el Arsenal",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/piero-hincapie-renueva-a-largo-plazo-con-el-arsenal-nota/",
       "estado": "pendiente"
     }
   ]
