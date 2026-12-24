@@ -1,161 +1,9 @@
 {
-  "actualizado": "2026-12-24T13:50:28.385210+00:00",
+  "actualizado": "2026-12-24T22:52:17.203476+00:00",
   "total": 200,
-  "nuevas": 18,
-  "descartadas": 20,
+  "nuevas": 19,
+  "descartadas": 18,
   "noticias": [
-    {
-      "titulo_original": "Everton’s Hikaru Kitagawa taken to hospital for tests on neck injury in WSL",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/20/everton-manchester-city-tottenham-united-arsenal-wsl",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-20T21:35:12.451008+00:00"
-    },
-    {
-      "titulo_original": "The Guardian view on Gianni Infantino’s re-election campaign: football deserves better – but money is talking | Editorial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/commentisfree/2026/dec/20/the-guardian-view-on-gianni-infantinos-re-election-campaign-football-deserves-better-but-money-is-talking",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-20T21:35:12.451008+00:00"
-    },
-    {
-      "titulo_original": "¡Oficial! Liga de Quito anuncia la salida del técnico Gustavo Álvarez",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/oficial-liga-de-quito-anuncia-la-salida-del-tecnico-gustavo-alvarez-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-20T21:35:12.451008+00:00"
-    },
-    {
-      "titulo_original": "Allen Obando marca su primer gol en Europa con el Nacional de Portugal",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/allen-obando-marca-su-primer-gol-en-europa-con-el-nacional-de-portugal-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-20T21:35:12.451008+00:00"
-    },
-    {
-      "titulo_original": "[EN VIVO] Despedida de Carlos Tévez: Messi, Agüero y otras leyendas del fútbol disputarán un partido de homenaje en La Bombonera",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/en-vivo-despedida-de-carlos-tevez-en-la-bombonera-junto-a-messi-aguero-colapinto-y-otras-estrellas-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-20T21:35:12.451008+00:00"
-    },
-    {
-      "titulo_original": "Con un gol de Piero Hincapié, Arsenal venció por 3-2 al Manchester United y amplía su ventaja en la cima de la Premier League",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/con-un-gol-de-piero-hincapie-arsenal-vencio-3-2-al-manchester-united-y-amplia-su-ventaja-en-la-cima-de-la-premier-league-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-20T21:35:12.451008+00:00"
-    },
-    {
-      "titulo_original": "Willian Pacho ya está en Quito y desata la emoción de los niños durante un evento en el complejo deportivo de IDV",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/willian-pacho-ya-esta-en-quito-y-desata-la-emocion-de-los-ninos-durante-un-evento-en-el-complejo-deportivo-de-idv-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-20T21:35:12.451008+00:00"
-    },
-    {
-      "titulo_original": "State of play as European football enters winter break",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6800ekrn2j1o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-21T05:37:35.876989+00:00"
-    },
-    {
-      "titulo_original": "Man Utd players need to acknowledge relegation battle - Rooney",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-21T05:37:35.876989+00:00"
-    },
-    {
-      "titulo_original": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-21T05:37:35.876989+00:00"
-    },
-    {
-      "titulo_original": "Sutton's predictions v Mr Blobby & The Wild Things",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-21T05:37:35.876989+00:00"
-    },
-    {
-      "titulo_original": "Xabi Alonso will not offer Alejandro Garnacho a way back from Aston Villa",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/20/xabi-alonso-will-not-offer-alejandro-garnacho-a-way-back-from-aston-villa",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-21T05:37:35.876989+00:00"
-    },
-    {
-      "titulo_original": "European football: Mbappé scores twice in Real Madrid win, Napoli draw piles pressure on Allegri",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-21T05:37:35.876989+00:00"
-    },
-    {
-      "titulo_original": "Stranger things: welcome to the upside down where Arsenal stumble and Maguire is majestic | Barney Ronay",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/20/mikel-arteta-mauricio-pochettino-arsenal-manchester-united-premier-league",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-21T05:37:35.876989+00:00"
-    },
-    {
-      "titulo_original": "Lionel Messi recuerda a su padre en la despedida de Carlos Tévez: “Ganar con la selección fue lo más grande para él”",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/lionel-messi-recuerda-a-su-padre-en-la-despedida-de-carlos-tevez-ganar-con-la-seleccion-fue-lo-mas-grande-para-el-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-21T05:37:35.876989+00:00"
-    },
-    {
-      "titulo_original": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
-      "categoria": "fichajes",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-21T15:15:22.315509+00:00"
-    },
-    {
-      "titulo_original": "England assistant Barry on Ipswich job shortlist",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-21T15:15:22.315509+00:00"
-    },
-    {
-      "titulo_original": "Martinez confirmed as new USA manager",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cvp86877252eo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-21T15:15:22.315509+00:00"
-    },
-    {
-      "titulo_original": "Tottenham agree to sell Richarlison to Trabzonspor",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-21T15:15:22.315509+00:00"
-    },
     {
       "titulo_original": "Pocognoli - from humble beginnings to Scotland job",
       "fuente": "BBC Sport - Futbol",
@@ -1603,6 +1451,158 @@
       "categoria": "ecuador",
       "estado": "pendiente",
       "fecha_detectada": "2026-12-24T13:50:28.385210+00:00"
+    },
+    {
+      "titulo_original": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-24T22:52:17.203476+00:00"
+    },
+    {
+      "titulo_original": "Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cq39g92mypero?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-24T22:52:17.203476+00:00"
+    },
+    {
+      "titulo_original": "Arsenal back in for Vinicius Jr - Friday's gossip",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-24T22:52:17.203476+00:00"
+    },
+    {
+      "titulo_original": "Southampton have done enough talking - Scienza",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cqx228j43021o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-24T22:52:17.203476+00:00"
+    },
+    {
+      "titulo_original": "Premier League: 10 things to look out for this weekend",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-24T22:52:17.203476+00:00"
+    },
+    {
+      "titulo_original": "Manchester United can look to rivals Forest for a sane recruitment strategy",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-24T22:52:17.203476+00:00"
+    },
+    {
+      "titulo_original": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-24T22:52:17.203476+00:00"
+    },
+    {
+      "titulo_original": "Emelec oficializa el regreso de Ayrton Preciado para la temporada 2027",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/emelec-oficializa-el-regreso-de-ayrton-preciado-para-la-temporada-2027-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-24T22:52:17.203476+00:00"
+    },
+    {
+      "titulo_original": "Gabriel Villamil reconoce su malestar por la falta de continuidad en Liga de Quito: “He tenido pocos minutos y eso me ha dolido mucho”",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/gabriel-villamil-reconoce-su-malestar-por-la-falta-de-minutos-en-liga-de-quito-he-tenido-pocos-minutos-y-eso-me-ha-dolido-mucho-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-24T22:52:17.203476+00:00"
+    },
+    {
+      "titulo_original": "Martín Varini anticipa los refuerzos que buscará Liga de Quito: “En todas las líneas van a llegar jugadores”",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/martin-varini-anticipa-los-refuerzos-que-buscara-liga-de-quito-en-todas-las-lineas-van-a-llegar-jugadores-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-24T22:52:17.203476+00:00"
+    },
+    {
+      "titulo_original": "Ayrton Preciado llega a Guayaquil para cerrar su regreso a Emelec: “Faltan todavía detalles”",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/ayrton-preciado-llega-a-guayaquil-para-cerrar-su-regreso-a-emelec-faltan-todavia-detalles-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-24T22:52:17.203476+00:00"
+    },
+    {
+      "titulo_original": "“¡Camino allanado y vía libre para que los socios decidan”: Liga Pro respalda el Decreto 572 sobre la transformación de clubes en sociedades anónimas deportivas (SAD)",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/miguel-angel-loor-respalda-el-decreto-572-que-establece-que-el-cuorum-para-transformar-clubes-en-sad-se-calcule-sobre-los-votos-de-los-socios-que-asistan-a-la-asamblea-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-24T22:52:17.203476+00:00"
+    },
+    {
+      "titulo_original": "Piero Hincapié revela cómo fue su primer contacto con Marcelo Gallardo en la selección de Ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/piero-hincapie-revela-como-fue-su-primer-contacto-con-marcelo-gallardo-en-la-seleccion-de-ecuador-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-24T22:52:17.203476+00:00"
+    },
+    {
+      "titulo_original": "Barcelona SC jugará la Noche Crema 2027 ante Universitario de Deportes como parte de su microciclo de pretemporada en Lima",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/barcelona-sc-jugara-la-noche-crema-2027-ante-universitario-como-parte-de-su-microciclo-de-pretemporada-en-lima-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-24T22:52:17.203476+00:00"
+    },
+    {
+      "titulo_original": "Orense SC sacude su plantilla: nueve jugadores no continuarán para la temporada 2027",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/orense-sc-sacude-su-plantilla-nueve-jugadores-no-continuaran-para-la-temporada-2027-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-24T22:52:17.203476+00:00"
+    },
+    {
+      "titulo_original": "“Creí que era un poco canchero, pero es una gran persona”: Moisés Caicedo revela cómo es su relación con ‘Dibu’ Martínez tras su llegada al Chelsea",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/crei-que-era-un-poco-canchero-pero-es-una-gran-persona-moises-caicedo-revela-como-es-su-relacion-con-dibu-martinez-tras-su-llegada-al-chelsea-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-24T22:52:17.203476+00:00"
+    },
+    {
+      "titulo_original": "Entre casitas de jengibre y momentos familiares: así vive la Navidad Moisés Caicedo",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/entre-casitas-de-jengibre-y-momentos-familiares-asi-vive-la-navidad-moises-caicedo-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-24T22:52:17.203476+00:00"
+    },
+    {
+      "titulo_original": "Piero Hincapié integra el 11 ideal de la fecha 16 de la Premier League elegido por los hinchas",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/piero-hincapie-integra-el-once-ideal-de-la-fecha-16-de-la-premier-league-elegido-por-los-hinchas-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-24T22:52:17.203476+00:00"
+    },
+    {
+      "titulo_original": "Moisés Caicedo habla de su estado físico en el Chelsea: “He querido tener un poco más de descanso porque no he venido bien físicamente”",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/moises-caicedo-habla-de-su-estado-fisico-en-el-chelsea-he-querido-tener-un-poco-mas-de-descanso-porque-no-he-venido-bien-fisicamentea-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-24T22:52:17.203476+00:00"
     }
   ]
 }
