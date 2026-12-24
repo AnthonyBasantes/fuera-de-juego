@@ -1,41 +1,9 @@
 {
-  "actualizado": "2026-12-23T22:54:49.465742+00:00",
+  "actualizado": "2026-12-24T06:00:30.430440+00:00",
   "total": 200,
-  "nuevas": 21,
+  "nuevas": 4,
   "descartadas": 18,
   "noticias": [
-    {
-      "titulo_original": "Man Utd bottom of the table at Christmas - what does history tell us?",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-20T21:35:12.451008+00:00"
-    },
-    {
-      "titulo_original": "Ipswich sack manager O'Neil after just six months",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-20T21:35:12.451008+00:00"
-    },
-    {
-      "titulo_original": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-20T21:35:12.451008+00:00"
-    },
-    {
-      "titulo_original": "Arsenal eye winger Nusa as Arteta bids to boost attack",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-20T21:35:12.451008+00:00"
-    },
     {
       "titulo_original": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
       "fuente": "BBC Sport - Futbol",
@@ -1603,6 +1571,38 @@
       "categoria": "ecuador",
       "estado": "pendiente",
       "fecha_detectada": "2026-12-23T22:54:49.465742+00:00"
+    },
+    {
+      "titulo_original": "Rogers joins Bellingham in receiving council's highest honour",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/news/articles/cx988e1vrjreo?at_medium=RSS&at_campaign=rss",
+      "categoria": "fichajes",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-24T06:00:30.430440+00:00"
+    },
+    {
+      "titulo_original": "Ange Postecoglou wins trophy in first season with Al-Nassr as Ronaldo scores penalty",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/24/australian-ange-postecoglou-trophy-al-nassr-saudi-super-cup-ronaldo-scores-penalty",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-24T06:00:30.430440+00:00"
+    },
+    {
+      "titulo_original": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-24T06:00:30.430440+00:00"
+    },
+    {
+      "titulo_original": "The 100 best female footballers in the world 2026",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/ng-interactive/2026/dec/08/the-100-best-female-footballers-in-the-world-2026",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-24T06:00:30.430440+00:00"
     }
   ]
 }
