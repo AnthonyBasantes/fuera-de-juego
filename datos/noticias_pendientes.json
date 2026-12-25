@@ -1,145 +1,9 @@
 {
-  "actualizado": "2026-12-25T05:57:33.225018+00:00",
+  "actualizado": "2026-12-25T13:43:52.383392+00:00",
   "total": 200,
-  "nuevas": 2,
-  "descartadas": 18,
+  "nuevas": 17,
+  "descartadas": 19,
   "noticias": [
-    {
-      "titulo_original": "'I felt I was representing all girls' - life as a female Premier League official",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-21T15:15:22.315509+00:00"
-    },
-    {
-      "titulo_original": "Gardening, walking, choirs - Colwill enjoys 'slow' life",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cv1j6jde5gk9o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-21T15:15:22.315509+00:00"
-    },
-    {
-      "titulo_original": "Winning bears & Donkey Derbies - how Burton warmed up for Blackpool win",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c62004qqv5z8o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-21T15:15:22.315509+00:00"
-    },
-    {
-      "titulo_original": "Football Daily",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/iplayer/episode/m0035lxg?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-21T15:15:22.315509+00:00"
-    },
-    {
-      "titulo_original": "Buzz off! Swarm of bees stops game in Benin",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cmgeedvy0jvlo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-21T15:15:22.315509+00:00"
-    },
-    {
-      "titulo_original": "'Beautifully made, calmly finished' - all the goals from WSL matchweek 13",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cqlyyn8k2v4go?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-21T15:15:22.315509+00:00"
-    },
-    {
-      "titulo_original": "The 100 best male footballers in the world 2026 – Nos 100-71",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-21T15:15:22.315509+00:00"
-    },
-    {
-      "titulo_original": "Roberto Martínez accepts USMNT job eager to lead the ‘underdogs’ again",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-hired-coach",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-21T15:15:22.315509+00:00"
-    },
-    {
-      "titulo_original": "Napoli embroiled in blame game as De Laurentiis refuses to mince his words",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/21/napoli-aurelio-de-laurentiis-massimiliano-allegri-rafa-marin-noa-lang-serie-a",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-21T15:15:22.315509+00:00"
-    },
-    {
-      "titulo_original": "Ice-cool Schick leads Leverkusen’s enviable armada to top of the Bundesliga",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/21/patrik-schick-bayer-leverkusen-eintracht-frankfurt-top-of-bundesliga",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-21T15:15:22.315509+00:00"
-    },
-    {
-      "titulo_original": "Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/21/chelsea-exploring-re-signing-sam-kerr-gotham-fc",
-      "categoria": "fichajes",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-21T15:15:22.315509+00:00"
-    },
-    {
-      "titulo_original": "WSL talking points: Mead back among goals as Earps saves another penalty",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/21/wsl-talking-points-beth-mead-mary-earps",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-21T15:15:22.315509+00:00"
-    },
-    {
-      "titulo_original": "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-21T15:15:22.315509+00:00"
-    },
-    {
-      "titulo_original": "Revitalised Nicolas Jackson ready for Stamford Bridge return with Aston Villa",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/21/premier-league-aston-villa-nicolas-jackson-unai-emery-chelsea",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-21T15:15:22.315509+00:00"
-    },
-    {
-      "titulo_original": "Premier League: 10 talking points from the weekend’s action",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/21/premier-league-10-talking-points-from-the-weekend-action",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-21T15:15:22.315509+00:00"
-    },
-    {
-      "titulo_original": "¡Vuelve el ángel del gol!: Emelec anuncia la contratación de Ángel Mena",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/vuelve-el-angel-del-gol-emelec-anuncia-la-contratacion-de-angel-mena-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-21T15:15:22.315509+00:00"
-    },
-    {
-      "titulo_original": "Oficial: Tigres de México anuncia llegada de Tiago Nunes, extécnico de Liga de Quito",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/oficial-tigres-de-mexico-anuncia-llegada-de-tiago-nunes-extecnico-de-liga-de-quito-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-21T15:15:22.315509+00:00"
-    },
     {
       "titulo_original": "Chelsea vs. Aston Villa hoy: a qué hora y dónde ver el partido de Moisés Caicedo en Ecuador",
       "fuente": "El Universo - Ecuador",
@@ -1603,6 +1467,142 @@
       "categoria": "mundial",
       "estado": "pendiente",
       "fecha_detectada": "2026-12-25T05:57:33.225018+00:00"
+    },
+    {
+      "titulo_original": "66 goals in 10 games - the most remarkable day in English football history?",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-25T13:43:52.383392+00:00"
+    },
+    {
+      "titulo_original": "The country that doesn't play football... yet",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c5y03dermmeo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-25T13:43:52.383392+00:00"
+    },
+    {
+      "titulo_original": "How Cornish miners brought football to Mexico",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cx21q453l4jo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-25T13:43:52.383392+00:00"
+    },
+    {
+      "titulo_original": "Life as a Wag in the transfer window",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cx2jpgj24vlo?at_medium=RSS&at_campaign=rss",
+      "categoria": "fichajes",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-25T13:43:52.383392+00:00"
+    },
+    {
+      "titulo_original": "The Unpromotables: Germany's league champions who can't go up",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmj4jr2vgx0ko?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-25T13:43:52.383392+00:00"
+    },
+    {
+      "titulo_original": "How a football team rebuilt after 19 players died in plane crash",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-25T13:43:52.383392+00:00"
+    },
+    {
+      "titulo_original": "A secret invite and other 'pinch-me' moments before Leicester woke up",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cy7j72nvzmzo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-25T13:43:52.383392+00:00"
+    },
+    {
+      "titulo_original": "From non-league to the World Cup - the Semenyo story",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cp9p9r7gg4eo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-25T13:43:52.383392+00:00"
+    },
+    {
+      "titulo_original": "The part-timers who won three Wembley finals in a row",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6y4z21xelk4o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-25T13:43:52.383392+00:00"
+    },
+    {
+      "titulo_original": "73 goals from dropping deep - we ask Kane to break down how he did it",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/articles/cx2z7rjn2p2o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-25T13:43:52.383392+00:00"
+    },
+    {
+      "titulo_original": "A team that offered hope... then, four months later, Hamas attacked Israel",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cp3rl709p7xo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-25T13:43:52.383392+00:00"
+    },
+    {
+      "titulo_original": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-25T13:43:52.383392+00:00"
+    },
+    {
+      "titulo_original": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/25/dominik-szoboszlai-liverpool-andoni-iraola-position-tactics-midfield",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-25T13:43:52.383392+00:00"
+    },
+    {
+      "titulo_original": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-25T13:43:52.383392+00:00"
+    },
+    {
+      "titulo_original": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-25T13:43:52.383392+00:00"
+    },
+    {
+      "titulo_original": "Barcelona SC necesita superar este sábado el promedio de asistencia de sus últimas cuatro elecciones para elegir a su nueva directiva",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/barcelona-sc-necesita-superar-este-sabado-el-promedio-de-asistencia-de-sus-ultimas-cuatro-elecciones-para-elegir-a-su-nueva-directiva-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-25T13:43:52.383392+00:00"
+    },
+    {
+      "titulo_original": "Barcelona SC y Emelec definirán su futuro institucional este sábado: ¿qué pasará en las asambleas del Astillero?",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/barcelona-sc-y-emelec-definiran-su-futuro-institucional-este-sabado-que-pasara-en-las-asambleas-del-astillero-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-25T13:43:52.383392+00:00"
     }
   ]
 }
