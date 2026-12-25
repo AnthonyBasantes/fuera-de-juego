@@ -1,25 +1,9 @@
 {
-  "actualizado": "2026-12-24T22:52:17.203476+00:00",
+  "actualizado": "2026-12-25T05:57:33.225018+00:00",
   "total": 200,
-  "nuevas": 19,
+  "nuevas": 2,
   "descartadas": 18,
   "noticias": [
-    {
-      "titulo_original": "Pocognoli - from humble beginnings to Scotland job",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cm9wwjne728qo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-21T15:15:22.315509+00:00"
-    },
-    {
-      "titulo_original": "I block critics on social media - Kerkez",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-21T15:15:22.315509+00:00"
-    },
     {
       "titulo_original": "'I felt I was representing all girls' - life as a female Premier League official",
       "fuente": "BBC Sport - Futbol",
@@ -1603,6 +1587,22 @@
       "categoria": "ecuador",
       "estado": "pendiente",
       "fecha_detectada": "2026-12-24T22:52:17.203476+00:00"
+    },
+    {
+      "titulo_original": "Who will be football's winners and losers in 2027? BBC Sport predictions",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-25T05:57:33.225018+00:00"
+    },
+    {
+      "titulo_original": "Man Utd players need to acknowledge relegation battle - Rooney",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-25T05:57:33.225018+00:00"
     }
   ]
 }
