@@ -7,118 +7,6 @@
   },
   "noticias": [
     {
-      "titulo": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Arsenal’s resolution for 2027: ditch dependency on making things difficult",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/21/arsenal-kai-havertz-manchester-united-premier-league",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Roberto Martínez has a chance to write the USMNT’s next chapter – and rewrite his own legacy | Jeff Rueter",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-coach-legacy-analysis",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Málaga forget their tortoise teachings to be left Europe’s slowest starters",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/21/malaga-forget-their-tortoise-teachings-to-be-left-europes-slowest-starters",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Manchester United, take heart: the teams bottom on Christmas Day who beat the drop",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/21/manchester-united-christmas-day-bottom-relegation-west-brom-sunderland-leicester-wolves-premier-league",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Manchester United and the reality of being bottom at Christmas",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/sport/2026/dec/21/manchester-united-bottom-premier-league-christmas",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Aston Villa vence al Chelsea de Moisés Caicedo, que fue titular y capitán en Stamford Bridge",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/aston-villa-vence-al-chelsea-de-moises-caicedo-que-fue-titular-y-capitan-en-stamford-bridge-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Ángel Mena regresa a Emelec para la temporada 2027: estos son los 3 impactos deportivos",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/angel-mena-regresa-a-emelec-para-la-temporada-2027-estos-son-los-3-impactos-deportivos-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Estos son los siete partidos del Boxing Day de la Premier League: la jornada 17 se completará el domingo 27 con tres cotejos",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/estos-son-los-siete-partidos-del-boxing-day-de-la-premier-league-la-jornada-17-se-completara-el-domingo-27-con-tres-cotejos-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Universidad Católica de Chile oficializa a Cristian Pellerano como técnico, quien estaba entre las opciones para dirigir a Liga de Quito",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/universidad-catolica-de-chile-oficializa-a-cristian-pellerano-como-tecnico-quien-estaba-entre-las-opciones-para-dirigir-a-liga-de-quito-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Estas son las funciones principales de la nueva ‘app’ de la Liga Pro",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/estas-son-las-funciones-principales-de-la-nueva-app-de-la-liga-pro-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Así le fue a Ángel Mena en Orense SC, su último club antes de volver a Emelec",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/asi-le-fue-a-angel-mena-en-orense-sc-su-ultimo-club-antes-de-volver-a-emelec-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Se cumplen 12 años de la “final del siglo” entre Emelec y Barcelona SC; Ángel Mena, nuevo fichaje azul, fue protagonista",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/se-cumplen-12-anos-de-la-final-del-siglo-entre-emelec-y-barcelona-sc-angel-mena-nuevo-fichaje-azul-fue-protagonista-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Liga Pro estrena su aplicación oficial del campeonato ecuatoriano de fútbol; la programación de 2027 se estrenará por esa vía",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/liga-pro-estrena-su-app-oficial-del-campeonato-ecuatoriano-de-futbol-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "¿Cómo le fue a Gustavo Álvarez durante su paso por Liga de Quito?",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/como-le-fue-a-gustavo-alvarez-durante-su-paso-por-liga-de-quito-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Estos son los brillantes números que dejó Ángel Mena tras su histórico paso por Emelec",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/estos-son-los-brillantes-numeros-que-dejo-angel-mena-tras-su-historico-paso-por-emelec-nota/",
-      "estado": "pendiente"
-    },
-    {
       "titulo": "Man Utd target Watkins has 'no interest' in Premier League return",
       "categoria": "mundial",
       "fuente": "BBC Sport - Futbol",
@@ -1404,6 +1292,118 @@
       "categoria": "ecuador",
       "fuente": "El Universo - Ecuador",
       "enlace_fuente": "https://eluniverso.com/deportes/futbol/mohamed-salah-en-el-centro-de-la-polemica-por-su-fotografia-navidena-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Why Donnarumma is struggling - and what Man City should do",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "The reasons behind Liverpool's curious running stats",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Alexander-Arnold linked with Bayern move - Saturday's gossip",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmgrrwdljenno?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Unlicensed betting sponsors to be banned from Premier League",
+      "categoria": "polemicas",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "'Now it looks a bit spicy' - Hart on keepers, tears and trophies",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmdx1w7r5p7wo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "How to follow the Premier League on the BBC this weekend",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "'Resilient' and 'cool' - Emery praises Villa spirit after Chelsea win",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "'We could have done better' - Alonso on Chelsea defeat by Villa",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Buzz off! Swarm of bees stops game in Benin",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cmgeedvy0jvlo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Aston Villa v Leeds United: Premier League – live",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/live/2026/dec/26/aston-villa-v-leeds-united-premier-league-live",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
+      "categoria": "polemicas",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "The 100 best male footballers 2026: what we learned from the data",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "[En ViVo] Barcelona SC decide su futuro: Asamblea de Elecciones 2026",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/en-vivo-barcelona-sc-decide-su-futuro-asamblea-de-elecciones-2026-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Emelec, ante una asamblea decisiva para definir su transformación en sociedad anónima deportiva",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/emelec-ante-una-asamblea-decisiva-para-definir-su-transformacion-en-sociedad-anonima-deportiva-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Elecciones en Barcelona SC: lo que debe saber para votar este sábado, 26 de diciembre",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/elecciones-en-barcelona-sc-lo-que-debe-saber-para-votar-este-sabado-26-de-diciembre-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "La propuesta de Rafael Verduga, único candidato presidencial de Barcelona SC en la elección de este sábado, 26 de diciembre",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/la-propuesta-de-rafael-verduga-unico-candidato-presidencial-de-barcelona-sc-en-la-eleccion-de-este-sabado-26-de-diciembre-nota/",
       "estado": "pendiente"
     }
   ]
