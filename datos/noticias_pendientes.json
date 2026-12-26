@@ -1,49 +1,9 @@
 {
-  "actualizado": "2026-12-25T22:52:34.485143+00:00",
+  "actualizado": "2026-12-26T05:50:59.599906+00:00",
   "total": 200,
-  "nuevas": 14,
-  "descartadas": 15,
+  "nuevas": 5,
+  "descartadas": 14,
   "noticias": [
-    {
-      "titulo_original": "'We could have done better' - Alonso on Chelsea defeat to Villa",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-22T00:33:09.459360+00:00"
-    },
-    {
-      "titulo_original": "Swansea agree fee for winger Ronald's Mexico move",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6wyyjvw18lyo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-22T00:33:09.459360+00:00"
-    },
-    {
-      "titulo_original": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-22T00:33:09.459360+00:00"
-    },
-    {
-      "titulo_original": "Gianni Infantino sidelined Fifa council when pledging to spearhead $75m investment in Trump’s Board of Peace",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/21/gianni-infantino-sidelined-fifa-council-pledging-donald-trump-board-of-peace",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-22T00:33:09.459360+00:00"
-    },
-    {
-      "titulo_original": "Manchester City’s appeal hearing ‘all finished’ with verdict expected in January",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/21/manchester-city-appeal-hearing-finished-verdict-expected-january-premier-league",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-22T00:33:09.459360+00:00"
-    },
     {
       "titulo_original": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
       "fuente": "The Guardian - Futbol",
@@ -1603,6 +1563,46 @@
       "categoria": "ecuador",
       "estado": "pendiente",
       "fecha_detectada": "2026-12-25T22:52:34.485143+00:00"
+    },
+    {
+      "titulo_original": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-26T05:50:59.599906+00:00"
+    },
+    {
+      "titulo_original": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-26T05:50:59.599906+00:00"
+    },
+    {
+      "titulo_original": "De Zerbi says Tottenham must spend in January to keep up with competition",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-26T05:50:59.599906+00:00"
+    },
+    {
+      "titulo_original": "Premier League: así se jugará la fecha 17 por el Boxing Day este sábado, 26 de diciembre, con presencia ecuatoriana",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/premier-league-asi-se-jugara-la-fecha-17-por-el-boxing-day-este-sabado-26-de-diciembre-con-presencia-ecuatoriana-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-26T05:50:59.599906+00:00"
+    },
+    {
+      "titulo_original": "El futbolista egipcio Mohamed Salah, en el centro de la polémica por su fotografía navideña",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/mohamed-salah-en-el-centro-de-la-polemica-por-su-fotografia-navidena-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-26T05:50:59.599906+00:00"
     }
   ]
 }
