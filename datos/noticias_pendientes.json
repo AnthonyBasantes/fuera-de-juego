@@ -1,145 +1,9 @@
 {
-  "actualizado": "2026-12-26T21:47:48.309319+00:00",
+  "actualizado": "2026-12-27T05:42:36.773572+00:00",
   "total": 200,
-  "nuevas": 44,
+  "nuevas": 17,
   "descartadas": 6,
   "noticias": [
-    {
-      "titulo_original": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-22T23:04:30.204012+00:00"
-    },
-    {
-      "titulo_original": "Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-22T23:04:30.204012+00:00"
-    },
-    {
-      "titulo_original": "Gustav Isaksen double fires Lazio to Supercoppa glory against Inter",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/22/inter-lazio-supercoppa-italiana-final-gustav-isaksen",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-22T23:04:30.204012+00:00"
-    },
-    {
-      "titulo_original": "What happens to a club’s academy after an unexpected promotion to the Premier League?",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/sport/2026/dec/22/club-academy-unexpected-promotion-premier-league-ipswich-luton",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-22T23:04:30.204012+00:00"
-    },
-    {
-      "titulo_original": "Southampton fined £80,000 over provocative ‘spygate’ celebrations",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/22/southampton-fined-80000-over-provocative-spygate-celebrations-middlesbrough",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-22T23:04:30.204012+00:00"
-    },
-    {
-      "titulo_original": "Liga Pro presentó el calendario de la Liga Ecuabet 2027: estos son los 3 impactos deportivos",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/liga-pro-presento-el-calendario-de-la-liga-ecuabet-2027-estos-son-los-3-impactos-deportivos-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-22T23:04:30.204012+00:00"
-    },
-    {
-      "titulo_original": "Independiente del Valle y PAE impulsan una campaña navideña para promover la adopción de perros",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/independiente-del-valle-y-pae-impulsan-una-campana-navidena-para-promover-la-adopcion-de-perros-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-22T23:04:30.204012+00:00"
-    },
-    {
-      "titulo_original": "Emelec preguntó por Jefferson Intriago, mediocampista de Barcelona SC, pero aún no está cerca de ficharlo",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/emelec-pregunto-por-jefferson-intriago-mediocampista-de-barcelona-sc-pero-aun-no-esta-cerca-de-ficharlo-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-22T23:04:30.204012+00:00"
-    },
-    {
-      "titulo_original": "Franco Posse firmaría como agente libre por tres temporadas con Independiente del Valle",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/franco-posse-firmaria-como-agente-libre-por-tres-temporadas-con-independiente-del-valle-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-22T23:04:30.204012+00:00"
-    },
-    {
-      "titulo_original": "Emelec anuncia fichaje del defensor Jordan Mohor",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/emelec-anuncia-fichaje-del-defensor-jordan-mohor-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-22T23:04:30.204012+00:00"
-    },
-    {
-      "titulo_original": "Willian Pacho estuvo en la Casa de la Selección para observar el partido amistoso de la Tri sub-20",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/willian-pacho-estuvo-en-la-casa-de-la-seleccion-para-observar-el-partido-amistoso-de-la-tri-sub-20-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-22T23:04:30.204012+00:00"
-    },
-    {
-      "titulo_original": "Presidente de la UEFA destaca: “Este año ha demostrado una vez más la fuerza y la unidad del fútbol europeo”",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/presidente-de-la-uefa-destaca-este-ano-ha-demostrado-una-vez-mas-la-fuerza-y-la-unidad-del-futbol-europeo-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-22T23:04:30.204012+00:00"
-    },
-    {
-      "titulo_original": "Enner Valencia ya conoce cuándo jugará con Boca Juniors ante River Plate en la Liga Argentina 2027",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/enner-valencia-ya-conoce-cuando-jugara-con-boca-juniors-ante-river-plate-en-la-liga-argentina-2027-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-22T23:04:30.204012+00:00"
-    },
-    {
-      "titulo_original": "¡Choque de campeones! Independiente del Valle arranca su defensa al título de la Liga Ecuabet ante Atlético FC",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/choque-de-campeones-independiente-del-valle-arranca-su-defensa-al-titulo-de-la-liga-ecuabet-ante-atletico-fc-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-22T23:04:30.204012+00:00"
-    },
-    {
-      "titulo_original": "Este fue el legado que Ricardo Adé construyó en Liga de Quito durante cuatro temporadas como referente de la defensa alba",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/este-fue-el-legado-que-ricardo-ade-construyo-en-liga-de-quito-durante-cuatro-temporadas-como-referente-de-la-defensa-alba-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-22T23:04:30.204012+00:00"
-    },
-    {
-      "titulo_original": "Deyverson se pronuncia tras la salida de Ricardo Adé de Liga de Quito: “Ahora serás valorizado como debe ser un profesional y un ser humano”",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/deyverson-se-pronuncia-tras-la-salida-de-ricardo-ade-de-liga-de-quito-ahora-seras-valorizado-como-debe-ser-un-profesional-y-un-ser-humano-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-22T23:04:30.204012+00:00"
-    },
-    {
-      "titulo_original": "“La presión es una bendición”, dice Tiago Nunes, extécnico de Liga de Quito, en su presentación en Tigres de México",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/la-presion-es-una-bendicion-dice-tiago-nunes-extecnico-de-liga-de-quito-en-su-presentacion-en-tigres-de-mexico-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-22T23:04:30.204012+00:00"
-    },
     {
       "titulo_original": "‘It is a huge honour’: Alexia Putellas tops the Guardian’s 100 best female footballers list for 2026",
       "fuente": "The Guardian - Futbol",
@@ -1603,6 +1467,142 @@
       "categoria": "ecuador",
       "estado": "pendiente",
       "fecha_detectada": "2026-12-26T21:47:48.309319+00:00"
+    },
+    {
+      "titulo_original": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
+    },
+    {
+      "titulo_original": "Contentious Hull equaliser earns draw with Liverpool",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
+    },
+    {
+      "titulo_original": "Hinshelwood stars as Brighton dominate struggling Fulham",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
+    },
+    {
+      "titulo_original": "Gruev howler condemns Leeds to defeat at Villa",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
+    },
+    {
+      "titulo_original": "Early Maddison strike gives Spurs narrow win over Bournemouth",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
+    },
+    {
+      "titulo_original": "Sunderland win at Everton as pressure mounts on Moyes",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
+    },
+    {
+      "titulo_original": "Ipswich end four-match losing streak with goalless draw against Brentford",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
+    },
+    {
+      "titulo_original": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
+    },
+    {
+      "titulo_original": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
+    },
+    {
+      "titulo_original": "Donnarumma needs to be taken out of Man City team - Rooney",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
+    },
+    {
+      "titulo_original": "Is the injury time out law flawed?",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
+    },
+    {
+      "titulo_original": "'You have to think to change something' - Maresca on Donnarumma error",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
+    },
+    {
+      "titulo_original": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
+    },
+    {
+      "titulo_original": "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/26/mikel-arteta-crystal-palace-arsenal-premier-league",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
+    },
+    {
+      "titulo_original": "Miles better? The running data that could help Premier League teams go the distance",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
+    },
+    {
+      "titulo_original": "Premier League: Manchester City derrota de visita al Newcastle",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/premier-league-mancheester-city-derrota-de-visita-al-newcastle-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
+    },
+    {
+      "titulo_original": "¡Aprobado! El Club Sport Emelec se transformará en una sociedad anónima deportiva",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/aprobado-el-club-sport-emelec-se-transformara-en-una-sociedad-anonima-deportiva-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
     }
   ]
 }
