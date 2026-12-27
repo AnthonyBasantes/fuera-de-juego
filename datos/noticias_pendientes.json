@@ -1,201 +1,9 @@
 {
-  "actualizado": "2026-12-27T13:13:44.106366+00:00",
+  "actualizado": "2026-12-27T22:14:45.723554+00:00",
   "total": 200,
-  "nuevas": 6,
-  "descartadas": 10,
+  "nuevas": 24,
+  "descartadas": 13,
   "noticias": [
-    {
-      "titulo_original": "Palmer's mansion burgled as Chelsea played Villa",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-23T13:45:58.541205+00:00"
-    },
-    {
-      "titulo_original": "McInnes 'pretty sure' of Penrice deal & hints at Bouanani talks",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-23T13:45:58.541205+00:00"
-    },
-    {
-      "titulo_original": "Celtic to 'robustly' defend O'Neill over SFA charge",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-23T13:45:58.541205+00:00"
-    },
-    {
-      "titulo_original": "Ex-midfielder Barton in prison for Christmas as bail refused",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/news/articles/cmn88je29wv5o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-23T13:45:58.541205+00:00"
-    },
-    {
-      "titulo_original": "Bolton defender Taylor charged with rape",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/news/articles/cmdxx93wrx37o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-23T13:45:58.541205+00:00"
-    },
-    {
-      "titulo_original": "‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory | Nicky Bandini",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/23/lazio-revival-gennaro-gattuso-supercoppa-italiana-inter",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-23T13:45:58.541205+00:00"
-    },
-    {
-      "titulo_original": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/23/manchester-united-nottingham-forest-game-most-important-of-our-lives-senne-lammens-pochettino",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-23T13:45:58.541205+00:00"
-    },
-    {
-      "titulo_original": "Former Netherlands footballer Quincy Promes jailed for eight years over drug smuggling and stabbing",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/23/former-netherlands-footballer-quincy-promes-jailed-drug-smuggling-stabbing",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-23T13:45:58.541205+00:00"
-    },
-    {
-      "titulo_original": "Maresca has no regrets over Trafford sale despite Donnarumma’s ‘mistakes’",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/23/enzo-maresca-manchester-city-james-trafford-leeds-gianluigi-donnarumma",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-23T13:45:58.541205+00:00"
-    },
-    {
-      "titulo_original": "Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-23T13:45:58.541205+00:00"
-    },
-    {
-      "titulo_original": "After review: a clear and obvious history of football’s first decade with VAR",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/23/after-review-a-clear-and-obvious-history-of-footballs-first-decade-with-var",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-23T13:45:58.541205+00:00"
-    },
-    {
-      "titulo_original": "The 100 best footballers of 2026: put your questions to our football team",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-23T13:45:58.541205+00:00"
-    },
-    {
-      "titulo_original": "The 100 best female footballers 2026: what we learned from the data",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/11/the-100-best-female-footballers-2026-what-we-learned-from-the-data",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-23T13:45:58.541205+00:00"
-    },
-    {
-      "titulo_original": "Merry Christos! Arsenal top of the tree, Manchester United hit bottom | Football Weekly – video",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/video/2026/dec/21/merry-christos-arsenal-top-of-the-tree-manchester-united-hit-bottom-football-weekly-video",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-23T13:45:58.541205+00:00"
-    },
-    {
-      "titulo_original": "¿Tiago Nunes quiere en Tigres a Jesús Prettel, volante de Liga de Quito?",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/tiago-nunes-quiere-en-tigres-a-jesus-prettel-volante-de-liga-de-quito-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-23T13:45:58.541205+00:00"
-    },
-    {
-      "titulo_original": "¿Quién es Martín Varini, el nuevo entrenador de Liga de Quito que dejó el fútbol profesional para estudiar Administración de Empresas?",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/quien-es-martin-varini-el-nuevo-entrenador-de-liga-de-quito-que-dejo-el-futbol-profesional-para-estudiar-administracion-de-empresas-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-23T13:45:58.541205+00:00"
-    },
-    {
-      "titulo_original": "“Una pelota y unos pares de zapatos nunca faltaron”: Andrés Mena, centrocampista de Aucas, recuerda los regalos que recibía en Navidad",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/una-pelota-y-unos-pares-de-zapatos-nunca-faltaron-andres-mena-centrocampista-de-aucas-recuerda-los-regalos-que-recibia-en-navidad-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-23T13:45:58.541205+00:00"
-    },
-    {
-      "titulo_original": "Who is in Ballon d'Or contention at halfway point?",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-23T22:54:49.465742+00:00"
-    },
-    {
-      "titulo_original": "Arsenal must 'minimise risk' to Saka - Arteta",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-23T22:54:49.465742+00:00"
-    },
-    {
-      "titulo_original": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-23T22:54:49.465742+00:00"
-    },
-    {
-      "titulo_original": "West Brom 'great escape' hero Hoult dies aged 54",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-23T22:54:49.465742+00:00"
-    },
-    {
-      "titulo_original": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-23T22:54:49.465742+00:00"
-    },
-    {
-      "titulo_original": "Promes drug smuggling sentence extended",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cj622gp11xqzo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-23T22:54:49.465742+00:00"
-    },
-    {
-      "titulo_original": "Man Utd push for January Nunez deal - Thursday's gossip",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-23T22:54:49.465742+00:00"
-    },
     {
       "titulo_original": "Sunderland's Brobbey suffers 'significant' injury setback",
       "fuente": "BBC Sport - Futbol",
@@ -1603,6 +1411,198 @@
       "categoria": "ecuador",
       "estado": "pendiente",
       "fecha_detectada": "2026-12-27T13:13:44.106366+00:00"
+    },
+    {
+      "titulo_original": "Watch: Match of the Day",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/iplayer/episode/m0035zc4?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
+    },
+    {
+      "titulo_original": "Disasi header earns Palace deserved draw against Arsenal",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
+    },
+    {
+      "titulo_original": "Rashford scores stunner as Man Utd beat Forest",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
+    },
+    {
+      "titulo_original": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
+    },
+    {
+      "titulo_original": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
+    },
+    {
+      "titulo_original": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
+    },
+    {
+      "titulo_original": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
+    },
+    {
+      "titulo_original": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
+    },
+    {
+      "titulo_original": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
+    },
+    {
+      "titulo_original": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
+    },
+    {
+      "titulo_original": "Inter weigh up Donnarumma move  - Monday's gossip",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
+    },
+    {
+      "titulo_original": "Arsenal goal was handball - Frank",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cqkggnrgrx58o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
+    },
+    {
+      "titulo_original": "Arteta unhappy with 'messy' Arsenal performance",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cx4gg49g0edyo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
+    },
+    {
+      "titulo_original": "Pochettino 'so happy' with win over Forest",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
+    },
+    {
+      "titulo_original": "Set up 'not good enough' - Glasner takes blame for Man Utd defeat",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
+    },
+    {
+      "titulo_original": "Disasi rescues point for Crystal Palace against Arsenal after Havertz’s controversial opener",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/27/crystal-palace-arsenal-premier-league-match-report",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
+    },
+    {
+      "titulo_original": "Manchester United off bottom after Tielemans and Rashford floor Nottingham Forest",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league-match-report",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
+    },
+    {
+      "titulo_original": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
+    },
+    {
+      "titulo_original": "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/27/freedom-and-desire-pochettino-instills-new-belief-in-manchester-united-attack",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
+    },
+    {
+      "titulo_original": "‘It is a huge honour’: Alexia Putellas tops the Guardian’s 100 best female footballers list for 2026",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/11/alexia-putellas-top-100-female-footballers-for-2026-interview",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
+    },
+    {
+      "titulo_original": "Barcelona SC oficializa su segunda convocatoria a asamblea de elecciones para el 17 de enero de 2027",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/barcelona-sc-oficializa-su-segunda-convocatoria-a-asamblea-de-elecciones-para-el-17-de-enero-de-2027-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
+    },
+    {
+      "titulo_original": "A Jhonny Quiñónez, volante de Barcelona SC, lo llamaron desde Colombia",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/a-jhonny-quinonez-volante-de-barcelona-sc-lo-llamaron-desde-colombia-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
+    },
+    {
+      "titulo_original": "Manchester United gana de local y sale de la zona de descenso de la Premier League",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/manchester-united-gana-de-local-y-sale-de-la-zona-de-descenso-de-la-premier-league-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
+    },
+    {
+      "titulo_original": "Transformación a sociedad anónima es “la vía correcta” para Emelec, asegura su presidente, José David Jiménez",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/transformacion-a-sociedad-anonima-es-la-via-correcta-para-emelec-asegura-su-presidente-jose-david-jimenez-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
     }
   ]
 }
