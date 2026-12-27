@@ -7,48 +7,6 @@
   },
   "noticias": [
     {
-      "titulo": "‘It is a huge honour’: Alexia Putellas tops the Guardian’s 100 best female footballers list for 2026",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/11/alexia-putellas-top-100-female-footballers-for-2026-interview",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Martín Varini es el nuevo entrenador de Liga de Quito para la temporada 2027",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/martin-varini-es-el-nuevo-entrenador-de-liga-de-quito-para-la-temporada-2027-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Alfredo Arias quiere a Sebastián Rodríguez para Emelec, pero su regreso aún no está definido",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/alfredo-arias-quiere-a-sebastian-rodriguez-para-emelec-pero-su-regreso-aun-no-esta-definido-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "The lost art of nicknames, and why Brazilians are dropping them",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/ck987n03gqyvo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Maresca happy with Donnarumma despite mistakes",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "'What happened to us can happen today' -  Man Utd's relegation warning",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
       "titulo": "Palmer's mansion burgled as Chelsea played Villa",
       "categoria": "mundial",
       "fuente": "BBC Sport - Futbol",
@@ -1404,6 +1362,48 @@
       "categoria": "ecuador",
       "fuente": "El Universo - Ecuador",
       "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/aprobado-el-club-sport-emelec-se-transformara-en-una-sociedad-anonima-deportiva-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Will Rangers motor on after contrasting Boxing Day in title race?",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6700elxl58wo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Five WSL players we should all know about for 2027",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Coventry City v Chelsea: Premier League – live",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "[EN VIVO] Chelsea de Moisés Caicedo visita al Coventry City en el Boxing Day de la Premier League",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/en-vivo-chelsea-de-moises-caicedo-visita-al-coventry-city-en-el-boxing-day-de-la-premier-league-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "“No permitiremos que Emelec vuelva a ser presa fácil de gente que le hizo daño”, apunta José David Jiménez, presidente eléctrico",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/no-permitiremos-que-emelec-vuelva-a-ser-presa-facil-de-gente-que-le-hizo-dano-apunta-jose-david-jimenez-presidente-electrico-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Piero Hincapié y la eliminación de Ecuador en el Mundial 2026: “México fue superior, no me llevo un mal recuerdo”",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/piero-hincapie-y-la-eliminacion-de-ecuador-en-el-mundial-2026-mexico-fue-superior-no-me-llevo-un-mal-recuerdo-nota/",
       "estado": "pendiente"
     }
   ]
