@@ -7,216 +7,6 @@
   },
   "noticias": [
     {
-      "titulo": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/25/dominik-szoboszlai-liverpool-andoni-iraola-position-tactics-midfield",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Barcelona SC necesita superar este sábado el promedio de asistencia de sus últimas cuatro elecciones para elegir a su nueva directiva",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/barcelona-sc-necesita-superar-este-sabado-el-promedio-de-asistencia-de-sus-ultimas-cuatro-elecciones-para-elegir-a-su-nueva-directiva-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Barcelona SC y Emelec definirán su futuro institucional este sábado: ¿qué pasará en las asambleas del Astillero?",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/barcelona-sc-y-emelec-definiran-su-futuro-institucional-este-sabado-que-pasara-en-las-asambleas-del-astillero-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Manchester United are in a tough spot in battle against drop – but history shows it is not over yet",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/25/manchester-united-bottom-at-christmas-relegation-data-statistics",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "The 100 best male footballers in the world 2026",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Entre reuniones familiares y solidaridad: así celebraron la Navidad Moisés Caicedo, Willian Pacho, Piero Hincapié y otros futbolistas ecuatorianos",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/entre-reuniones-familiares-y-solidaridad-asi-celebraron-la-navidad-moises-caicedo-willian-pacho-piero-hincapie-y-otros-futbolistas-ecuatorianos-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "¿Quién es Mauricio Larriera, el entrenador uruguayo que dirigirá a Barcelona SC?",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/mauricio-larriera-nuevo-entrenador-de-barcelona-sc-quien-es-y-que-titulos-gano-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Barcelona SC tiene nuevo DT: Mauricio Larriera asumirá el banquillo amarillo para la temporada 2027",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/mauricio-larriera-es-el-nuevo-director-tecnico-de-barcelona-sc-para-la-temporada-2027-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "La Navidad en que el fútbol detuvo la Primera Guerra Mundial: el partido entre soldados alemanes y británicos en 1914",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/la-navidad-en-que-el-futbol-detuvo-la-primera-guerra-mundial-el-partido-entre-soldados-alemanes-y-britanicos-en-1914-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Willian Pacho y Moisés Caicedo aparecen entre los 100 mejores futbolistas del mundo, según The Guardian",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/willian-pacho-y-moises-caicedo-aparecen-entre-los-100-mejores-futbolistas-del-mundo-segun-the-guardian-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Franco Posse se despide de Macará con fuertes críticas a la dirigencia: “Eligieron recurrir a declaraciones falsas”",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/franco-posse-se-despide-de-macara-con-fuertes-criticas-a-la-dirigencia-eligieron-recurrir-a-declaraciones-falsas-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Gustavo Álvarez, extécnico de Liga de Quito, fue presentado en Independiente de Avellaneda",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/gustavo-alvarez-extecnico-de-liga-de-quito-fue-presentado-en-independiente-de-avellaneda-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Barcelona SC estaría interesado en el defensor argentino Ignacio Galván para 2027",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/barcelona-sc-estaria-interesado-en-el-defensor-argentino-ignacio-galvan-para-2027-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Lionel Messi, Cristiano Ronaldo, Erling Haaland y otras figuras del fútbol mundial: así celebraron la Navidad",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/lionel-messi-cristiano-ronaldo-erling-haaland-y-otras-figuras-del-futbol-mundial-asi-celebraron-la-navidad-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Macará anuncia el regreso de Pablo González para la temporada 2027",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/macara-anuncia-el-regreso-de-pablo-gonzalez-para-la-temporada-2027-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Nuevo director técnico de Barcelona SC será anunciado este viernes, 25 de diciembre, un día antes de la elección presidencial",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/nuevo-director-tecnico-de-barcelona-sc-sera-anunciado-este-sabado-26-de-diciembre-dia-de-la-eleccion-presidencial-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Elecciones en Barcelona SC: transporte, desayuno y sorteo de premios, los incentivos para que socios acudan a votar",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/elecciones-en-barcelona-sc-transporte-desayuno-y-sorteo-de-premios-los-incentivos-para-que-socios-acudan-a-votar-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "De Zerbi says Tottenham must spend in January to keep up with competition",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Premier League: así se jugará la fecha 17 por el Boxing Day este sábado, 26 de diciembre, con presencia ecuatoriana",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/premier-league-asi-se-jugara-la-fecha-17-por-el-boxing-day-este-sabado-26-de-diciembre-con-presencia-ecuatoriana-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "El futbolista egipcio Mohamed Salah, en el centro de la polémica por su fotografía navideña",
-      "categoria": "ecuador",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/mohamed-salah-en-el-centro-de-la-polemica-por-su-fotografia-navidena-nota/",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Why Donnarumma is struggling - and what Man City should do",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "The reasons behind Liverpool's curious running stats",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Alexander-Arnold linked with Bayern move - Saturday's gossip",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmgrrwdljenno?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Unlicensed betting sponsors to be banned from Premier League",
-      "categoria": "polemicas",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "'Now it looks a bit spicy' - Hart on keepers, tears and trophies",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmdx1w7r5p7wo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "How to follow the Premier League on the BBC this weekend",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
       "titulo": "'Resilient' and 'cool' - Emery praises Villa spirit after Chelsea win",
       "categoria": "mundial",
       "fuente": "BBC Sport - Futbol",
@@ -1404,6 +1194,216 @@
       "categoria": "ecuador",
       "fuente": "El Universo - Ecuador",
       "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/el-clasico-del-astillero-entre-emelec-y-barcelona-sc-fue-el-partido-mas-visto-de-la-liga-pro-2026-en-zapping-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "The potential striker signings that could save a club's season",
+      "categoria": "fichajes",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Aluko likely to lead Ipswich in next two games",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Pogba urges legends to stop 'killing' Man Utd in media",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Balogun World Cup ban row backfired on USA - Pochettino",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "The amateur goalkeepers with millions of online fans",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Oxford to appoint Appleton as interim head coach",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/crq55z04pjqyo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Chelsea open to selling Fofana - Wednesday's gossip",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Konate on Liverpool exit and wanting to become best in the world",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "The Welshman trying to improve world's second-worst team",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Celtic not in 'bad shape' for title run-in - Forrest",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cxj00q7r03rlo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Tottenham v Brighton, Hull v Leeds, Championship and more: clockwatch",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Everton v Manchester City: Premier League – live",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/29/wesley-fofana-apologises-to-chelsea-fans-interview",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Premier League news: Pochettino ‘trying to avoid’ the table, Iraola wants better finishing",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "David Squires on … football’s memorable moments and notable people from 2026",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/picture/2026/dec/29/david-squires-on-footballs-memorable-moments-and-notable-people-from-2026",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Moving the Goalposts | Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/29/chukwu-yohannes-best-young-players-2027-womens-world-cup-football",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Donnarumma’s yips leaves reluctant Maresca with no choice but to act | John Brewin",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Emelec anuncia renovación de Mario Valero y Jeampaul Herrera para el 2027",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/emelec-anuncia-renovacion-de-mario-valero-y-jeampaul-herrera-para-el-2027-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Independiente del Valle oficializa a Diego Martínez como su nuevo técnico para 2027",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/independiente-del-valle-oficializa-a-diego-martinez-como-su-nuevo-tecnico-para-2027-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Independiente del Valle se sumó a los bicampeones de Ecuador en 2026: ¿cuándo lo consiguieron por última vez los otros grandes clubes?",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/independiente-del-valle-se-sumo-a-los-bicampeones-de-ecuador-este-2026-cuando-lo-consiguieron-por-ultima-vez-los-otros-grandes-clubes-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Ángel Mena ya se realizó los chequeos médicos para arrancar la pretemporada con Emelec",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/angel-mena-ya-se-realizo-los-chequeos-medicos-para-arrancar-pretemporada-con-emelec-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Gian Franco Allala se va de Liga de Quito, pero deja un picante mensaje: “Es el más grande de Ecuador”",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/gian-franco-allala-se-va-de-liga-de-quito-pero-deja-un-picante-mensaje-es-el-mas-grande-de-ecuador-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "“Se habló sobre poner a los chicos y no se respetó esa parte”, revela Segundo Castillo sobre la salida de Ariel Holan de Barcelona SC",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/se-hablo-sobre-poner-a-los-chicos-y-no-se-respeto-esa-parte-revela-segundo-castillo-sobre-salida-de-ariel-holan-barcelona-sc-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Se cumplen cuatro años del fallecimiento de Pelé: el fútbol mundial rinde homenaje al ‘Rey’",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/se-cumplen-cuatro-anos-del-fallecimiento-de-pele-el-futbol-mundial-rinde-homenaje-al-rey-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Se cumplen seis años de la última estrella de Barcelona SC, conquistada ante Liga de Quito en el Rodrigo Paz Delgado en plena pandemia",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/se-cumplen-seis-anos-de-la-ultima-estrella-de-barcelona-sc-conquistada-ante-liga-de-quito-en-el-rodrigo-paz-delgado-en-plena-pandemia-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Clarence Seedorf: “El silencio ayuda a mantener el sistema”, su reclamo contra el racismo en el fútbol",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/clarence-seedorf-el-silencio-ayuda-a-mantener-el-sistema-su-reclamo-contra-el-racismo-en-el-futbol-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Los partidos de la fecha 18 de la Premier League: Moisés Caicedo, Piero Hincapié y Nilson Angulo tendrán actividad este miércoles 30 de diciembre",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/los-partidos-de-la-fecha-18-de-la-premier-league-moises-caicedo-piero-hincapie-y-nilson-angulo-tendran-actividad-este-miercoles-30-de-diciembre-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Emelec rumbo a convertirse en sociedad anónima deportiva (SAD): este es el capital autorizado para el proceso",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/emelec-rumbo-a-convertirse-en-sociedad-anonima-deportiva-sad-este-es-el-capital-autorizado-para-el-proceso-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "¿Se anunciarán refuerzos en Barcelona SC antes de que termine el 2026?: esto responde Rafael Verduga",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/se-anunciaran-refuerzos-en-barcelona-sc-antes-que-termine-el-2026-esto-responde-rafael-verduga-nota/",
       "estado": "pendiente"
     }
   ]
