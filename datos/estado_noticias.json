@@ -7,62 +7,6 @@
   },
   "noticias": [
     {
-      "titulo": "The Unpromotables: Germany's league champions who can't go up",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmj4jr2vgx0ko?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "How a football team rebuilt after 19 players died in plane crash",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "A secret invite and other 'pinch-me' moments before Leicester woke up",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cy7j72nvzmzo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "From non-league to the World Cup - the Semenyo story",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cp9p9r7gg4eo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "The part-timers who won three Wembley finals in a row",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6y4z21xelk4o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "73 goals from dropping deep - we ask Kane to break down how he did it",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/articles/cx2z7rjn2p2o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "A team that offered hope... then, four months later, Hamas attacked Israel",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cp3rl709p7xo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
-      "categoria": "mundial",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far",
-      "estado": "pendiente"
-    },
-    {
       "titulo": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
       "categoria": "mundial",
       "fuente": "The Guardian - Futbol",
@@ -1404,6 +1348,62 @@
       "categoria": "ecuador",
       "fuente": "El Universo - Ecuador",
       "enlace_fuente": "https://eluniverso.com/deportes/futbol/quiero-ganar-la-copa-sudamericana-el-deseo-de-gustavo-quinteros-extecnico-de-emelec-y-ecuador-en-su-vuelta-a-velez-sarsfield-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
+      "categoria": "fichajes",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Harry Kane and the gamble that paid off to make him the best in the world",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/24/harry-kane-gamble-best-world-bayern-munich-england",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "The 100 best female footballers in the world 2026",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/ng-interactive/2026/dec/08/the-100-best-female-footballers-in-the-world-2026",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/24/alternative-premier-league-awards-2026-statistics",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Brazil dream turns to nightmare for crisis-hit Indian football",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Rafael Verduga confirma que habrá un invitado a la Noche Amarilla 2027 de Barcelona SC",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/rafael-verduga-confirma-que-habra-un-invitado-a-la-noche-amarilla-2027-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "El Clásico del Astillero entre Emelec y Barcelona SC fue el partido más visto de la Liga Pro 2026 en Zapping",
+      "categoria": "ecuador",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/el-clasico-del-astillero-entre-emelec-y-barcelona-sc-fue-el-partido-mas-visto-de-la-liga-pro-2026-en-zapping-nota/",
       "estado": "pendiente"
     }
   ]
