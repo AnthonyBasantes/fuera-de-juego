@@ -1,289 +1,9 @@
 {
-  "actualizado": "2026-12-30T19:29:32.893624+00:00",
+  "actualizado": "2026-12-31T06:17:38.194562+00:00",
   "total": 200,
-  "nuevas": 29,
-  "descartadas": 14,
+  "nuevas": 35,
+  "descartadas": 13,
   "noticias": [
-    {
-      "titulo_original": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
-    },
-    {
-      "titulo_original": "Contentious Hull equaliser earns draw with Liverpool",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
-    },
-    {
-      "titulo_original": "Hinshelwood stars as Brighton dominate struggling Fulham",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
-    },
-    {
-      "titulo_original": "Gruev howler condemns Leeds to defeat at Villa",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
-    },
-    {
-      "titulo_original": "Early Maddison strike gives Spurs narrow win over Bournemouth",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
-    },
-    {
-      "titulo_original": "Sunderland win at Everton as pressure mounts on Moyes",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
-    },
-    {
-      "titulo_original": "Ipswich end four-match losing streak with goalless draw against Brentford",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
-    },
-    {
-      "titulo_original": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
-    },
-    {
-      "titulo_original": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
-    },
-    {
-      "titulo_original": "Donnarumma needs to be taken out of Man City team - Rooney",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
-    },
-    {
-      "titulo_original": "Is the injury time out law flawed?",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
-    },
-    {
-      "titulo_original": "'You have to think to change something' - Maresca on Donnarumma error",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
-    },
-    {
-      "titulo_original": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
-    },
-    {
-      "titulo_original": "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/26/mikel-arteta-crystal-palace-arsenal-premier-league",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
-    },
-    {
-      "titulo_original": "Miles better? The running data that could help Premier League teams go the distance",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
-    },
-    {
-      "titulo_original": "Premier League: Manchester City derrota de visita al Newcastle",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/premier-league-mancheester-city-derrota-de-visita-al-newcastle-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
-    },
-    {
-      "titulo_original": "¡Aprobado! El Club Sport Emelec se transformará en una sociedad anónima deportiva",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/aprobado-el-club-sport-emelec-se-transformara-en-una-sociedad-anonima-deportiva-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T05:42:36.773572+00:00"
-    },
-    {
-      "titulo_original": "Will Rangers motor on after contrasting Boxing Day in title race?",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6700elxl58wo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T13:13:44.106366+00:00"
-    },
-    {
-      "titulo_original": "Five WSL players we should all know about for 2027",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T13:13:44.106366+00:00"
-    },
-    {
-      "titulo_original": "Coventry City v Chelsea: Premier League – live",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T13:13:44.106366+00:00"
-    },
-    {
-      "titulo_original": "[EN VIVO] Chelsea de Moisés Caicedo visita al Coventry City en el Boxing Day de la Premier League",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/en-vivo-chelsea-de-moises-caicedo-visita-al-coventry-city-en-el-boxing-day-de-la-premier-league-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T13:13:44.106366+00:00"
-    },
-    {
-      "titulo_original": "“No permitiremos que Emelec vuelva a ser presa fácil de gente que le hizo daño”, apunta José David Jiménez, presidente eléctrico",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/no-permitiremos-que-emelec-vuelva-a-ser-presa-facil-de-gente-que-le-hizo-dano-apunta-jose-david-jimenez-presidente-electrico-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T13:13:44.106366+00:00"
-    },
-    {
-      "titulo_original": "Piero Hincapié y la eliminación de Ecuador en el Mundial 2026: “México fue superior, no me llevo un mal recuerdo”",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/piero-hincapie-y-la-eliminacion-de-ecuador-en-el-mundial-2026-mexico-fue-superior-no-me-llevo-un-mal-recuerdo-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T13:13:44.106366+00:00"
-    },
-    {
-      "titulo_original": "Watch: Match of the Day",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/iplayer/episode/m0035zc4?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
-    },
-    {
-      "titulo_original": "Disasi header earns Palace deserved draw against Arsenal",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
-    },
-    {
-      "titulo_original": "Rashford scores stunner as Man Utd beat Forest",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
-    },
-    {
-      "titulo_original": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
-    },
-    {
-      "titulo_original": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
-    },
-    {
-      "titulo_original": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
-    },
-    {
-      "titulo_original": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
-    },
-    {
-      "titulo_original": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
-    },
-    {
-      "titulo_original": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
-    },
-    {
-      "titulo_original": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
-    },
-    {
-      "titulo_original": "Inter weigh up Donnarumma move  - Monday's gossip",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
-    },
-    {
-      "titulo_original": "Arsenal goal was handball - Frank",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cqkggnrgrx58o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
-    },
     {
       "titulo_original": "Arteta unhappy with 'messy' Arsenal performance",
       "fuente": "BBC Sport - Futbol",
@@ -1603,6 +1323,286 @@
       "categoria": "ecuador",
       "estado": "pendiente",
       "fecha_detectada": "2026-12-30T19:29:32.893624+00:00"
+    },
+    {
+      "titulo_original": "Liverpool score five as they fight back to beat 10-man Villa",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "Man Utd beat Sunderland to earn consecutive wins",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "Arsenal extend lead at the top after fighting back to beat Fulham",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "Nottingham Forest fight back to snatch draw against Newcastle",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "Rogers scores stunner as Chelsea add to Ipswich's woes",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "Brentford get back to winning ways after beating Coventry",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/ckreg111019po?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "Brooks helps Bournemouth beat Crystal Palace to end winless run",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cq8j4kkkkrpzo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "A sliding doors moment - so will the real Liverpool now stand up?",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "Why Man Utd's January agenda hangs on Rashford's future",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "Who has made Troy's Premier League team of the week?",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmq55wzx0vgyo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre red card",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo?at_medium=RSS&at_campaign=rss",
+      "categoria": "polemicas",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "Man Utd starting to play like a Pochettino team - Hart",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "Man Utd beat Sunderland for back-to-back wins",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sounds/play/p0pwqjvv?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "VAR is being ruined by the 'human' element - Lampard",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/c6rmm2jzv1j1o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "Coventry can't afford defensive errors - Warnock",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cwr7788rl9llo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "Rashford and Fernandes sink Sunderland as Manchester United turn on style",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/30/manchester-united-sunderland-premier-league-match-report",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "Tzolis seals comeback as scattergun Arsenal edge out battling Fulham",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/30/fulham-arsenal-premier-league-match-report",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "Moisés Caicedo double sets Chelsea up for dominant win at leaderless Ipswich",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "Gibbs-White inspires Forest fightback before Burn’s reckless red for Newcastle",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/30/newcastle-united-nottingham-forest-premier-league-match-report",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "Scottish Premiership: Rangers ease to victory after Dundee keeper’s bizarre red card",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/30/scottish-premiership-rangers-dundee-camilo-duran-celtic-aberdeen-motherwell-hibernian-st-mirren",
+      "categoria": "polemicas",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "Bournemouth end winless run to push Crystal Palace deeper into trouble",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/30/crystal-palace-bournemouth-premier-league-match-report",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "Igor Thiago pulls the strings as Brentford punish 10-man Coventry",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/30/coventry-brentford-premier-league-match-report",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "Doblete de Moisés Caicedo en la paliza del Chelsea sobre Ipswich Town en la Premier League",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/doblete-de-moises-caicedo-en-la-paliza-del-chelsea-sobre-ipswich-town-en-la-premier-league-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "“Jugar en Barcelona SC requiere de una buena gestión de las emociones y una mentalidad ganadora”, apunta el DT Mauricio Larriera",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/jugar-en-barcelona-sc-requiere-de-una-buena-gestion-de-las-emociones-y-una-mentalidad-ganadora-apunta-el-dt-mauricio-larriera-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "Moisés Caicedo es el cuarto ecuatoriano en marcar un doblete en la Premier League",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/moises-caicedo-es-el-cuarto-ecuatoriano-en-marcar-un-doblete-en-la-premier-league-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "Piero Hincapié encamina al Arsenal a una remontada contra Fulham que lo deja como líder absoluto de la Premier League",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/piero-hincapie-encamina-al-arsenal-a-una-remontada-contra-fulham-que-lo-deja-como-lider-absoluto-de-la-premier-league-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "Con Nilson Angulo, Sunderland no puede evitar derrota ante Manchester United en la Premier League",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/con-nilson-angulo-sunderland-no-puede-evitar-derrota-ante-manchester-united-en-la-premier-league-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "Luto en el fútbol mundial tras tragedia en Brasil: estos son los tres impactos deportivos del día",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/luto-en-el-futbol-mundial-tras-tragedia-en-brasil-estos-son-los-tres-impactos-deportivos-del-dia-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "Piero Hincapié vuelve a marcar con el Arsenal en la Premier League",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/piero-hincapie-vuelve-a-marcar-con-el-arsenal-en-la-premier-league-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
     }
   ]
 }
