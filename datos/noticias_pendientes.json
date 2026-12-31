@@ -1,257 +1,9 @@
 {
-  "actualizado": "2026-12-31T06:17:38.194562+00:00",
+  "actualizado": "2026-12-31T19:48:57.525555+00:00",
   "total": 200,
-  "nuevas": 35,
-  "descartadas": 13,
+  "nuevas": 31,
+  "descartadas": 21,
   "noticias": [
-    {
-      "titulo_original": "Arteta unhappy with 'messy' Arsenal performance",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cx4gg49g0edyo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
-    },
-    {
-      "titulo_original": "Pochettino 'so happy' with win over Forest",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
-    },
-    {
-      "titulo_original": "Set up 'not good enough' - Glasner takes blame for Man Utd defeat",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
-    },
-    {
-      "titulo_original": "Disasi rescues point for Crystal Palace against Arsenal after Havertz’s controversial opener",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/27/crystal-palace-arsenal-premier-league-match-report",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
-    },
-    {
-      "titulo_original": "Manchester United off bottom after Tielemans and Rashford floor Nottingham Forest",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league-match-report",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
-    },
-    {
-      "titulo_original": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
-    },
-    {
-      "titulo_original": "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/27/freedom-and-desire-pochettino-instills-new-belief-in-manchester-united-attack",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
-    },
-    {
-      "titulo_original": "‘It is a huge honour’: Alexia Putellas tops the Guardian’s 100 best female footballers list for 2026",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/11/alexia-putellas-top-100-female-footballers-for-2026-interview",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
-    },
-    {
-      "titulo_original": "Barcelona SC oficializa su segunda convocatoria a asamblea de elecciones para el 17 de enero de 2027",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/barcelona-sc-oficializa-su-segunda-convocatoria-a-asamblea-de-elecciones-para-el-17-de-enero-de-2027-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
-    },
-    {
-      "titulo_original": "A Jhonny Quiñónez, volante de Barcelona SC, lo llamaron desde Colombia",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/a-jhonny-quinonez-volante-de-barcelona-sc-lo-llamaron-desde-colombia-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
-    },
-    {
-      "titulo_original": "Manchester United gana de local y sale de la zona de descenso de la Premier League",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/manchester-united-gana-de-local-y-sale-de-la-zona-de-descenso-de-la-premier-league-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
-    },
-    {
-      "titulo_original": "Transformación a sociedad anónima es “la vía correcta” para Emelec, asegura su presidente, José David Jiménez",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/transformacion-a-sociedad-anonima-es-la-via-correcta-para-emelec-asegura-su-presidente-jose-david-jimenez-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-27T22:14:45.723554+00:00"
-    },
-    {
-      "titulo_original": "Should Arsenal's goal have been ruled out for handball?",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T06:27:04.021170+00:00"
-    },
-    {
-      "titulo_original": "How Rashford gave Man Utd something different in number nine role",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T06:27:04.021170+00:00"
-    },
-    {
-      "titulo_original": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T06:27:04.021170+00:00"
-    },
-    {
-      "titulo_original": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T06:27:04.021170+00:00"
-    },
-    {
-      "titulo_original": "Who has made Troy's Premier League team of the week?",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T06:27:04.021170+00:00"
-    },
-    {
-      "titulo_original": "Football Daily",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sounds/play/p0pwc3dz?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T06:27:04.021170+00:00"
-    },
-    {
-      "titulo_original": "Duran lashes in 13th goal in 18 games for Celtic",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cjzxx61670dxo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T06:27:04.021170+00:00"
-    },
-    {
-      "titulo_original": "Almada scores delicate chip in River Plate's Champions Trophy win",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cwddd7zqdjl3o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T06:27:04.021170+00:00"
-    },
-    {
-      "titulo_original": "Mikel Arteta says Arsenal ‘need to look in the mirror’ after Crystal Palace draw",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T06:27:04.021170+00:00"
-    },
-    {
-      "titulo_original": "Pochettino wants Rashford to stay at Manchester United amid Bayern interest",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/27/mauricio-pochettino-marcus-rashford-manchester-united-nottingham-forest-premier-league-bayern-munich",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T06:27:04.021170+00:00"
-    },
-    {
-      "titulo_original": "Tony Popovic steps down to leave FA scrambling to find new Socceroos coach",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/28/tony-popovic-socceroos-coach-successor-search-begins-football",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T06:27:04.021170+00:00"
-    },
-    {
-      "titulo_original": "Dowman may prove answer to Arteta’s problems but Carragher’s canteen warning rings true | Ed Aarons",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/27/max-dowman-arsenal-crystal-palace-premier-league",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T06:27:04.021170+00:00"
-    },
-    {
-      "titulo_original": "Arsenal, de Piero Hincapié, iguala en visita al Crystal Palace en la Premier League",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/arsenal-de-piero-hincapie-iguala-en-visita-al-crystal-palace-en-premier-league-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T06:27:04.021170+00:00"
-    },
-    {
-      "titulo_original": "Everton owners at heart of crisis - but Moyes must also take blame",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "McNulty's Premier League half-term report: How have teams fared so far?",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "Sunderland great Kerr dies aged 79",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c3j448758708o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "Sutton's predictions v superstar DJ Paul Oakenfold",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "Man Utd transfer stance could open door to Amad exit",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
-      "categoria": "fichajes",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
     {
       "titulo_original": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
       "fuente": "BBC Sport - Futbol",
@@ -1603,6 +1355,254 @@
       "categoria": "ecuador",
       "estado": "pendiente",
       "fecha_detectada": "2026-12-31T06:17:38.194562+00:00"
+    },
+    {
+      "titulo_original": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T19:48:57.525555+00:00"
+    },
+    {
+      "titulo_original": "Everton aiming to have new owners by summer 2027",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T19:48:57.525555+00:00"
+    },
+    {
+      "titulo_original": "The men's footballers who could be on the move in January",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T19:48:57.525555+00:00"
+    },
+    {
+      "titulo_original": "Farke signs new Leeds deal until 2029",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T19:48:57.525555+00:00"
+    },
+    {
+      "titulo_original": "Arsenal's Dowman signs first professional contract",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T19:48:57.525555+00:00"
+    },
+    {
+      "titulo_original": "Maguire penalty award at Arsenal was incorrect - panel",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T19:48:57.525555+00:00"
+    },
+    {
+      "titulo_original": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T19:48:57.525555+00:00"
+    },
+    {
+      "titulo_original": "Transfer sagas and wonder kids - young players to watch in 2027",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo?at_medium=RSS&at_campaign=rss",
+      "categoria": "fichajes",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T19:48:57.525555+00:00"
+    },
+    {
+      "titulo_original": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T19:48:57.525555+00:00"
+    },
+    {
+      "titulo_original": "Man Utd have clicked under Pochettino - Mainoo",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T19:48:57.525555+00:00"
+    },
+    {
+      "titulo_original": "Mackay brought belief back to Blackburn",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6gmm84yxd83o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T19:48:57.525555+00:00"
+    },
+    {
+      "titulo_original": "EFL preview: New year, new beginnings?",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cjn55xl17nl4o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T19:48:57.525555+00:00"
+    },
+    {
+      "titulo_original": "'Make or break' - Championship transfer window preview",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o?at_medium=RSS&at_campaign=rss",
+      "categoria": "fichajes",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T19:48:57.525555+00:00"
+    },
+    {
+      "titulo_original": "Jersey sign homegrown ex-Bournemouth striker Pitman",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cm4gg2qyxv12o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T19:48:57.525555+00:00"
+    },
+    {
+      "titulo_original": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T19:48:57.525555+00:00"
+    },
+    {
+      "titulo_original": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
+      "categoria": "polemicas",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T19:48:57.525555+00:00"
+    },
+    {
+      "titulo_original": "Dominic Calvert-Lewin finds his ‘flow state’ to continue Leeds renaissance",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/31/dominic-calvert-lewin-id-like-everyone-on-the-planet-to-feel-the-way-im-feeling-now",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T19:48:57.525555+00:00"
+    },
+    {
+      "titulo_original": "January transfer window 2027: what every Premier League club wants",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants",
+      "categoria": "fichajes",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T19:48:57.525555+00:00"
+    },
+    {
+      "titulo_original": "Max Dowman signs Arsenal contract to 2029 and aims to build on ‘crazy’ start",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T19:48:57.525555+00:00"
+    },
+    {
+      "titulo_original": "January transfer window 2027: what every Women’s Super League club wants",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/31/womens-super-league-january-transfer-window-chelsea-manchester-city-arsenal",
+      "categoria": "fichajes",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T19:48:57.525555+00:00"
+    },
+    {
+      "titulo_original": "From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/31/football-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T19:48:57.525555+00:00"
+    },
+    {
+      "titulo_original": "Retention and rotation the challenges for Marco Rose as Bournemouth end year on a high",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/31/marco-rose-bournemouth-premier-league-tactics",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T19:48:57.525555+00:00"
+    },
+    {
+      "titulo_original": "Title-chasing Stoke City rule out promotion to WSL2 under billionaire owner",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/31/stoke-rule-out-promotion-womens-team-wsl2-billionaire-owner",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T19:48:57.525555+00:00"
+    },
+    {
+      "titulo_original": "De Zerbi says Tottenham must spend in January to keep up with competition",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T19:48:57.525555+00:00"
+    },
+    {
+      "titulo_original": "Five great Premier League free transfers, from Gullit to Okocha",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings",
+      "categoria": "fichajes",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T19:48:57.525555+00:00"
+    },
+    {
+      "titulo_original": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T19:48:57.525555+00:00"
+    },
+    {
+      "titulo_original": "Michael Carcelén y Mateo Burdisso destacan entre las renovaciones anunciadas por Aucas para el 2027",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/michael-carcelen-y-mateo-burdisso-destacan-entre-las-renovaciones-anunciadas-por-aucas-para-el-2027-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T19:48:57.525555+00:00"
+    },
+    {
+      "titulo_original": "Agustín Campana, cerca de convertirse como nuevo jugador de Liga de Quito",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/agustin-campana-cerca-de-ser-anunciado-como-nuevo-jugador-de-liga-de-quito-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T19:48:57.525555+00:00"
+    },
+    {
+      "titulo_original": "Atajadas y goles alimentan grandes sueños en el fútbol formativo",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/atajadas-y-goles-alimentan-grandes-suenos-en-el-futbol-formativo-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T19:48:57.525555+00:00"
+    },
+    {
+      "titulo_original": "Así fue el 2026 de los futbolistas ecuatorianos en el exterior: el rendimiento de Willian Pacho, Piero Hincapié, Moisés Caicedo y más",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/asi-fue-el-2026-de-los-futbolistas-ecuatorianos-en-el-exterior-el-rendimiento-de-willian-pacho-piero-hincapie-moises-caicedo-y-mas-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T19:48:57.525555+00:00"
+    },
+    {
+      "titulo_original": "Los récords que dejó la Liga Ecuabet 2026: Independiente del Valle, Elvis Patta, Marcos López y Damián Díaz, entre los protagonistas",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/los-records-que-dejo-la-liga-ecuabet-2026-independiente-del-valle-elvis-patta-marcos-lopez-y-damian-diaz-entre-los-protagonistas-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2026-12-31T19:48:57.525555+00:00"
     }
   ]
 }
