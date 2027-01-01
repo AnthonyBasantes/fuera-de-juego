@@ -1,89 +1,9 @@
 {
-  "actualizado": "2026-12-31T19:48:57.525555+00:00",
+  "actualizado": "2027-01-01T06:51:12.706113+00:00",
   "total": 200,
-  "nuevas": 31,
-  "descartadas": 21,
+  "nuevas": 10,
+  "descartadas": 20,
   "noticias": [
-    {
-      "titulo_original": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "'Player farming' and loyalty bonuses - inside football's loan market",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "Bristol City given permission to hold talks with Ramsey",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "Hibs hit with double stand closure over pyrotechnics displays",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "EFL preview: Goodbye or good riddance to 2026?",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cq3dd579rz92o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "Tomasson will not 'throw away' Clement's Norwich work",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmrllky4k6k2o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "Football Daily",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sounds/play/p0pwgdry?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "'Totally obsessed' Fabregas tipped for top as coach",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmrrr0zeq18eo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "Former Portadown player Ferris dies aged 25",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cm5yyez7eq1qo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
     {
       "titulo_original": "Spain’s Luis de la Fuente: ‘I don’t believe in luck – that’s a word the mediocre use’ | Sid Lowe",
       "fuente": "The Guardian - Futbol",
@@ -1603,6 +1523,86 @@
       "categoria": "ecuador",
       "estado": "pendiente",
       "fecha_detectada": "2026-12-31T19:48:57.525555+00:00"
+    },
+    {
+      "titulo_original": "Everton to open talks with Espanyol striker Fernandez",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T06:51:12.706113+00:00"
+    },
+    {
+      "titulo_original": "Black football pioneer Stacey dies aged 82",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T06:51:12.706113+00:00"
+    },
+    {
+      "titulo_original": "Arsenal to rival Chelsea for Scott - Friday's gossip",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T06:51:12.706113+00:00"
+    },
+    {
+      "titulo_original": "Football Daily",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sounds/play/m0035ynj?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T06:51:12.706113+00:00"
+    },
+    {
+      "titulo_original": "Premier League: 10 things to look out for this weekend",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2027/jan/01/premier-league-10-things-to-look-out-for-this-weekend",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T06:51:12.706113+00:00"
+    },
+    {
+      "titulo_original": "Football transfer rumours: Manchester United to move for Quansah or Stones?",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2027/jan/01/football-transfer-rumours-manchester-united-jarrell-quansah-john-stones",
+      "categoria": "fichajes",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T06:51:12.706113+00:00"
+    },
+    {
+      "titulo_original": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/31/fleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T06:51:12.706113+00:00"
+    },
+    {
+      "titulo_original": "Everton bid £29m to trigger Roberto Fernández’s buyout clause at Espanyol",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T06:51:12.706113+00:00"
+    },
+    {
+      "titulo_original": "‘It is a huge honour’: Alexia Putellas tops the Guardian’s 100 best female footballers list for 2026",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/11/alexia-putellas-top-100-female-footballers-for-2026-interview",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T06:51:12.706113+00:00"
+    },
+    {
+      "titulo_original": "Tony Popovic named head coach of South Korean club after Socceroos exit",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2027/jan/01/tony-popovic-named-head-coach-of-south-korean-club-after-socceroos-exit",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T06:51:12.706113+00:00"
     }
   ]
 }
