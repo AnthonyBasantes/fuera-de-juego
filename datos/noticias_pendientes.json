@@ -1,225 +1,9 @@
 {
-  "actualizado": "2027-01-01T06:51:12.706113+00:00",
+  "actualizado": "2027-01-01T19:50:49.762861+00:00",
   "total": 200,
-  "nuevas": 10,
-  "descartadas": 20,
+  "nuevas": 27,
+  "descartadas": 19,
   "noticias": [
-    {
-      "titulo_original": "Spain’s Luis de la Fuente: ‘I don’t believe in luck – that’s a word the mediocre use’ | Sid Lowe",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/28/spain-head-coach-luis-de-la-fuente-football-interview",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "Why does the Premier League season so far feel like a mess? | Jonathan Wilson",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/28/why-does-the-premier-league-season-feel-like-a-mess",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "Gianni Infantino pledges to detail costs of scrapped Fifa Forward Enterprise plans",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/28/gianni-infantino-pledges-detail-costs-scrapped-fifa-forward-enterprise-plans",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "In the US, the 2026 World Cup already feels like little more than a moment in time | Alexander Abnos",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "Men’s transfer window January 2027: all deals from Europe’s top five leagues",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-transfer-window-january-2027-all-deals-from-europes-top-five-leagues",
-      "categoria": "fichajes",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "Women’s transfer window January 2027: all deals from world’s top six leagues",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/womens-transfer-window-january-2027-all-deals-from-worlds-top-six-leagues",
-      "categoria": "fichajes",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "Rashford raising United from the depths would be a fine redemption arc",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/28/marcus-rashford-manchester-united-redemption-arc",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "The 13 rules of being a good football captain: stay calm, keep learning and never skip karaoke",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/sport/2026/dec/28/13-rules-of-being-good-captain-barry-smith-dundee",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "Goals of the year 2026: mazy dribbles, World Cup wonders and a 75-yard golazo",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/28/goals-of-the-year-2026-mazy-dribbles-world-cup-wonders-and-a-75-yard-golazo",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "Socceroos lose their man as timing of Tony Popovic’s exit heralds uncertain times for FA | Joey Lynch",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/blog/2026/dec/29/socceroos-tony-popovic-exit-football-australia-uncertainty",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "Javier Báez fue el jugador con más minutos en Barcelona SC durante el 2026: estos fueron sus números",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/javier-baez-fue-el-jugador-con-mas-minutos-en-barcelona-sc-durante-el-2026-estos-fueron-sus-numeros-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "Cristiano Ronaldo pide a los líderes mundiales que detengan las guerras: “El mundo necesita paz”",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/cristiano-ronaldo-pide-a-los-lideres-mundiales-que-detengan-las-guerras-el-mundo-necesita-paz-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "Barcelona SC realizará parte de su pretemporada en Perú: estos son los 3 impactos deportivos",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/barcelona-sc-realizara-parte-de-su-pretemporada-en-peru-estos-son-los-3-impactos-deportivos-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "“Quiero salir campeón con Emelec”, asegura Teodoro Arce sobre sus objetivos para 2027",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/quiero-salir-campeon-con-emelec-asegura-teodoro-arce-sobre-sus-objetivos-para-2027-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "Barcelona SC renueva a Javier Báez por una temporada más",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/barcelona-sc-renueva-a-javier-baez-por-una-temporada-mas-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "¿Quién es Joan Alcaraz, el nuevo director deportivo de Barcelona SC?",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/quien-es-joan-alcaraz-el-nuevo-director-deportivo-de-barcelona-sc-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "Barcelona SC anuncia a Joan Alcaraz como nuevo director deportivo para 2027",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/barcelona-sc-anuncia-a-joan-alcaraz-como-nuevo-director-deportivo-para-2027-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "El delantero uruguayo Juan Ignacio Ramírez estaría en la mira de Barcelona SC",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/el-delantero-uruguayo-juan-ignacio-ramirez-estaria-en-la-mira-de-barcelona-sc-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "PSG de Willian Pacho es elegido el mejor club masculino de 2026 en los Globe Soccer Awards",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/psg-de-willian-pacho-es-elegido-mejor-club-masculino-de-2026-en-los-globe-soccer-awards-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "Lucas Mancinelli tiene todo acordado para renovar por una temporada más con Deportivo Cuenca",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/lucas-mancinelli-tiene-todo-acordado-para-renovar-por-una-temporada-mas-con-deportivo-cuenca-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "¿A qué hora será la final de la Champions League 2027 en Ecuador?",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/champions-league-2027-a-que-hora-sera-la-final-en-ecuador-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "Josué Caicedo, futbolista de Liga de Quito cedido al Barça Atlètic, revela su deseo para el 2027: “Sueño con quedarme en el Barcelona y sé que lo conseguiré”",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/josue-caicedo-futbolista-de-liga-de-quito-cedido-al-barca-atletic-revela-su-deseo-para-el-2027-sueno-con-quedarme-en-el-barcelona-y-se-que-lo-conseguire-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "Barcelona SC anuncia planificación de pretemporada 2027 y viajará a Perú",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/barcelona-sc-anuncia-planificacion-de-pretemporada-2027-donde-viajara-a-peru-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "Emelec y el camino que le queda por recorrer rumbo a la transformación en sociedad anónima deportiva (SAD)",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/emelec-y-el-camino-que-le-queda-por-recorrer-rumbo-a-la-transformacion-en-sociedad-anonima-deportiva-sad-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "Pool Gavilánez ironiza ante presunto interés de Macará en Edinson Mero: “Yo también quiero a Erling Haaland”",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/pool-gavilanez-ironiza-ante-presunto-interes-de-macara-en-edison-mero-yo-tambien-quiero-a-erling-haaland-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
     {
       "titulo_original": "Gian Franco Allala rescindiría contrato con Liga de Quito y Nacional de Uruguay sería su destino",
       "fuente": "El Universo - Ecuador",
@@ -1603,6 +1387,222 @@
       "categoria": "mundial",
       "estado": "pendiente",
       "fecha_detectada": "2027-01-01T06:51:12.706113+00:00"
+    },
+    {
+      "titulo_original": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T19:50:49.762861+00:00"
+    },
+    {
+      "titulo_original": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T19:50:49.762861+00:00"
+    },
+    {
+      "titulo_original": "Eyeing top six & facing relegation at same time - the Premiership paradox",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T19:50:49.762861+00:00"
+    },
+    {
+      "titulo_original": "We discussed following legends - Maresca on Moyes chat",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T19:50:49.762861+00:00"
+    },
+    {
+      "titulo_original": "The surprise contenders in Europe's top leagues",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T19:50:49.762861+00:00"
+    },
+    {
+      "titulo_original": "Which striker is top priority? FPL gameweek 19 dilemmas",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cknvv58z779mo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T19:50:49.762861+00:00"
+    },
+    {
+      "titulo_original": "Charlton sign former Brighton winger March",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cxp88d34lpgqo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T19:50:49.762861+00:00"
+    },
+    {
+      "titulo_original": "How Arsenal keep finding different ways to win",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cjdxxnq7k22qo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T19:50:49.762861+00:00"
+    },
+    {
+      "titulo_original": "'I was furious' - Jaissle criticises fourth official over throw-in decision",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/ck244317813zo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T19:50:49.762861+00:00"
+    },
+    {
+      "titulo_original": "'I don't agree' - VAR frustrates Emery after Mings red card",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/c3x225gggg2ro?at_medium=RSS&at_campaign=rss",
+      "categoria": "polemicas",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T19:50:49.762861+00:00"
+    },
+    {
+      "titulo_original": "Arsenal goal was handball - Frank",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cqkggnrgrx58o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T19:50:49.762861+00:00"
+    },
+    {
+      "titulo_original": "Arteta unhappy with 'messy' Arsenal performance",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cx4gg49g0edyo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T19:50:49.762861+00:00"
+    },
+    {
+      "titulo_original": "Leeds United v Everton: Premier League – live",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/live/2027/jan/01/leeds-united-v-everton-premier-league-live-score-updates",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T19:50:49.762861+00:00"
+    },
+    {
+      "titulo_original": "Guardian Footballer of the Year Vozinha: ‘I always felt I would make it one day’",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2027/jan/01/guardian-footballer-of-the-year-vozinha-cape-verde-colo-colo-interview",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T19:50:49.762861+00:00"
+    },
+    {
+      "titulo_original": "Arthur Sales, Mamelodi Sundowns’ Brazilian forward, dies aged 24 after training collision",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2027/jan/01/arthur-sales-mamelodi-sundowns-dies-aged-24-training-collision-head-injury-brazilian-forward",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T19:50:49.762861+00:00"
+    },
+    {
+      "titulo_original": "Premier League news: Maresca to make late keeper call, Alonso on fantasy football ban",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2027/jan/01/premier-league-news-enzo-maresca-goalkeeper-manchester-city-xabi-alonso-fantasy-football-ban-chelsea",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T19:50:49.762861+00:00"
+    },
+    {
+      "titulo_original": "Pochettino thanks Pogba for defence of Manchester United squad from pundit barbs",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2027/jan/01/pochettino-thanks-pogba-for-defence-of-manchester-united-squad-from-pundit-barbs",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T19:50:49.762861+00:00"
+    },
+    {
+      "titulo_original": "Aaron Ramsey’s Bristol City reign starts with painful late defeat to West Ham",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2027/jan/01/bristol-city-west-ham-championship-match-report",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T19:50:49.762861+00:00"
+    },
+    {
+      "titulo_original": "Championship roundup: Middlesbrough tighten grip at top with 7-1 mauling of Preston",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2027/jan/01/championship-roundup-millwall-wolves-middlesbrough-southampton-west-ham",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T19:50:49.762861+00:00"
+    },
+    {
+      "titulo_original": "Premier League team news: predicted lineups for the weekend action",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2027/jan/01/premier-league-team-news-predicted-lineups-for-the-weekend-action",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T19:50:49.762861+00:00"
+    },
+    {
+      "titulo_original": "Steve Stacey, first footballer of African-American heritage to play in the UK, dies aged 82",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2027/jan/01/steve-stacey-first-african-american-heritage-footballer-to-play-in-england-dies",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T19:50:49.762861+00:00"
+    },
+    {
+      "titulo_original": "Bryan Carabalí no es más jugador de Barcelona SC",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/bryan-carabali-no-es-mas-jugador-de-barcelona-sc-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T19:50:49.762861+00:00"
+    },
+    {
+      "titulo_original": "¡Luto en el fútbol! Mamelodi Sundowns confirma fallecimiento de Arthur Sales",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/luto-en-el-futbol-mamelodi-sundowns-confirma-fallecimiento-de-arthur-sales-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T19:50:49.762861+00:00"
+    },
+    {
+      "titulo_original": "Kimi Antonelli, campeón de Fórmula 1, y la futbolista Alexia Putellas, elegidos  mejores deportistas por la Asociación Internacional de Periodistas Deportivos (AIPS)",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/otros-deportes/kimi-antonelli-campeon-de-formula-1-y-la-futbolista-alexia-putellas-electos-como-mejores-deportistas-por-la-asociacion-internacional-de-periodistas-deportivos-aips-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T19:50:49.762861+00:00"
+    },
+    {
+      "titulo_original": "Real Madrid ficha a JJ Gabriel, futura joya del fútbol mundial",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/real-madrid-ficha-a-jj-gabriel-futura-joya-del-futbol-mundial-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T19:50:49.762861+00:00"
+    },
+    {
+      "titulo_original": "Agenda deportiva de 2027: del Mundial femenino a los Juegos Panamericanos, entre los grandes eventos que marcarán el año",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/agenda-deportiva-de-2027-del-mundial-femenino-a-los-juegos-panamericanos-entre-los-grandes-eventos-que-marcaran-el-ano-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T19:50:49.762861+00:00"
+    },
+    {
+      "titulo_original": "Desde la estabilidad financiera hasta volver a ser campeón: las expectativas de los hinchas de Barcelona SC y Emelec para 2027",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/desde-la-estabilidad-financiera-hasta-volver-a-ser-campeon-las-expectativas-de-los-hinchas-de-barcelona-sc-y-emelec-para-2027-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-01T19:50:49.762861+00:00"
     }
   ]
 }
