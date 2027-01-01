@@ -7,76 +7,6 @@
   },
   "noticias": [
     {
-      "titulo": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "'Player farming' and loyalty bonuses - inside football's loan market",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Bristol City given permission to hold talks with Ramsey",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Hibs hit with double stand closure over pyrotechnics displays",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "EFL preview: Goodbye or good riddance to 2026?",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cq3dd579rz92o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Tomasson will not 'throw away' Clement's Norwich work",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmrllky4k6k2o?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Football Daily",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sounds/play/p0pwgdry?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "'Totally obsessed' Fabregas tipped for top as coach",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmrrr0zeq18eo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
-      "titulo": "Former Portadown player Ferris dies aged 25",
-      "categoria": "mundial",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cm5yyez7eq1qo?at_medium=RSS&at_campaign=rss",
-      "estado": "pendiente"
-    },
-    {
       "titulo": "Spain’s Luis de la Fuente: ‘I don’t believe in luck – that’s a word the mediocre use’ | Sid Lowe",
       "categoria": "mundial",
       "fuente": "The Guardian - Futbol",
@@ -1404,6 +1334,76 @@
       "categoria": "ecuador",
       "fuente": "El Universo - Ecuador",
       "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/los-records-que-dejo-la-liga-ecuabet-2026-independiente-del-valle-elvis-patta-marcos-lopez-y-damian-diaz-entre-los-protagonistas-nota/",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Everton to open talks with Espanyol striker Fernandez",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Black football pioneer Stacey dies aged 82",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Arsenal to rival Chelsea for Scott - Friday's gossip",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Football Daily",
+      "categoria": "mundial",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sounds/play/m0035ynj?at_medium=RSS&at_campaign=rss",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Premier League: 10 things to look out for this weekend",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2027/jan/01/premier-league-10-things-to-look-out-for-this-weekend",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Football transfer rumours: Manchester United to move for Quansah or Stones?",
+      "categoria": "fichajes",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2027/jan/01/football-transfer-rumours-manchester-united-jarrell-quansah-john-stones",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/31/fleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Everton bid £29m to trigger Roberto Fernández’s buyout clause at Espanyol",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "‘It is a huge honour’: Alexia Putellas tops the Guardian’s 100 best female footballers list for 2026",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/11/alexia-putellas-top-100-female-footballers-for-2026-interview",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Tony Popovic named head coach of South Korean club after Socceroos exit",
+      "categoria": "mundial",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2027/jan/01/tony-popovic-named-head-coach-of-south-korean-club-after-socceroos-exit",
       "estado": "pendiente"
     }
   ]
