@@ -1,97 +1,9 @@
 {
-  "actualizado": "2027-01-01T19:50:49.762861+00:00",
+  "actualizado": "2027-01-02T06:08:02.927859+00:00",
   "total": 200,
-  "nuevas": 27,
+  "nuevas": 11,
   "descartadas": 19,
   "noticias": [
-    {
-      "titulo_original": "Gian Franco Allala rescindiría contrato con Liga de Quito y Nacional de Uruguay sería su destino",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/gian-franco-allala-rescindiria-contrato-con-liga-de-quito-y-nacional-de-uruguay-seria-su-destino-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "“Voy a asumir uno de los desafíos más importantes de mi carrera”, dice Diego Martínez sobre su llegada como DT de Independiente del Valle",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/voy-a-asumir-uno-de-los-desafios-mas-importantes-de-mi-carrera-dice-diego-martinez-sobre-su-llegada-como-dt-de-independiente-del-valle-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "Liga de Quito estaría cerca de fichar a Luca Sosa, exdefensor de Barcelona SC, para la temporada 2027",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/liga-de-quito-estaria-cerca-de-fichar-a-luca-sosa-exdefensor-de-barcelona-sc-para-la-temporada-2027-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "Eduardo Coudet dirige primera práctica del Elche, club que dirigió Martín Anselmi, extécnico de Independiente del Valle",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/eduardo-coudet-dirige-primera-practica-del-elche-club-que-dirigio-martin-anselmi-extecnico-de-independiente-del-valle-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "“Quiero ganar la Copa Sudamericana”, el deseo de Gustavo Quinteros, extécnico de Emelec y Ecuador, en su vuelta a Vélez Sarsfield",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/futbol/quiero-ganar-la-copa-sudamericana-el-deseo-de-gustavo-quinteros-extecnico-de-emelec-y-ecuador-en-su-vuelta-a-velez-sarsfield-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-28T22:25:46.431318+00:00"
-    },
-    {
-      "titulo_original": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss",
-      "categoria": "fichajes",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-29T07:03:16.474260+00:00"
-    },
-    {
-      "titulo_original": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-29T07:03:16.474260+00:00"
-    },
-    {
-      "titulo_original": "Harry Kane and the gamble that paid off to make him the best in the world",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/24/harry-kane-gamble-best-world-bayern-munich-england",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-29T07:03:16.474260+00:00"
-    },
-    {
-      "titulo_original": "The 100 best female footballers in the world 2026",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/ng-interactive/2026/dec/08/the-100-best-female-footballers-in-the-world-2026",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-29T07:03:16.474260+00:00"
-    },
-    {
-      "titulo_original": "Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/24/alternative-premier-league-awards-2026-statistics",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-29T07:03:16.474260+00:00"
-    },
-    {
-      "titulo_original": "Brazil dream turns to nightmare for crisis-hit Indian football",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-29T07:03:16.474260+00:00"
-    },
     {
       "titulo_original": "Rafael Verduga confirma que habrá un invitado a la Noche Amarilla 2027 de Barcelona SC",
       "fuente": "El Universo - Ecuador",
@@ -1603,6 +1515,94 @@
       "categoria": "ecuador",
       "estado": "pendiente",
       "fecha_detectada": "2027-01-01T19:50:49.762861+00:00"
+    },
+    {
+      "titulo_original": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-02T06:08:02.927859+00:00"
+    },
+    {
+      "titulo_original": "My family received death threats - Calvert-Lewin",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-02T06:08:02.927859+00:00"
+    },
+    {
+      "titulo_original": "Leeds beat struggling Everton to jump into top four",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-02T06:08:02.927859+00:00"
+    },
+    {
+      "titulo_original": "Key man Rice is Arsenal's 'thermostat', says Arteta",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-02T06:08:02.927859+00:00"
+    },
+    {
+      "titulo_original": "Man Utd's Quansah interest dismissed - Saturday's gossip",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-02T06:08:02.927859+00:00"
+    },
+    {
+      "titulo_original": "Everton have been in more difficult positions before - Moyes",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-02T06:08:02.927859+00:00"
+    },
+    {
+      "titulo_original": "I'm happy to have Calvert-Lewin - Farke",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-02T06:08:02.927859+00:00"
+    },
+    {
+      "titulo_original": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-02T06:08:02.927859+00:00"
+    },
+    {
+      "titulo_original": "Men’s transfer window January 2027: all deals from Europe’s top five leagues",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-transfer-window-january-2027-all-deals-from-europes-top-five-leagues",
+      "categoria": "fichajes",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-02T06:08:02.927859+00:00"
+    },
+    {
+      "titulo_original": "Women’s transfer window January 2027: all deals from world’s top six leagues",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/womens-transfer-window-january-2027-all-deals-from-worlds-top-six-leagues",
+      "categoria": "fichajes",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-02T06:08:02.927859+00:00"
+    },
+    {
+      "titulo_original": "Este es el cuerpo técnico que acompañará a Mauricio Larriera en Barcelona SC",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/este-es-el-cuerpo-tecnico-que-acompanara-a-mauricio-larriera-en-barcelona-sc-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-02T06:08:02.927859+00:00"
     }
   ]
 }
