@@ -1,129 +1,9 @@
 {
-  "actualizado": "2027-01-02T06:08:02.927859+00:00",
+  "actualizado": "2027-01-02T13:40:38.791482+00:00",
   "total": 200,
-  "nuevas": 11,
-  "descartadas": 19,
+  "nuevas": 15,
+  "descartadas": 16,
   "noticias": [
-    {
-      "titulo_original": "Rafael Verduga confirma que habrá un invitado a la Noche Amarilla 2027 de Barcelona SC",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/rafael-verduga-confirma-que-habra-un-invitado-a-la-noche-amarilla-2027-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-29T07:03:16.474260+00:00"
-    },
-    {
-      "titulo_original": "El Clásico del Astillero entre Emelec y Barcelona SC fue el partido más visto de la Liga Pro 2026 en Zapping",
-      "fuente": "El Universo - Ecuador",
-      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/el-clasico-del-astillero-entre-emelec-y-barcelona-sc-fue-el-partido-mas-visto-de-la-liga-pro-2026-en-zapping-nota/",
-      "categoria": "ecuador",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-29T07:03:16.474260+00:00"
-    },
-    {
-      "titulo_original": "The potential striker signings that could save a club's season",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
-      "categoria": "fichajes",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-29T19:56:12.775751+00:00"
-    },
-    {
-      "titulo_original": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-29T19:56:12.775751+00:00"
-    },
-    {
-      "titulo_original": "Aluko likely to lead Ipswich in next two games",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-29T19:56:12.775751+00:00"
-    },
-    {
-      "titulo_original": "Pogba urges legends to stop 'killing' Man Utd in media",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-29T19:56:12.775751+00:00"
-    },
-    {
-      "titulo_original": "Balogun World Cup ban row backfired on USA - Pochettino",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-29T19:56:12.775751+00:00"
-    },
-    {
-      "titulo_original": "The amateur goalkeepers with millions of online fans",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-29T19:56:12.775751+00:00"
-    },
-    {
-      "titulo_original": "Oxford to appoint Appleton as interim head coach",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/crq55z04pjqyo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-29T19:56:12.775751+00:00"
-    },
-    {
-      "titulo_original": "Chelsea open to selling Fofana - Wednesday's gossip",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-29T19:56:12.775751+00:00"
-    },
-    {
-      "titulo_original": "Konate on Liverpool exit and wanting to become best in the world",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-29T19:56:12.775751+00:00"
-    },
-    {
-      "titulo_original": "The Welshman trying to improve world's second-worst team",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-29T19:56:12.775751+00:00"
-    },
-    {
-      "titulo_original": "Celtic not in 'bad shape' for title run-in - Forrest",
-      "fuente": "BBC Sport - Futbol",
-      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cxj00q7r03rlo?at_medium=RSS&at_campaign=rss",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-29T19:56:12.775751+00:00"
-    },
-    {
-      "titulo_original": "Tottenham v Brighton, Hull v Leeds, Championship and more: clockwatch",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-29T19:56:12.775751+00:00"
-    },
-    {
-      "titulo_original": "Everton v Manchester City: Premier League – live",
-      "fuente": "The Guardian - Futbol",
-      "enlace_fuente": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
-      "categoria": "mundial",
-      "estado": "pendiente",
-      "fecha_detectada": "2026-12-29T19:56:12.775751+00:00"
-    },
     {
       "titulo_original": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
       "fuente": "The Guardian - Futbol",
@@ -1603,6 +1483,126 @@
       "categoria": "ecuador",
       "estado": "pendiente",
       "fecha_detectada": "2027-01-02T06:08:02.927859+00:00"
+    },
+    {
+      "titulo_original": "Benitez appointed as Ipswich boss",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-02T13:40:38.791482+00:00"
+    },
+    {
+      "titulo_original": "'He is encouraged to ask to leave' - the disruption when clubs target your star player",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-02T13:40:38.791482+00:00"
+    },
+    {
+      "titulo_original": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-02T13:40:38.791482+00:00"
+    },
+    {
+      "titulo_original": "Fleetwood fired Neal for 'discriminatory behaviour'",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/cq988prwx7p4o?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-02T13:40:38.791482+00:00"
+    },
+    {
+      "titulo_original": "Ipswich reject Forest's bid for defender Davis",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sport/football/articles/c52ee3v8wdxgo?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-02T13:40:38.791482+00:00"
+    },
+    {
+      "titulo_original": "Cesc Fabregas: Arsenal, Chelsea & his managerial ambitions",
+      "fuente": "BBC Sport - Futbol",
+      "enlace_fuente": "https://www.bbc.co.uk/sounds/play/p0pvfhf4?at_medium=RSS&at_campaign=rss",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-02T13:40:38.791482+00:00"
+    },
+    {
+      "titulo_original": "Brighton v Manchester United: Premier League – live",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-premier-league-live-score-updates",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-02T13:40:38.791482+00:00"
+    },
+    {
+      "titulo_original": "Rafael Benítez makes shock return as Ipswich manager; Fleetwood say Neal sacked for ‘discriminatory behaviour’ – matchday live",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-02T13:40:38.791482+00:00"
+    },
+    {
+      "titulo_original": "Brazil is ready to welcome you to the Women’s World Cup: it will be one big party | Júlia Belas Trindade",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2027/jan/02/brazil-welcome-party-2027-womens-world-cup",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-02T13:40:38.791482+00:00"
+    },
+    {
+      "titulo_original": "Old Firm clash pits beleaguered O’Neill against merry McInnes at Ibrox",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2027/jan/02/old-firm-celtic-rangers-martin-oneill-derek-mcinnes-ibrox",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-02T13:40:38.791482+00:00"
+    },
+    {
+      "titulo_original": "Harry Kane and the gamble that paid off to make him the best in the world",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/2026/dec/24/harry-kane-gamble-best-world-bayern-munich-england",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-02T13:40:38.791482+00:00"
+    },
+    {
+      "titulo_original": "The 100 best female footballers in the world 2026",
+      "fuente": "The Guardian - Futbol",
+      "enlace_fuente": "https://www.theguardian.com/football/ng-interactive/2026/dec/08/the-100-best-female-footballers-in-the-world-2026",
+      "categoria": "mundial",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-02T13:40:38.791482+00:00"
+    },
+    {
+      "titulo_original": "Independiente del Valle se solidariza con Jordy Alcívar por muerte de su esposa, Heilyn Martínez",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/campeonato-ecuatoriano/independiente-del-valle-se-solidariza-con-jordy-alcivar-por-muerte-de-su-esposa-heilyn-martinez-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-02T13:40:38.791482+00:00"
+    },
+    {
+      "titulo_original": "A qué hora juega el Chelsea de Moisés Caicedo ante Newcastle por la Premier League",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/a-que-hora-juega-el-chelsea-de-moises-caicedo-ante-newcastle-por-la-premier-league-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-02T13:40:38.791482+00:00"
+    },
+    {
+      "titulo_original": "Arsenal de Piero Hincapié vs. Ipswich Town: horario y dónde ver EN VIVO este partido por la Premier League",
+      "fuente": "El Universo - Ecuador",
+      "enlace_fuente": "https://eluniverso.com/deportes/futbol/arsenal-de-piero-hincapie-vs-ipswich-town-horario-y-donde-ver-en-vivo-este-partido-por-la-premier-league-nota/",
+      "categoria": "ecuador",
+      "estado": "pendiente",
+      "fecha_detectada": "2027-01-02T13:40:38.791482+00:00"
     }
   ]
 }
